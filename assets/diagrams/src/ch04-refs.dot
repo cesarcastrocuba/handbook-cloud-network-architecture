@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Provider reference\narchitectures"]; i [label="Industry and\ncommunity patterns"]; e [class="focal", label="Enterprise reference\ndesigns"]; s [label="Solution designs\nwith recorded\ndifferences"]; p -> e; i -> e; e -> s;
+}

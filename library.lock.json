@@ -23,6 +23,14 @@
       "url": "https://aws.amazon.com/cloud-adoption-framework/",
       "year": 2026
     },
+    "aws-well-architected-framework": {
+      "citation": "Amazon Web Services. *AWS Well-Architected Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "label": "AWS Well-Architected Framework",
+      "title": "AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+      "year": 2026
+    },
     "axelos-itil-4": {
       "aliases": [
         "ITIL 4"
@@ -31,6 +39,14 @@
       "kind": "framework",
       "title": "ITIL 4: Foundation",
       "year": 2019
+    },
+    "azure-well-architected-framework": {
+      "citation": "Microsoft. *Azure Well-Architected Framework*. Microsoft Learn, consulted December 2026.",
+      "kind": "framework",
+      "label": "Azure Well-Architected Framework",
+      "title": "Azure Well-Architected Framework",
+      "url": "https://learn.microsoft.com/azure/well-architected/",
+      "year": 2026
     },
     "briggs-2017-enterprise-cloud-strategy": {
       "aliases": [
@@ -166,6 +182,12 @@
       "url": "https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en",
       "year": 2025
     },
+    "ford-2022-building-evolutionary-architectures": {
+      "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
+      "kind": "book",
+      "title": "Building Evolutionary Architectures",
+      "year": 2022
+    },
     "ghg-protocol-corporate-standard": {
       "aliases": [
         "GHG Protocol Corporate Standard",
@@ -196,6 +218,14 @@
       "kind": "framework",
       "title": "Google Cloud Adoption Framework",
       "url": "https://cloud.google.com/adoption-framework",
+      "year": 2026
+    },
+    "google-cloud-well-architected": {
+      "citation": "Google Cloud. *Google Cloud Well-Architected Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "label": "Google Cloud Well-Architected Framework",
+      "title": "Google Cloud Well-Architected Framework",
+      "url": "https://cloud.google.com/architecture/framework",
       "year": 2026
     },
     "iso-22301": {
@@ -422,6 +452,15 @@
       "definition": "The allocation of address space to regions, clouds, sites and environments in a hierarchy.",
       "source": "book:ECS:13.1.2",
       "term": "Address plan"
+    },
+    "architecture-fitness-function": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "An automated check that measures how well a system meets a chosen architectural characteristic, with a threshold, an owner and a mode.",
+      "source": "book:CNA:4.4.1",
+      "term": "Architecture fitness function"
     },
     "autonomy": {
       "areas": [
@@ -1598,6 +1637,15 @@
       "definition": "A user's desktop run in a data centre or cloud and streamed to any device.",
       "source": "book:ECS:8.4.3",
       "term": "Virtual desktop"
+    },
+    "well-architected-framework": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A provider's structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars.",
+      "source": "book:CNA:4.2.1",
+      "term": "Well-architected framework"
     },
     "workload-identity": {
       "areas": [

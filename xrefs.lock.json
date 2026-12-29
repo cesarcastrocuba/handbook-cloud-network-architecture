@@ -54,6 +54,11 @@
       "title": "18. Backup, Restore and Disaster Recovery",
       "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch18-backup-restore-disaster-recovery.html#sec-backup-restore-disaster-recovery"
     },
+    "DA:3": {
+      "number": "3",
+      "title": "3. Choosing Data Stores",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch03-choosing-data-stores.html#sec-choosing-data-stores"
+    },
     "EA:13": {
       "number": "13",
       "title": "13. Technology Architecture and Standards",
@@ -73,6 +78,11 @@
       "number": "12",
       "title": "12. Infrastructure and Cloud Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_ch_12"
+    },
+    "SA:6": {
+      "number": "6",
+      "title": "6. Architecture Evaluation",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch06-architecture-evaluation.html#sec_ch_6"
     },
     "SEC:11": {
       "number": "11",

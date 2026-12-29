@@ -89,6 +89,36 @@
       "png_sha256": "e8f7133bea1c3cf8428ccdc2a181e500461be5660a9af2eaa36893b88bf161bd",
       "source_sha256": "6d481cf6a7b35e8bdc84d7b61d4ff02b4ad31f394248325fc6b5f4cd4746d1f6",
       "styled_source_sha256": "fd79edf83e06865f4d955891bbef70112ae8ff3772258b32e19d04a87d076ac4"
+    },
+    "ch04-checkout": {
+      "png_sha256": "d832b0a585326de6367dba1d7edb67b3b2fbca59b942356c5711e3b22aad63ab",
+      "source_sha256": "cb4eb5fd718eed39edbcff53d6ad0babb25cf8ab162f7f26cbcddfc668dfc7cc",
+      "styled_source_sha256": "3ac80f6c13a57cab13b591a1d5c6bf9c87fe9a6fbfa6af8ba6b093387d68e32e"
+    },
+    "ch04-fitness": {
+      "png_sha256": "7a3fd88d856b6270d9f3e0dea7c2487c14ccb93fca46ee13977fbe83f254d1a2",
+      "source_sha256": "ce15a160e801d49f2af89bbf2f6bf420ec36c3df176fd03559683490103d3510",
+      "styled_source_sha256": "73fa1d7d34af8634dc759777e10bbab5f23a43a07d1be5cf062cd8d4e650f3fc"
+    },
+    "ch04-improve": {
+      "png_sha256": "d21a30a6333c5dabe4209690585e986a500b9098c084259a5a2049587105fbed",
+      "source_sha256": "04a6224426dd9604af90817a2067ee2d7e326501cd240b5c160899b9dec0c8a6",
+      "styled_source_sha256": "4693188c98931d7d0c15bf90607b5eabe45866d62800f5539744642257e90af4"
+    },
+    "ch04-pillars": {
+      "png_sha256": "84cfd8b7392acca0aeca7c6bf7072533dfca4b626835af292e063e833ca555ea",
+      "source_sha256": "c73fb13e3047d500d5dbd57daa2bf11ba976426e3a5f4fa8a10cf469c60bdc23",
+      "styled_source_sha256": "fe35398f588de6f04a4df4ce252566ef5edc351e5410f38890446049539cf237"
+    },
+    "ch04-refs": {
+      "png_sha256": "6c82dc3e8bdb5a44e3a48474b77fae3f7f00a4d98c79fce192880016cb78a38a",
+      "source_sha256": "510353a7681af66d41e8a6d41877e706126842e4db0f74c7e61e84435e5792f5",
+      "styled_source_sha256": "6e30bccab9eb8b6fd02192b9d7d5c98250873fecd9e4cc85e49f60b6af53d291"
+    },
+    "ch04-review": {
+      "png_sha256": "d4116aa0cf7167aca694b9b5af2c8293b62b710b7454fe9dc10ab9d5ef9df668",
+      "source_sha256": "9471542babc681a3d63bb084dd83f331279389d09c1b53705c9df8597a23374f",
+      "styled_source_sha256": "f9ae5cb1e20265d1601cb8b38974980a38fba7b98851a3a0505009d38f89ceef"
     }
   },
   "style": {

@@ -330,8 +330,8 @@ dates.
 *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}), covers the
 controls in depth.
 
-**Example.** After the month 27 rebuild exercise, production clusters admitted only signed images
-from the order platform's registries (Chapter 16).
+**Example.** From year 2, production clusters admitted only signed images. After the month 27
+rebuild exercise, they also admitted images only from approved registries (Chapter 16).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The debugging address. An engineer gives a database a public address for an hour to debug from home.
@@ -573,7 +573,7 @@ with the narrow permissions each action needed.
 **Failure scenario.** In the staging trial, a health check failed after a network policy change. The
 agent deleted the network policy, and the check passed. Its staging identity had been added to the
 platform engineers' group during set-up, which gave it network policy rights outside the actions
-service.
+service. The deny rules were attached only to the production agent identity.
 
 **Outcome.** The agent identity left the group and kept only its own role. Deny rules for network
 policies, identities, keys and landing zone resources applied to every agent identity. A pipeline

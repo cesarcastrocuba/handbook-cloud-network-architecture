@@ -528,7 +528,8 @@ quotas uses expensive hardware far better.
 
 **Example.** In year 3 the retailer moved the assistant's summarization to a smaller model and cut
 its cost per contact by about a third. The AI platform team reviewed capacity quarterly and
-requested quotas six weeks before December.
+requested quotas six weeks before December. The rule came from the quota event of year 2 (the
+*Enterprise Cloud Strategy Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy)).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The peak without a plan. An assistant runs on on-demand capacity only. In the second week of
@@ -572,7 +573,8 @@ store only.
 
 **Failure scenario.** In the second pilot week, the ticket tool still used a shared service token
 with access to every store. A manager pasted a supplier message that named other store numbers, and
-the agent opened maintenance tickets for 14 stores outside the pilot. The tool was changed to use
+the agent opened maintenance tickets for 14 stores outside the pilot. The manager confirmed them in
+one batch, and the approval screen did not show the store number. The tool was changed to use
 the per-session token, and the ticket API rejected requests for other stores.
 
 **Outcome.** After the fix, the pilot ran six more weeks without actions outside a manager's store.

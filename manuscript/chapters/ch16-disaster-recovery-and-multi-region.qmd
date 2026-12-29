@@ -547,9 +547,9 @@ the vault, but the cluster manifests pointed to the production container registr
 build tool that was itself only in production.
 
 **Outcome.** Signed copies of every released image and base image went to the vault registry weekly.
-Manifests gained a registry setting per environment. The second exercise, in month 33, built a
-working order platform in 22 hours. Store and warehouse bridges covered the gap between the rebuild
-time and two tolerances: the stores' two hours offline and online ordering's four hours.
+The vault copies of the manifests gained the vault registry setting. The second exercise, in month
+33, built a working order platform in 22 hours. Store and warehouse bridges covered the gap between
+the rebuild time and two tolerances: the stores' two hours offline and online ordering's four hours.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Disaster Recovery and Multi-Region Architecture"}
 - [ ] Each solution has recovery objectives per scenario, derived from business tolerance.

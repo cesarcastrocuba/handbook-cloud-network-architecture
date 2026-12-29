@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; c [label="Infrastructure\ncode"]; a [label="Cloud account\ninventories"]; i [label="Site and device\ninventory"]; g [class="focal", label="Generator: model,\nfilters, layout"]; v [label="Views per solution\nand region"]; c -> g; a -> g; i -> g; g -> v;
+ rankdir=TB; c [label="Infrastructure\ncode"]; a [label="Cloud account\ninventories"]; i [label="Site and device\ninventory"]; l [label="Flow logs"]; g [class="focal", label="Generator: model,\nfilters, layout"]; v [label="Views per solution\nand region"]; x [label="Drift report:\ncode vs accounts"]; c -> g; a -> g; i -> g; l -> g; g -> v; g -> x;
 }

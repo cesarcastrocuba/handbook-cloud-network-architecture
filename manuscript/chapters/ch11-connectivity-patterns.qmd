@@ -503,9 +503,9 @@ link fails. Contacts for each solution. Updates when solutions move.
 **Why it is needed.** When a link fails, the network team must know which solutions suffer. Without
 records, the first sign is a flood of incident tickets.
 
-**Example.** Each of the retailer's colocation hubs had two 10 Gbit/s interconnects to two provider
-locations, encrypted at the network layer. Warehouse systems in colocation reached the order
-platform over these paths.
+**Example.** From month 24, each of the retailer's colocation hubs had two 10 Gbit/s interconnects
+to two provider locations, encrypted at the network layer. Warehouse systems in colocation reached
+the order platform over these paths.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Two links, one building. A solution's two interconnects terminate in the same provider location. A
@@ -525,11 +525,13 @@ failure.
 
 ## 11.6 Worked Example — Private Access to Model Endpoints {#sec-private-model-endpoints}
 
-**Context and constraints.** In year 2 the retailer's model gateway ran in the AI platform account
-in both EU regions (Chapter 8). It called models in the primary provider's catalogue and one
-external developer's enterprise service. The contact centre assistant handled personal data, so
-model traffic had to stay private where possible. The gateway had a fallback route to the same model
-in the second region.
+**Context and constraints.** At the end of year 2 the retailer's model gateway ran in the AI
+platform account in both EU regions (Chapter 8). It called models in the primary provider's
+catalogue and one external developer's enterprise service. The contact centre assistant handled
+personal data, so model traffic had to stay private where possible. The December quota event of
+year 2 had added a fallback route to the same model in the second region. The *Enterprise Cloud
+Strategy Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy), describes the event. Its first test
+followed in the next quarter.
 
 **Approach.** The architect designed private access per model source and reviewed DNS for both
 regions.
@@ -553,8 +555,7 @@ disabled, and every call failed.
 
 **Outcome.** The zone was linked to resolvers in both regions, and DNS resolution checks from each
 region joined every failover drill. The second test switched model traffic to the second region in
-under a minute. The December quota event in the following year used this route (the *Enterprise
-Cloud Strategy Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy)).
+under a minute.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Connectivity Patterns"}
 - [ ] Spokes connect through the hub; direct peerings are recorded exceptions.

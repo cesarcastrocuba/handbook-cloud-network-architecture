@@ -537,14 +537,14 @@ platform team. Each requirement named its source and its test.
 | Store data at rest | Encrypted; keys not stored on the node | Security architecture | Configuration check |
 
 **Decisions.** Till, stock and price services ran locally and synchronized with the cloud.
-Requirements covered degraded paths: the 5G backup link and a failed node. Two of the twelve
+Requirements covered degraded paths: the 5G backup link and a failed node. Two of the eleven
 requirements needed design changes after the first tests.
 
 ![Figure 2.6 — Store edge requirements and their tests. Dashed arrows: the missing requirement and its fix](../../assets/diagrams/rendered/ch02-edge.png){#fig-2-6 width="24%"}
 
 **Failure scenario.** The requirements set no latency target for handheld stock lookups. The first
 build sent lookups to the central stock service. On the cellular backup link they took 2 to 3
-seconds, and pilot staff went to the stockroom instead. A new requirement set local lookups under
+seconds, and pilot staff went to the stockroom instead. A twelfth requirement set local lookups under
 500 ms at the 95th percentile on any link.
 
 **Outcome.** The 12 requirements, each with a test, became the acceptance checklist for every store

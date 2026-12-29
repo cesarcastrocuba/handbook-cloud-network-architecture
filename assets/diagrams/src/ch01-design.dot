@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; u [label="Customers"]; e [label="Content delivery\nand web protection"]; r1 [class="focal", label="Primary region:\ncluster in 3 zones,\nmanaged database"]; r2 [label="Second region:\nreplica and\nstandby cluster"]; i [label="Identity service\nin one region"]; f [label="Fix: identity\nin both regions"]; u -> e; e -> r1; r1 -> r2 [label="replication"]; r1 -> i [style=dashed]; i -> f [style=dashed];
+ rankdir=TB; u [label="Customers"]; e [label="Content delivery\nand web protection"]; lb [label="Regional load\nbalancer"]; r1 [class="focal", label="Primary region:\ncluster in 3 zones,\nmanaged database"]; r2 [label="Second region:\nreplica and\nstandby cluster"]; i [label="Identity service\nin one region"]; f [label="Fix: identity\nin both regions"]; u -> e; e -> lb; lb -> r1; e -> r2 [style=dashed, label="failover"]; r1 -> r2 [label="replication"]; r1 -> i [style=dashed]; i -> f [style=dashed];
 }

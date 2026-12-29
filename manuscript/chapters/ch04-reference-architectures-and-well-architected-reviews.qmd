@@ -186,7 +186,7 @@ workloads, such as AI, data, serverless or regulated industries.
 **Purpose.** They add questions that a general review misses.
 
 **What it includes.** Lenses for machine learning and generative AI, such as the
-[AWS Generative AI Lens]{source=amazon-web-services-2025-aws-well-architected}. Lenses for
+[AWS Well-Architected Generative AI Lens]{source=amazon-web-services-2025-aws-well-architected}. Lenses for
 serverless, containers and analytics. Industry lenses for finance, health or government. The
 enterprise's own additions, such as questions on its landing zone and standards.
 
@@ -521,7 +521,7 @@ of incidents since go-live and cost data.
 
 | Pillar | Findings | High | Example of a high finding |
 | :--- | :--- | :--- | :--- |
-| Reliability | 6 | 2 | Payment provider callback endpoint in one zone |
+| Reliability | 6 | 2 | Payment provider callback endpoint in one zone, missed by the month 17 trace because it is inbound |
 | Security | 4 | 1 | Two workload roles with write access to all order tables |
 | Cost | 5 | 0 | Recovery cluster kept at full production capacity since go-live |
 | Performance | 3 | 0 | Database queries per checkout grew from 6 to 11 |

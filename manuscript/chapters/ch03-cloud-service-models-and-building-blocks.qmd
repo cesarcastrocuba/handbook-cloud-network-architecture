@@ -111,7 +111,8 @@ because responsibilities and limits differ by model.
 
 **Example.** The retailer's order platform used four models: managed Kubernetes for order services,
 a managed relational database, serverless functions for notifications and a SaaS payment provider.
-One reporting component stayed on two virtual machines until year 2.
+Search stayed on 12 virtual machines until month 20. Four virtual machines for invoices and carrier
+file transfer stayed into year 3 (Chapter 23).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Lifting and shifting forever. A team moves virtual machines to IaaS as a first step and never takes
@@ -541,8 +542,9 @@ plan by country if the index grew past 70 % of it.
 
 **Failure scenario.** In early December the team rebuilt the index for the new season. The rebuild
 needed a second copy of the index for a few hours. It hit the account's quota on search instances,
-and the old index served for two days while the request was approved. Quota reviews six weeks before
-each seasonal peak became a team task.
+and the old index served for two days while the request was approved. The team adopted the
+enterprise rule: quota reviews six weeks before each seasonal peak. The *Enterprise Cloud Strategy
+Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy), sets the rule.
 
 **Outcome.** Search ran on the managed service from month 20. Operations time fell from about a
 third of two engineers to a few hours a month. Search had no failures in the next two promotion

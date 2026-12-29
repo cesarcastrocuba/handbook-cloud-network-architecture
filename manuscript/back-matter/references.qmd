@@ -12,6 +12,7 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
   (NIS2).
+- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements
   and Evaluation (SQuaRE) — Product Quality Model*.

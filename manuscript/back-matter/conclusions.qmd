@@ -18,7 +18,7 @@ This handbook has followed the infrastructure of solutions from requirements to 
 
 ## What the Reference Retailer Learned
 
-The order platform appeared in most chapters. In year 1 it was designed in six weeks, with six views and 31 decision records. Its first regional failover took 5 hours 40 minutes against a 4-hour target. In year 2 a load test stopped at three quarters of the Black Friday plan because pods ran out of addresses. A zone power problem stopped card payments for 38 minutes because payment egress used one zone. A cache key with tracking tags cut the image hit ratio to 61 %. Each failure led to a rule.
+The order platform appeared in most chapters. In year 1 it was designed in six weeks, with six views and 31 decision records. Its first regional failover took 5 hours 40 minutes against a 4-hour target. In year 1 a load test stopped at three quarters of the Black Friday plan because pods ran out of addresses. A zone power problem stopped card payments for 38 minutes because payment egress used one zone. A cache key with tracking tags cut the image hit ratio to 61 %. Each failure led to a rule.
 
 In year 3 the same platform carried the busiest week of the year with checkout at 620 ms, moved to the second region during a real outage, and was rebuilt from the vault in 22 hours in an exercise. Its last virtual machines were retired in month 34. None of this came from one design. It came from designs that were tested, measured and corrected.
 

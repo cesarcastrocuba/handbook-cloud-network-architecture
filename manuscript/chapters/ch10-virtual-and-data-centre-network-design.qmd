@@ -548,9 +548,11 @@ Decide how to provide addresses for many Kubernetes pods.
 ## 10.6 Worked Example — A Network for the Order Platform in Two Regions {#sec-order-platform-network}
 
 **Context and constraints.** In year 1 the order platform needed networks in two EU regions (Chapter
-1). Each region had a transit hub of the landing zone, and both colocation hubs connected to both
-regions through interconnects. The platform used managed Kubernetes in three zones, a managed
-relational database, a cache and a search service.
+1). Each region had a transit hub of the landing zone. The data centre still held the network hub,
+with a single 1 Gbit/s interconnect. Two colocation hubs replaced it by month 24 (the *Enterprise
+Cloud Strategy Handbook*, Chapter 12 (Connecting Sites and Clouds)). The platform used managed
+Kubernetes in three zones, a managed relational database and a cache. Search still ran on a
+self-run cluster of virtual machines, managed from month 20 (Chapter 3).
 
 **Approach.** The architect requested a /20 per region for production and designed subnets by tier
 and zone. The first design used routable addresses for pods, from the same /20.
@@ -559,7 +561,7 @@ and zone. The first design used routable addresses for pods, from the same /20.
 | :--- | :--- | :--- |
 | Entry | /26 | Regional load balancers and gateways |
 | Application (nodes) | /23 | Cluster nodes |
-| Data | /26 | Private endpoints to database, cache and search |
+| Data | /26 | Private endpoints to database and cache; search cluster virtual machines |
 | Pods (first design) | /23 shared with nodes | Routable pod addresses |
 | Pods (final design) | Non-routed /16 per cluster | Pod addresses not advertised |
 

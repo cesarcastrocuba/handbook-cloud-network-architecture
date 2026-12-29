@@ -8,6 +8,7 @@ chapters:
   - chapters/ch02-infrastructure-requirements.qmd
   - chapters/ch03-cloud-service-models-and-building-blocks.qmd
   - chapters/ch04-reference-architectures-and-well-architected-reviews.qmd
+  - chapters/ch05-choosing-compute.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

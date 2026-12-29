@@ -79,6 +79,11 @@
       "title": "12. Infrastructure and Cloud Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_ch_12"
     },
+    "SA:17": {
+      "number": "17",
+      "title": "17. Platform Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_ch_17"
+    },
     "SA:6": {
       "number": "6",
       "title": "6. Architecture Evaluation",
@@ -93,6 +98,11 @@
       "number": "12",
       "title": "12. Cloud Security Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch12-cloud-security-architecture.html#sec-cloud-security-architecture"
+    },
+    "SEC:13": {
+      "number": "13",
+      "title": "13. Platform and Workload Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch13-platform-and-workload-security.html#sec-platform-workload-security"
     },
     "SEC:21": {
       "number": "21",

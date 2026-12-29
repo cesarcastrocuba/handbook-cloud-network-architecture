@@ -1,7 +1,112 @@
 {
   "commit": "96186cdc495c7fb954925bf7eceab60eb107aef4",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
-  "products": {},
+  "products": {
+    "amazon-ecs": {
+      "category": "container-service",
+      "licence": "proprietary service",
+      "name": "Amazon ECS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/ecs/"
+    },
+    "aws-fargate": {
+      "category": "container-service",
+      "licence": "proprietary service",
+      "name": "AWS Fargate",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/fargate/"
+    },
+    "azure-container-apps": {
+      "category": "serverless-containers",
+      "licence": "proprietary service",
+      "name": "Azure Container Apps",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/container-apps/"
+    },
+    "azure-container-instances": {
+      "category": "container-service",
+      "licence": "proprietary service",
+      "name": "Azure Container Instances",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/container-instances/"
+    },
+    "cloud-hypervisor": {
+      "category": "microvm",
+      "licence": "Apache-2.0 or BSD-3-Clause",
+      "name": "Cloud Hypervisor",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.cloudhypervisor.org/"
+    },
+    "firecracker": {
+      "category": "microvm",
+      "licence": "Apache-2.0",
+      "name": "Firecracker",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://firecracker-microvm.github.io/"
+    },
+    "google-cloud-run": {
+      "category": "serverless-containers",
+      "licence": "proprietary service",
+      "name": "Google Cloud Run",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/run"
+    },
+    "gvisor": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "gVisor",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://gvisor.dev/"
+    },
+    "kata-containers": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "Kata Containers",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://katacontainers.io/"
+    },
+    "knative": {
+      "category": "serverless-containers",
+      "licence": "Apache-2.0",
+      "name": "Knative",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://knative.dev/"
+    },
+    "spin": {
+      "category": "webassembly",
+      "licence": "Apache-2.0",
+      "name": "Spin",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://spinframework.dev/"
+    },
+    "wasmedge": {
+      "category": "webassembly",
+      "licence": "Apache-2.0",
+      "name": "WasmEdge",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://wasmedge.org/"
+    },
+    "wasmtime": {
+      "category": "webassembly",
+      "licence": "Apache-2.0 with LLVM exception",
+      "name": "Wasmtime",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://wasmtime.dev/"
+    }
+  },
   "schema_version": "1.0",
   "sources": {
     "ansi-tia-942": {
@@ -1054,6 +1159,15 @@
       "definition": "A contract under which a provider operates part or all of the enterprise's network to agreed service levels.",
       "source": "book:ECS:14.2.1",
       "term": "Managed network service"
+    },
+    "microvm": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.",
+      "source": "book:CNA:5.4.1",
+      "term": "MicroVM"
     },
     "migration-factory": {
       "areas": [

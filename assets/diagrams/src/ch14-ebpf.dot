@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Pods"]; k [class="focal", label="Kernel eBPF\nprograms: routing,\npolicy, telemetry"]; n [label="Node network"]; o [label="Observability:\nflows per service"]; p -> k; k -> n; k -> o [style=dashed];
+}

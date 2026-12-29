@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Flows observed"]; p [label="Default deny\npolicies"]; m [class="focal", label="Mutual TLS\npermissive, then\nstrict"]; x [label="Strict on inventory:\nmonthly export from\nanother cluster fails"]; c [label="Fix: callers from\nflows checked\nbefore strict"]; f -> p; p -> m; m -> x [style=dashed]; x -> c [style=dashed];
+}

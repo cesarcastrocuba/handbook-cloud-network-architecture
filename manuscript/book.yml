@@ -17,6 +17,7 @@ chapters:
   - chapters/ch11-connectivity-patterns.qmd
   - chapters/ch12-load-balancing.qmd
   - chapters/ch13-dns-cdn-and-edge.qmd
+  - chapters/ch14-service-to-service-networking.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

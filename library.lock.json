@@ -217,6 +217,14 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/load-balancer/"
     },
+    "calico": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0; enterprise editions are commercial",
+      "name": "Calico",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.tigera.io/calico/latest/about/"
+    },
     "canonical-kubernetes": {
       "category": "kubernetes-distribution",
       "licence": "GPL-3.0 and Apache-2.0 components; commercial support",
@@ -224,6 +232,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://ubuntu.com/kubernetes"
+    },
+    "cilium": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0",
+      "name": "Cilium",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cilium.io/"
     },
     "cisco-nx-os": {
       "category": "fabric-os",
@@ -279,6 +295,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://cloudnative-pg.io/"
+    },
+    "consul": {
+      "category": "service-mesh",
+      "licence": "BUSL-1.1; enterprise editions are commercial",
+      "name": "Consul",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/consul"
     },
     "daytona": {
       "category": "agent-sandbox",
@@ -484,6 +508,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://kubeedge.io/"
+    },
+    "linkerd": {
+      "category": "service-mesh",
+      "licence": "Apache-2.0; stable releases from Buoyant are commercial",
+      "name": "Linkerd",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://linkerd.io/"
     },
     "litert": {
       "category": "edge-inference",
@@ -826,6 +858,14 @@
       "title": "CNCF Platforms White Paper",
       "year": 2023
     },
+    "ebpf-io": {
+      "citation": "eBPF Foundation. *What is eBPF?* Consulted December 2026.",
+      "kind": "web",
+      "label": "ebpf.io",
+      "title": "What is eBPF?",
+      "url": "https://ebpf.io/what-is-ebpf/",
+      "year": 2026
+    },
     "en-50600": {
       "citation": "CENELEC. EN 50600 series, *Information Technology — Data Centre Facilities and Infrastructures* (also ISO/IEC 22237 series).",
       "kind": "standard",
@@ -1133,6 +1173,14 @@
       "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
       "year": 2011
     },
+    "nist-sp-800-204a": {
+      "citation": "Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-204A",
+      "title": "NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture",
+      "url": "https://csrc.nist.gov/pubs/sp/800/204/a/final",
+      "year": 2020
+    },
     "nist-sp-800-207": {
       "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
       "kind": "standard",
@@ -1154,12 +1202,6 @@
       "kind": "article",
       "title": "Documenting Architecture Decisions",
       "year": 2011
-    },
-    "ogsp-2025-owasp-top-10": {
-      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
-      "kind": "web",
-      "title": "OWASP Top 10 for Agentic Applications for 2026",
-      "year": 2025
     },
     "opentelemetry-specification": {
       "aliases": [
@@ -1242,6 +1284,14 @@
       "title": "RFC 9111: HTTP Caching",
       "url": "https://www.rfc-editor.org/rfc/rfc9111",
       "year": 2022
+    },
+    "spiffe": {
+      "citation": "SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.",
+      "kind": "web",
+      "label": "SPIFFE",
+      "title": "Secure Production Identity Framework for Everyone (SPIFFE)",
+      "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+      "year": 2026
     },
     "storment-2023-cloud-finops": {
       "aliases": [
@@ -1624,6 +1674,23 @@
       "definition": "The gathering of evidence on each selection criterion from documents, tests and references before a provider is chosen.",
       "source": "book:ECS:3.4.5",
       "term": "Due diligence"
+    },
+    "east-west-traffic": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.",
+      "source": "book:CNA:14.1.1",
+      "term": "East-west traffic"
+    },
+    "ebpf": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets.",
+      "source": "book:CNA:14.3.1",
+      "term": "eBPF"
     },
     "edge": {
       "areas": [
@@ -2054,6 +2121,15 @@
       "source": "book:ECS:12.3.2",
       "term": "Network landing zone"
     },
+    "network-policy": {
+      "areas": [
+        "networking",
+        "security"
+      ],
+      "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
+      "source": "book:CNA:14.5.1",
+      "term": "Network policy"
+    },
     "network-service": {
       "areas": [
         "networking"
@@ -2389,6 +2465,15 @@
       "definition": "A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.",
       "source": "book:ECS:11.2.1",
       "term": "SD-WAN"
+    },
+    "service-mesh": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.",
+      "source": "book:CNA:14.2.1",
+      "term": "Service mesh"
     },
     "service-quota": {
       "areas": [

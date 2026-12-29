@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="Users"]; g [label="Gateway:\nnorth-south"]; a [class="focal", label="Service A"]; b [label="Service B"]; c [label="Service C"]; d [label="Database"]; u -> g; g -> a; a -> b; a -> c; b -> d; c -> d;
+}

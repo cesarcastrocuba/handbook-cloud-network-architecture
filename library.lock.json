@@ -122,6 +122,14 @@
       "status": "active",
       "url": "https://www.arista.com/en/products/eos"
     },
+    "aws-cost-explorer": {
+      "category": "cost-management",
+      "licence": "proprietary service",
+      "name": "AWS Cost Explorer",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/"
+    },
     "aws-elastic-disaster-recovery": {
       "category": "disaster-recovery",
       "licence": "proprietary service",
@@ -472,6 +480,14 @@
       "status": "active",
       "url": "https://cloud.google.com/backup-disaster-recovery"
     },
+    "google-cloud-billing": {
+      "category": "cost-management",
+      "licence": "proprietary service",
+      "name": "Google Cloud Billing reports",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/billing/docs/reports"
+    },
     "google-cloud-cdn": {
       "category": "cdn",
       "licence": "proprietary service",
@@ -551,6 +567,14 @@
       "status": "active",
       "url": "https://gvisor.dev/"
     },
+    "infracost": {
+      "category": "cost-management",
+      "licence": "Apache-2.0 CLI; cloud service is commercial",
+      "name": "Infracost",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.infracost.io/"
+    },
     "istio": {
       "category": "service-mesh",
       "licence": "Apache-2.0",
@@ -629,6 +653,14 @@
       "status": "active",
       "url": "https://kserve.github.io/website/"
     },
+    "kubecost": {
+      "category": "cost-management",
+      "licence": "proprietary; free tier available",
+      "name": "Kubecost",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.ibm.com/products/kubecost"
+    },
     "kubeedge": {
       "category": "edge-fleet",
       "licence": "Apache-2.0",
@@ -691,6 +723,14 @@
       "name": "MicroK8s",
       "status": "active",
       "url": "https://microk8s.io/"
+    },
+    "microsoft-cost-management": {
+      "category": "cost-management",
+      "licence": "proprietary service",
+      "name": "Microsoft Cost Management",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/cost-management-billing/"
     },
     "microsoft-foundry-agent-service": {
       "category": "agent-runtime",
@@ -777,6 +817,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://open-cluster-management.io/"
+    },
+    "opencost": {
+      "category": "cost-management",
+      "licence": "Apache-2.0",
+      "name": "OpenCost",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://opencost.io/"
     },
     "openebs": {
       "category": "kubernetes-storage",
@@ -1160,6 +1208,22 @@
       "title": "Cloud Sovereignty Framework",
       "url": "https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en",
       "year": 2025
+    },
+    "finops-framework": {
+      "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "label": "FinOps Framework",
+      "title": "FinOps Framework",
+      "url": "https://www.finops.org/framework/",
+      "year": 2026
+    },
+    "focus-specification": {
+      "citation": "FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.",
+      "kind": "standard",
+      "label": "FOCUS",
+      "title": "FinOps Open Cost and Usage Specification (FOCUS)",
+      "url": "https://focus.finops.org/",
+      "year": 2026
     },
     "ford-2022-building-evolutionary-architectures": {
       "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
@@ -1816,6 +1880,15 @@
       "definition": "Control over where data is stored and processed, and who may access it.",
       "source": "book:ECS:17.1.1",
       "term": "Data sovereignty"
+    },
+    "data-transfer-charge": {
+      "areas": [
+        "cloud-infrastructure",
+        "networking"
+      ],
+      "definition": "A fee for moving data between zones, regions, providers or the internet.",
+      "source": "book:CNA:18.3.1",
+      "term": "Data transfer charge"
     },
     "decision-rights": {
       "areas": [
@@ -2705,6 +2778,14 @@
       "definition": "A class of applications with shared recovery targets, required designs and tests.",
       "source": "book:ECS:19.1.2",
       "term": "Resilience tier"
+    },
+    "rightsizing": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The adjustment of the size and type of resources to match their measured use.",
+      "source": "book:CNA:18.4.1",
+      "term": "Rightsizing"
     },
     "risk-appetite": {
       "areas": [

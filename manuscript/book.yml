@@ -21,6 +21,7 @@ chapters:
   - chapters/ch15-availability-and-multi-zone.qmd
   - chapters/ch16-disaster-recovery-and-multi-region.qmd
   - chapters/ch17-performance-capacity-and-observability.qmd
+  - chapters/ch18-cost-aware-infrastructure.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

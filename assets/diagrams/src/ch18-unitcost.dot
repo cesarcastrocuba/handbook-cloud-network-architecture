@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Solution cost\nfrom tagged accounts"]; v [label="Business volume:\norders, requests"]; u [class="focal", label="Unit cost:\ncost per order"]; t [label="Target and trend"]; c -> u; v -> u; u -> t;
+}

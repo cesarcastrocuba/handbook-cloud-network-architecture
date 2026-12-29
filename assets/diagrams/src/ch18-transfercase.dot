@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Flows with\nvolumes and\ncharges"]; g [class="focal", label="Storage endpoint,\nzone-local reads,\nzone-aware calls"]; x [label="Zone-aware routing:\none zone with fewer\npods overloaded"]; h [label="Fix: minimum pods\nper zone, fallback\nwhen unbalanced"]; f -> g; g -> x [style=dashed]; x -> h [style=dashed];
+}

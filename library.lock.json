@@ -42,6 +42,14 @@
       "status": "active",
       "url": "https://aws.amazon.com/cloudfront/"
     },
+    "amazon-cloudwatch": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Amazon CloudWatch",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/cloudwatch/"
+    },
     "amazon-ecs": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -73,6 +81,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://www.amd.com/en/products/accelerators/instinct.html"
+    },
+    "apache-jmeter": {
+      "category": "load-testing",
+      "licence": "Apache-2.0",
+      "name": "Apache JMeter",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://jmeter.apache.org/"
     },
     "apigee": {
       "category": "api-gateway",
@@ -241,6 +257,14 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/load-balancer/"
     },
+    "azure-monitor": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Azure Monitor",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/azure-monitor/"
+    },
     "azure-site-recovery": {
       "category": "disaster-recovery",
       "licence": "proprietary service",
@@ -344,6 +368,14 @@
       "status": "active",
       "url": "https://developer.hashicorp.com/consul"
     },
+    "datadog": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Datadog",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.datadoghq.com/"
+    },
     "daytona": {
       "category": "agent-sandbox",
       "licence": "AGPL-3.0; hosted service commercial",
@@ -359,6 +391,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://docs.docker.com/ai/sandboxes/"
+    },
+    "dynatrace": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Dynatrace",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.dynatrace.com/"
     },
     "e2b": {
       "category": "agent-sandbox",
@@ -456,6 +496,14 @@
       "status": "active",
       "url": "https://cloud.google.com/load-balancing"
     },
+    "google-cloud-observability": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Google Cloud Observability",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/products/observability"
+    },
     "google-cloud-run": {
       "category": "serverless-containers",
       "licence": "proprietary service",
@@ -478,6 +526,22 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://cloud.google.com/kubernetes-engine"
+    },
+    "grafana-cloud": {
+      "category": "observability",
+      "licence": "proprietary service; Grafana is AGPL-3.0",
+      "name": "Grafana Cloud",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://grafana.com/products/cloud/"
+    },
+    "grafana-k6": {
+      "category": "load-testing",
+      "licence": "AGPL-3.0; cloud service is commercial",
+      "name": "Grafana k6",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://grafana.com/docs/k6/latest/"
     },
     "gvisor": {
       "category": "sandboxed-runtime",
@@ -517,6 +581,14 @@
       "status": "active",
       "url": "https://k3s.io/"
     },
+    "karpenter": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "Karpenter",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://karpenter.sh/"
+    },
     "kata-containers": {
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
@@ -524,6 +596,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://katacontainers.io/"
+    },
+    "keda": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "KEDA",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://keda.sh/"
     },
     "knative": {
       "category": "serverless-containers",
@@ -557,6 +637,14 @@
       "status": "active",
       "url": "https://kubeedge.io/"
     },
+    "kubernetes-cluster-autoscaler": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "Cluster Autoscaler",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://github.com/kubernetes/autoscaler"
+    },
     "linkerd": {
       "category": "service-mesh",
       "licence": "Apache-2.0; stable releases from Buoyant are commercial",
@@ -580,6 +668,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://litmuschaos.io/"
+    },
+    "locust": {
+      "category": "load-testing",
+      "licence": "MIT",
+      "name": "Locust",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://locust.io/"
     },
     "longhorn": {
       "category": "kubernetes-storage",
@@ -690,6 +786,14 @@
       "status": "active",
       "url": "https://openebs.io/"
     },
+    "opentelemetry-collector": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "OpenTelemetry Collector",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://opentelemetry.io/docs/collector/"
+    },
     "openvino": {
       "category": "edge-inference",
       "licence": "Apache-2.0",
@@ -728,6 +832,14 @@
       "name": "Prisma SASE",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/sase"
+    },
+    "prometheus": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "Prometheus",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://prometheus.io/"
     },
     "rancher": {
       "category": "kubernetes-fleet",
@@ -1095,6 +1207,14 @@
       "url": "https://cloud.google.com/architecture/framework",
       "year": 2026
     },
+    "gregg-use-method": {
+      "citation": "Gregg, B. *The USE Method*. Consulted December 2026.",
+      "kind": "web",
+      "label": "Brendan Gregg",
+      "title": "The USE Method",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "year": 2026
+    },
     "iso-22301": {
       "aliases": [
         "ISO 22301"
@@ -1454,6 +1574,14 @@
       "definition": "The ability of a workload to keep running at a site without a network connection to the centre.",
       "source": "book:ECS:5.1.2",
       "term": "Autonomy"
+    },
+    "autoscaling": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The automatic adjustment of the number or size of instances according to load.",
+      "source": "book:CNA:17.2.1",
+      "term": "Autoscaling"
     },
     "availability-class": {
       "areas": [
@@ -2766,6 +2894,15 @@
       "definition": "The tracking of invoices, inventories and usage of all telecom services.",
       "source": "book:ECS:14.1.5",
       "term": "Telecom expense management"
+    },
+    "telemetry-pipeline": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The components that collect metrics, logs and traces from sources, process them and send them to stores.",
+      "source": "book:CNA:17.5.1",
+      "term": "Telemetry pipeline"
     },
     "transit-hub": {
       "areas": [

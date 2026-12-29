@@ -20,6 +20,7 @@ chapters:
   - chapters/ch14-service-to-service-networking.qmd
   - chapters/ch15-availability-and-multi-zone.qmd
   - chapters/ch16-disaster-recovery-and-multi-region.qmd
+  - chapters/ch17-performance-capacity-and-observability.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

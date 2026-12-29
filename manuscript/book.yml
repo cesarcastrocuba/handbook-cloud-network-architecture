@@ -18,6 +18,7 @@ chapters:
   - chapters/ch12-load-balancing.qmd
   - chapters/ch13-dns-cdn-and-edge.qmd
   - chapters/ch14-service-to-service-networking.qmd
+  - chapters/ch15-availability-and-multi-zone.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

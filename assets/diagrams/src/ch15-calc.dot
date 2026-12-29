@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="CDN 99.99 %"]; l [label="Balancer 99.99 %"]; k [class="focal", label="Cluster 99.95 %"]; d [label="Database 99.95 %"]; p [label="Payment\nprovider 99.95 %"]; c -> l; l -> k; k -> d; k -> p;
+}

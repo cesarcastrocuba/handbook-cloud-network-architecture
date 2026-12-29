@@ -122,6 +122,14 @@
       "status": "active",
       "url": "https://aws.amazon.com/fargate/"
     },
+    "aws-fault-injection-service": {
+      "category": "failure-injection",
+      "licence": "proprietary service",
+      "name": "AWS Fault Injection Service",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/fis/"
+    },
     "aws-global-accelerator": {
       "category": "global-entry",
       "licence": "proprietary service",
@@ -152,6 +160,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/application-gateway/"
+    },
+    "azure-chaos-studio": {
+      "category": "failure-injection",
+      "licence": "proprietary service",
+      "name": "Azure Chaos Studio",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/chaos-studio/"
     },
     "azure-container-apps": {
       "category": "serverless-containers",
@@ -232,6 +248,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://ubuntu.com/kubernetes"
+    },
+    "chaos-mesh": {
+      "category": "failure-injection",
+      "licence": "Apache-2.0",
+      "name": "Chaos Mesh",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://chaos-mesh.org/"
     },
     "cilium": {
       "category": "network-plugin",
@@ -524,6 +548,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://ai.google.dev/edge/litert"
+    },
+    "litmuschaos": {
+      "category": "failure-injection",
+      "licence": "Apache-2.0",
+      "name": "LitmusChaos",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://litmuschaos.io/"
     },
     "longhorn": {
       "category": "kubernetes-storage",
@@ -1203,6 +1235,12 @@
       "title": "Documenting Architecture Decisions",
       "year": 2011
     },
+    "nygard-2018-release-it-design": {
+      "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
+      "kind": "book",
+      "title": "Release It! Design and Deploy Production-Ready Software",
+      "year": 2018
+    },
     "opentelemetry-specification": {
       "aliases": [
         "OpenTelemetry"
@@ -1284,6 +1322,12 @@
       "title": "RFC 9111: HTTP Caching",
       "url": "https://www.rfc-editor.org/rfc/rfc9111",
       "year": 2022
+    },
+    "rosenthal-2020-chaos-engineering-system": {
+      "citation": "Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "Chaos Engineering: System Resiliency in Practice",
+      "year": 2020
     },
     "spiffe": {
       "citation": "SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.",
@@ -1387,6 +1431,15 @@
       "definition": "A standard, hardened image from which servers or containers are built.",
       "source": "book:ECS:20.2.2",
       "term": "Base image"
+    },
+    "blast-radius": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The share of users, services or data affected when a component fails.",
+      "source": "book:CNA:15.1.4",
+      "term": "Blast radius"
     },
     "bring-your-own-licence": {
       "areas": [
@@ -1717,6 +1770,15 @@
       "source": "book:ECS:8.4.2",
       "term": "Endpoint management"
     },
+    "error-budget": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The amount of unavailability an availability target allows in a period, used to balance reliability and change.",
+      "source": "book:CNA:15.5.5",
+      "term": "Error budget"
+    },
     "exception": {
       "areas": [
         "governance-compliance"
@@ -1750,6 +1812,15 @@
       "definition": "Paid support beyond the standard end date, offered by the vendor or a third party.",
       "source": "book:ECS:20.5.3",
       "term": "Extended support"
+    },
+    "failure-domain": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A set of components that can fail together because they share a cause, such as power, software or an operator.",
+      "source": "book:CNA:15.1.1",
+      "term": "Failure domain"
     },
     "federation": {
       "areas": [

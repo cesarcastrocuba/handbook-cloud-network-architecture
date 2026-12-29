@@ -143,6 +143,11 @@
       "title": "12. Infrastructure and Cloud Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_ch_12"
     },
+    "SA:14": {
+      "number": "14",
+      "title": "14. Observability, Reliability and SRE",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_ch_14"
+    },
     "SA:17": {
       "number": "17",
       "title": "17. Platform Architecture",

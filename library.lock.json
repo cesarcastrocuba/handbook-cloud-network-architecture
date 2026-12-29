@@ -106,6 +106,14 @@
       "status": "active",
       "url": "https://www.arista.com/en/products/eos"
     },
+    "aws-elastic-disaster-recovery": {
+      "category": "disaster-recovery",
+      "licence": "proprietary service",
+      "name": "AWS Elastic Disaster Recovery",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/disaster-recovery/"
+    },
     "aws-elastic-load-balancing": {
       "category": "load-balancer",
       "licence": "proprietary service",
@@ -232,6 +240,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/load-balancer/"
+    },
+    "azure-site-recovery": {
+      "category": "disaster-recovery",
+      "licence": "proprietary service",
+      "name": "Azure Site Recovery",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/site-recovery/"
     },
     "calico": {
       "category": "network-plugin",
@@ -407,6 +423,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://cloud.google.com/kubernetes-engine/fleet-management/docs"
+    },
+    "google-backup-and-dr": {
+      "category": "disaster-recovery",
+      "licence": "proprietary service",
+      "name": "Backup and DR Service",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/backup-disaster-recovery"
     },
     "google-cloud-cdn": {
       "category": "cdn",
@@ -774,6 +798,22 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://doc.traefik.io/traefik/"
+    },
+    "veeam-kasten": {
+      "category": "kubernetes-backup",
+      "licence": "proprietary; free edition with limits",
+      "name": "Veeam Kasten",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html"
+    },
+    "velero": {
+      "category": "kubernetes-backup",
+      "licence": "Apache-2.0",
+      "name": "Velero",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://velero.io/"
     },
     "vitess": {
       "category": "database-operator",
@@ -1228,6 +1268,14 @@
       "title": "Guide to a Secure Enterprise Network Landscape",
       "url": "https://doi.org/10.6028/NIST.SP.800-215",
       "year": 2022
+    },
+    "nist-sp-800-34r1": {
+      "citation": "Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.",
+      "kind": "standard",
+      "label": "NIST SP 800-34 Rev. 1",
+      "title": "NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems",
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+      "year": 2010
     },
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
@@ -2411,6 +2459,24 @@
       "source": "book:ECS:2.5.2",
       "term": "Reconciliation"
     },
+    "recovery-point-objective": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
+      "source": "book:CNA:2.1.3",
+      "term": "Recovery point objective"
+    },
+    "recovery-time-objective": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
+      "source": "book:CNA:2.1.3",
+      "term": "Recovery time objective"
+    },
     "reference-architecture": {
       "areas": [
         "architecture"
@@ -2477,6 +2543,15 @@
       "definition": "Moving an application while changing some parts to use cloud services, such as a managed database.",
       "source": "book:ECS:9.1.4",
       "term": "Replatform"
+    },
+    "replication-lag": {
+      "areas": [
+        "data",
+        "cloud-infrastructure"
+      ],
+      "definition": "The delay between a write in the primary and its appearance in a replica.",
+      "source": "book:CNA:16.4.2",
+      "term": "Replication lag"
     },
     "reservation": {
       "areas": [
@@ -2734,6 +2809,15 @@
       "definition": "A user's desktop run in a data centre or cloud and streamed to any device.",
       "source": "book:ECS:8.4.3",
       "term": "Virtual desktop"
+    },
+    "warm-standby": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A recovery topology that runs a smaller, working copy of a solution in the recovery region, scaled up at failover.",
+      "source": "book:CNA:16.2.3",
+      "term": "Warm standby"
     },
     "web-application-firewall": {
       "areas": [

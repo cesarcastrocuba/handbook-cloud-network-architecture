@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Change to\ninfrastructure"]; d [class="focal", label="Document change\nin the same review"]; g [label="Generated views\nrefreshed"]; r [label="Periodic check\nof dates and owners"]; c -> d; d -> g; g -> r;
+}

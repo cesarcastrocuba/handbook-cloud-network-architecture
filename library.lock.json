@@ -137,6 +137,13 @@
       "status": "active",
       "url": "https://aws.amazon.com/application-migration-service/"
     },
+    "aws-config": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "AWS Config",
+      "status": "active",
+      "url": "https://aws.amazon.com/config/"
+    },
     "aws-cost-explorer": {
       "category": "cost-management",
       "licence": "proprietary service",
@@ -333,6 +340,13 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/azure-monitor/"
     },
+    "azure-resource-graph": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "Azure Resource Graph",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
+    },
     "azure-site-recovery": {
       "category": "disaster-recovery",
       "licence": "proprietary service",
@@ -443,6 +457,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://www.crossplane.io/"
+    },
+    "d2-lang": {
+      "category": "diagrams-as-code",
+      "licence": "MPL-2.0",
+      "name": "D2",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://d2lang.com/"
     },
     "datadog": {
       "category": "observability",
@@ -555,6 +577,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://cloud.google.com/backup-disaster-recovery"
+    },
+    "google-cloud-asset-inventory": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "Google Cloud Asset Inventory",
+      "status": "active",
+      "url": "https://cloud.google.com/asset-inventory/docs/overview"
     },
     "google-cloud-billing": {
       "category": "cost-management",
@@ -870,6 +899,13 @@
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
     },
+    "netbox": {
+      "category": "open-source-asset-and-infrastructure-records",
+      "licence": "Apache-2.0",
+      "name": "NetBox",
+      "status": "active",
+      "url": "https://github.com/netbox-community/netbox"
+    },
     "netskope-one": {
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
@@ -996,6 +1032,14 @@
       "status": "active",
       "url": "https://www.percona.com/software/percona-operators"
     },
+    "plantuml": {
+      "category": "diagrams-as-code",
+      "licence": "GPL-3.0 (other licences available)",
+      "name": "PlantUML",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://plantuml.com/"
+    },
     "portworx": {
       "category": "kubernetes-storage",
       "licence": "commercial",
@@ -1088,6 +1132,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://spinframework.dev/"
+    },
+    "structurizr": {
+      "category": "diagrams-as-code",
+      "licence": "Apache-2.0 tooling; hosted service is commercial",
+      "name": "Structurizr",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://structurizr.com/"
     },
     "terraform": {
       "category": "infrastructure-code",
@@ -1544,6 +1596,14 @@
       "url": "https://www.iso.org/standard/63451.html",
       "year": 2016
     },
+    "iso-iec-ieee-42010": {
+      "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 42010",
+      "title": "Software, Systems and Enterprise — Architecture Description",
+      "url": "https://www.iso.org/standard/74393.html",
+      "year": 2010
+    },
     "kubernetes-documentation": {
       "citation": "The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.",
       "kind": "web",
@@ -1783,6 +1843,14 @@
       "definition": "A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.",
       "source": "book:CNA:13.2.1",
       "term": "Anycast"
+    },
+    "architecture-decision-record": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A document of one significant decision: its context, the options considered, the choice and its consequences (ADR).",
+      "source": "book:CNA:22.3.1",
+      "term": "Architecture decision record"
     },
     "architecture-fitness-function": {
       "areas": [
@@ -2095,6 +2163,14 @@
       "definition": "A policy that finds resources that violate a rule after they are created.",
       "source": "book:ECS:16.4.2",
       "term": "Detective guardrail"
+    },
+    "diagrams-as-code": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Diagrams described in text files that tools render, kept in version control.",
+      "source": "book:CNA:22.2.1",
+      "term": "Diagrams as code"
     },
     "digital-sovereignty": {
       "areas": [
@@ -2992,6 +3068,15 @@
       "reviewed": "2026-12-28",
       "source": "book:AIG:2.2.3",
       "term": "Risk appetite"
+    },
+    "runbook": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A documented procedure for an operational task or failure, with steps, decisions and commands.",
+      "source": "book:CNA:22.4.1",
+      "term": "Runbook"
     },
     "sase": {
       "areas": [

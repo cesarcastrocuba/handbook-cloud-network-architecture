@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Design: failure\nmodes, recovery"]; r [class="focal", label="Runbook: steps,\ncommands, decisions"]; t [label="Tests and drills"]; u [label="Updates after\neach use"]; d -> r; r -> t; t -> u; u -> r [style=dashed];
+}

@@ -25,6 +25,7 @@ chapters:
   - chapters/ch19-identity-access-and-security.qmd
   - chapters/ch20-migrating-workloads.qmd
   - chapters/ch21-multi-cloud-and-portable.qmd
+  - chapters/ch22-documenting-infrastructure.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

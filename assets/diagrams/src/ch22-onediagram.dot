@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Code, inventories,\nflows"]; m [class="focal", label="One model,\nviews per question"]; d [label="Weekly drift\nreport"]; x [label="First version:\nwhole estate,\n1,800 elements"]; f [label="Fix: filtered views;\ncolocation devices\nadded to inventory"]; c -> m; m -> d; x -> f [style=dashed];
+}

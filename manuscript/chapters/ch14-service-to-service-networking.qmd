@@ -537,7 +537,7 @@ export failed for 40 minutes before operators reverted the namespace to permissi
 
 **Outcome.** The flow check window became 35 days, covering monthly jobs. Callers outside the mesh
 received mesh identities through a gateway or an exception with an end date. The 38 services ran in
-strict mode by month 21, without a release freeze. Two exceptions remained and closed in year 3.
+strict mode by month 24, without a release freeze. Two exceptions remained and closed in year 3.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Service-to-Service Networking"}
 - [ ] East-west traffic is denied by default and allowed per call path.

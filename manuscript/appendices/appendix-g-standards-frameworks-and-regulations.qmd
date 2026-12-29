@@ -13,7 +13,7 @@ This appendix lists the standards, frameworks and specifications that the book c
 | [ISO/IEC 25010:2023]{source=iso-iec-25010} | Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model | 2 |
 | [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1} | Information Technology — Cloud Computing — Part 1: Vocabulary | 3 |
 | [NIST SP 800-145]{source=nist-sp-800-145} | The NIST Definition of Cloud Computing | 3 |
-| [AWS Well-Architected Framework: Generative AI Lens]{source=amazon-web-services-2025-aws-well-architected} | AWS Well-Architected Framework: Generative AI Lens | 4 |
+| [AWS Well-Architected Generative AI Lens]{source=amazon-web-services-2025-aws-well-architected} | AWS Well-Architected Framework: Generative AI Lens | 4 |
 | [AWS Well-Architected Framework]{source=aws-well-architected-framework} | AWS Well-Architected Framework | 4 |
 | [Azure Well-Architected Framework]{source=azure-well-architected-framework} | Azure Well-Architected Framework | 4 |
 | [Google Cloud Well-Architected Framework]{source=google-cloud-well-architected} | Google Cloud Well-Architected Framework | 4 |

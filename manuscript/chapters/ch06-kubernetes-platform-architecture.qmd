@@ -547,8 +547,9 @@ It estimated upgrade work, capacity overhead, isolation and cost.
 
 **Decisions.** The platform team chose shared clusters per environment and region, plus dedicated
 clusters for the data and AI platforms. Teams received namespaces with quotas, network policies and
-roles. Upgrades ran three times a year in rings: non-production, then production one region at a
-time.
+roles. From year 2, upgrades ran three times a year in rings: non-production, then production one
+region at a time (the *Infrastructure Engineering Handbook*, Chapter 13 (Extending and Operating
+Clusters)).
 
 ![Figure 6.6 — Shared clusters per environment and region. Dashed arrows: the noisy neighbour incident and its fix](../../assets/diagrams/rendered/ch06-clusters.png){#fig-6-6 width="46%"}
 

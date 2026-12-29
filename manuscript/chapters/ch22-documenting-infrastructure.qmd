@@ -104,8 +104,8 @@ approved notations.
 **Why it is needed.** A reader who has to learn a new notation for each diagram stops reading.
 Conventions make the second diagram easier than the first.
 
-**Example.** The order platform's design had six views: context, deployment, network, data, recovery
-and security (Chapter 1).
+**Example.** The order platform's design had six views: placement, network, traffic, resilience,
+security and cost (Chapter 1). Context and deployment views map to the placement view.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The diagram for everyone. A team draws one large diagram with every component, address and flow.
@@ -198,17 +198,18 @@ filtered for a question are the ones people use.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Diagrams as code | [D2]{product=d2-lang}, [PlantUML]{product=plantuml}, [Structurizr]{product=structurizr} | Notation, model support and rendering differ |
+| Diagrams as code | [D2]{product=d2-lang}, [Mermaid]{product=mermaid}, [PlantUML]{product=plantuml}, [Structurizr]{product=structurizr} | Notation, model support and rendering differ |
+| Generators from accounts | [Cloudcraft]{product=cloudcraft} | Supported providers, filters and update frequency differ |
 | Inventories as sources | [AWS Config]{product=aws-config}, [Azure Resource Graph]{product=azure-resource-graph}, [Google Cloud Asset Inventory]{product=google-cloud-asset-inventory}, [NetBox]{product=netbox} | Coverage, query language and history differ |
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
 
-**Example.** From year 2, the order platform's deployment view was generated from infrastructure
+**Example.** From year 2, the order platform's placement view was generated from infrastructure
 code each week and compared with the account inventory.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-The generated wall chart. A team generates a diagram of every resource in 40 accounts. It has 1,800
+The generated wall chart. A team generates a diagram of every resource in 40 accounts. It has 2,500
 elements and nobody can find anything. Generate views filtered for questions.
 :::
 
@@ -236,8 +237,8 @@ significant decision: its context, the options considered, the choice and its co
 
 **Purpose.** It preserves the reasons behind the architecture.
 
-**What it includes.** A short document per decision. Status: proposed, accepted, superseded. Links
-to related decisions. Templates such as
+**What it includes.** The record that Chapter 1 describes, with its status: proposed, accepted,
+deprecated or superseded. Templates such as
 [MADR]{source=madr-contributors-markdown-architectural-decision}. Storage with the code or design.
 
 **Why it is needed.** Engineers who join later see the result without the reasons. Records let them
@@ -276,8 +277,8 @@ configuration are forgotten.
 
 **Purpose.** It preserves the history of how the architecture evolved.
 
-**What it includes.** New record linked to the old. Old record marked superseded. Reasons for the
-change. Migration consequences.
+**What it includes.** The supersession steps of Chapter 1. Migration consequences for
+infrastructure that still follows the old decision.
 
 **Why it is needed.** A decision that was right in year 1 can be wrong in year 3. Superseding it
 openly shows that the change was considered.
@@ -458,8 +459,11 @@ and regulators.
 **What it includes.** Current views and records for important services. Test results for recovery
 and failover. Change histories from repositories. Exports for auditors.
 
-**Why it is needed.** Regulators ask for evidence of resilience and control. Current, versioned
-documents answer faster than documents assembled for the audit.
+**Why it is needed.** Regulators ask for evidence of resilience and control. In the EU,
+[NIS2]{source=eu-directive-2022-2555} lists asset management among required risk measures.
+[DORA]{source=eu-regulation-2022-2554} requires financial entities to identify and map ICT assets
+and their interconnections. Current, versioned documents answer faster than documents assembled for
+the audit.
 
 ### 22.5.5 The Smallest Useful Set
 
@@ -496,11 +500,11 @@ Decide what happens when a design document passes its review date.
 ## 22.6 Worked Example — One Source for the Network Diagram {#sec-one-network-diagram}
 
 **Context and constraints.** In month 17, during the zone incident, operators used the network
-diagram to understand payment egress (Chapter 15). The diagram showed a NAT gateway in each zone, as
-designed. The account had one. Three network diagrams existed, drawn by the network, platform and
+diagram to understand payment egress (Chapter 15). The diagram showed a NAT gateway in each zone.
+The design had never required one per zone, and the account had one, in zone A. Three network diagrams existed, drawn by the network, platform and
 security teams, and none matched the accounts.
 
-**Approach.** The architect proposed one model fed by three sources, with views generated from it.
+**Approach.** The architect proposed one model fed by four sources, with views generated from it.
 
 | Source | Contribution |
 | :--- | :--- |

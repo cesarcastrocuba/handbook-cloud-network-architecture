@@ -549,13 +549,13 @@ expected load and recorded the review trigger.
 | :--- | :--- | :--- | :--- |
 | Product catalogue API | Variable load, short requests | Serverless containers | Above 40 requests per second sustained |
 | Order services | Steady load, Kubernetes operators for messaging | Managed Kubernetes platform | Platform change |
-| Image resizing | Triggered by uploads, seconds per file | Functions | Above 2 million images a month |
+| Image intake (checks, master copy) | Triggered by uploads, seconds per file | Functions | Above 2 million images a month |
 | Merchandising database | Core-based licence | Dedicated hosts with own licences | Licence renewal |
 | Nightly analytics jobs | Interruptible, heavy | Spot virtual machines with checkpoints | Spot interruptions above 10 % |
-| Supplier portal plugin runner | Supplier-provided scripts | Sandboxed container runtime | Any change of supplier access |
+| Supplier portal plugin runner | Supplier-provided scripts | Sandboxed runtime class on the Kubernetes platform | Any change of supplier access |
 
-**Decisions.** The six choices used five of the approved platforms, counting the sandboxed runtime
-as a platform of its own. The supplier portal plugin runner received the sandboxed runtime because
+**Decisions.** The six choices used four of the five approved platforms, plus the sandboxed runtime
+class of Kubernetes. The supplier portal plugin runner received the sandboxed runtime because
 suppliers uploaded their own scripts.
 
 ![Figure 5.6 — Six workloads through the decision method. Dashed arrows: the spot choice that failed in December and its fix](../../assets/diagrams/rendered/ch05-six.png){#fig-5-6 width="23%"}

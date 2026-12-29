@@ -1,5 +1,5 @@
 {
-  "commit": "ad1e496e2523c2d96a97fea3c9c674915925faac",
+  "commit": "96d774774a0287dee71da8e747a2d9829b46cf26",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -25,6 +25,9 @@
       "url": "https://aws.amazon.com/bedrock/"
     },
     "amazon-bedrock-agentcore": {
+      "aliases": [
+        "Amazon Bedrock AgentCore"
+      ],
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Amazon Bedrock AgentCore Runtime",
@@ -186,6 +189,9 @@
       "url": "https://aws.amazon.com/global-accelerator/"
     },
     "aws-kms": {
+      "aliases": [
+        "AWS KMS"
+      ],
       "category": "key-management",
       "licence": "proprietary service",
       "name": "AWS Key Management Service",
@@ -228,6 +234,9 @@
       "url": "https://learn.microsoft.com/azure/chaos-studio/"
     },
     "azure-container-apps": {
+      "aliases": [
+        "Container Apps"
+      ],
       "category": "serverless-containers",
       "licence": "proprietary service",
       "name": "Azure Container Apps",
@@ -374,6 +383,13 @@
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
     },
+    "cloudcraft": {
+      "category": "diagrams-as-code",
+      "licence": "proprietary service",
+      "name": "Cloudcraft",
+      "status": "active",
+      "url": "https://www.cloudcraft.co/"
+    },
     "cloudflare-application-services": {
       "category": "cdn",
       "licence": "proprietary service",
@@ -517,6 +533,9 @@
       "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform"
     },
     "gke-fleet-management": {
+      "aliases": [
+        "Google Kubernetes Engine fleet management"
+      ],
       "category": "kubernetes-fleet",
       "licence": "proprietary service",
       "name": "GKE fleet management",
@@ -524,6 +543,9 @@
       "url": "https://cloud.google.com/kubernetes-engine/fleet-management/docs"
     },
     "google-backup-and-dr": {
+      "aliases": [
+        "Google Cloud Backup and DR Service"
+      ],
       "category": "disaster-recovery",
       "licence": "proprietary service",
       "name": "Backup and DR Service",
@@ -573,6 +595,9 @@
       "url": "https://cloud.google.com/dns"
     },
     "google-cloud-kms": {
+      "aliases": [
+        "Google Cloud Key Management Service"
+      ],
       "category": "key-management",
       "licence": "proprietary service",
       "name": "Cloud KMS",
@@ -796,6 +821,13 @@
       "status": "active",
       "url": "https://longhorn.io/"
     },
+    "mermaid": {
+      "category": "diagrams-as-code",
+      "licence": "MIT",
+      "name": "Mermaid",
+      "status": "active",
+      "url": "https://github.com/mermaid-js/mermaid"
+    },
     "microk8s": {
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
@@ -818,6 +850,9 @@
       "url": "https://www.microsoft.com/sustainability/emissions-impact-dashboard"
     },
     "microsoft-foundry-agent-service": {
+      "aliases": [
+        "Foundry Agent Service"
+      ],
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Microsoft Foundry Agent Service",
@@ -847,6 +882,9 @@
       "url": "https://github.com/netbox-community/netbox"
     },
     "netskope-one": {
+      "aliases": [
+        "Netskope"
+      ],
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Netskope One",
@@ -1015,6 +1053,9 @@
       "url": "https://www.redhat.com/technologies/cloud-computing/openshift"
     },
     "rke2": {
+      "aliases": [
+        "SUSE Rancher Kubernetes Engine"
+      ],
       "category": "kubernetes-distribution",
       "licence": "Apache-2.0",
       "name": "RKE2",
@@ -1050,6 +1091,9 @@
       "url": "https://spinframework.dev/"
     },
     "structurizr": {
+      "aliases": [
+        "Structurizr DSL"
+      ],
       "category": "diagrams-as-code",
       "licence": "Apache-2.0 tooling; hosted service is commercial",
       "name": "Structurizr",
@@ -1113,6 +1157,9 @@
       "url": "https://wasmtime.dev/"
     },
     "zscaler-zero-trust-exchange": {
+      "aliases": [
+        "Zscaler"
+      ],
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Zscaler Zero Trust Exchange",
@@ -1123,8 +1170,12 @@
   "schema_version": "1.0",
   "sources": {
     "amazon-web-services-2025-aws-well-architected": {
+      "aliases": [
+        "Generative AI Lens"
+      ],
       "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
       "kind": "framework",
+      "label": "AWS Well-Architected Generative AI Lens",
       "title": "AWS Well-Architected Framework: Generative AI Lens",
       "year": 2025
     },
@@ -1183,6 +1234,17 @@
       "label": "Regulation (EU) 2016/679",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
+    },
+    "eu-regulation-2022-2554": {
+      "aliases": [
+        "Digital Operational Resilience Act",
+        "DORA"
+      ],
+      "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
+      "kind": "law",
+      "label": "Regulation (EU) 2022/2554",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "year": 2022
     },
     "finops-framework": {
       "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
@@ -1254,6 +1316,9 @@
       "year": 1994
     },
     "iso-iec-21031": {
+      "aliases": [
+        "ISO/IEC 21031"
+      ],
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
@@ -1270,6 +1335,9 @@
       "year": 2023
     },
     "iso-iec-25010": {
+      "aliases": [
+        "ISO/IEC 25010"
+      ],
       "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
       "kind": "standard",
       "label": "ISO/IEC 25010:2023",
@@ -1278,6 +1346,9 @@
       "year": 2023
     },
     "iso-iec-ieee-42010": {
+      "aliases": [
+        "ISO/IEC/IEEE 42010:2022"
+      ],
       "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 42010",
@@ -1496,8 +1567,20 @@
         "architecture",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "AIE": "An automated check of an architectural property."
+      },
       "definition": "An automated check that measures how well a system meets a chosen architectural characteristic, with a threshold, an owner and a mode.",
+      "example": {
+        "source": "book:AIE:14.3.1",
+        "text": "A check in the pipeline stops a change in which the pricing module uses the payment module."
+      },
+      "note": "Turns an architectural decision into a test that agents meet in the pipeline.",
+      "reviewed": "2026-12-29",
       "source": "book:CNA:4.4.1",
+      "synonyms": [
+        "Fitness function"
+      ],
       "term": "Architecture fitness function"
     },
     "autoscaling": {
@@ -1521,6 +1604,9 @@
         "cloud-infrastructure",
         "architecture"
       ],
+      "book_definitions": {
+        "SEC": "The set of systems, data and identities affected when one component or credential is compromised."
+      },
       "definition": "The share of users, services or data affected when a component fails.",
       "source": "book:CNA:15.1.4",
       "term": "Blast radius"
@@ -1597,6 +1683,9 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "SA": "Generating diagrams from text or from a model instead of drawing them by hand."
+      },
       "definition": "Diagrams described in text files that tools render, kept in version control.",
       "source": "book:CNA:22.2.1",
       "term": "Diagrams as code"
@@ -1623,6 +1712,9 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SEC": "Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service."
+      },
       "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
       "source": "book:CNA:19.4.3",
       "term": "Envelope encryption"
@@ -1632,7 +1724,15 @@
         "cloud-infrastructure",
         "architecture"
       ],
+      "book_definitions": {
+        "AIS": "The amount of failure or wrong results that a service level permits within a period.",
+        "SA": "The unreliability a service-level objective permits over its window, whether that objective is availability, latency or quality.",
+        "SW": "The amount of unreliability that a service-level objective allows over its window, used to balance change against stability."
+      },
       "definition": "The amount of unavailability an availability target allows in a period, used to balance reliability and change.",
+      "not_confused_with": [
+        "service-level"
+      ],
       "source": "book:CNA:15.5.5",
       "term": "Error budget"
     },
@@ -1641,6 +1741,9 @@
         "cloud-infrastructure",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "EA": "A tested plan for moving a service away from a provider within an acceptable time and cost."
+      },
       "definition": "A description of how a use can leave its provider, in an orderly way or in an emergency.",
       "source": "book:AIG:18.4.4",
       "term": "Exit plan"
@@ -1696,6 +1799,13 @@
         "ai",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
+        "EA": "A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits without a manual review.",
+        "SA": "The repeatable, usually automated, control that makes the standard observable in everyday delivery.",
+        "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone.",
+        "SSD": "A control that keeps teams within safe limits while letting them move fast, often automated."
+      },
       "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
       "example": {
         "source": "book:AIG:2.5.2",
@@ -1741,6 +1851,10 @@
         "governance-compliance",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "EA": "The maximum level of disruption to an important business service that an organization will accept, expressed as time or volume.",
+        "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
+      },
       "definition": "The maximum disruption that an important business service can bear, set by the business.",
       "source": "book:ECS:19.1.1",
       "term": "Impact tolerance"
@@ -1759,6 +1873,11 @@
         "cloud-infrastructure",
         "security"
       ],
+      "book_definitions": {
+        "EA": "A pre-configured cloud environment with identity, network, logging, security and tagging controls into which workloads are deployed.",
+        "SA": "The governed foundation for workloads: account or subscription hierarchy, identity, network, policy, logging, budgets and deployment baselines, established before workloads proliferate.",
+        "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
+      },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
       "source": "book:ECS:16.1.1",
       "term": "Landing zone"
@@ -1768,7 +1887,14 @@
         "cloud-infrastructure",
         "architecture"
       ],
+      "book_definitions": {
+        "AIS": "The permitted total time, distributed among the steps with an owner for each share.",
+        "SA": "The allocation of an end-to-end response objective across the segments a request traverses."
+      },
       "definition": "The division of an end-to-end latency target among the components of a request path, each with a share its owner can test.",
+      "not_confused_with": [
+        "tail-latency"
+      ],
       "source": "book:CNA:2.3.2",
       "term": "Latency budget"
     },
@@ -1777,6 +1903,10 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SEC": "Granting each identity only the permissions needed for its task, for only as long as needed.",
+        "SSD": "Granting an identity only the permissions its task requires."
+      },
       "definition": "The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.",
       "source": "book:CNA:19.2.1",
       "term": "Least privilege"
@@ -1786,6 +1916,9 @@
         "networking",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SA": "A component that distributes traffic among healthy instances, at the connection or the request level."
+      },
       "definition": "A component that receives traffic on one address and distributes it across several backend instances.",
       "source": "book:CNA:12.1.1",
       "term": "Load balancer"
@@ -1812,6 +1945,9 @@
         "networking",
         "security"
       ],
+      "book_definitions": {
+        "SSD": "A declaration of which pods may connect to which destinations in a cluster."
+      },
       "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
       "source": "book:CNA:14.5.1",
       "term": "Network policy"
@@ -1838,6 +1974,9 @@
         "networking",
         "architecture"
       ],
+      "book_definitions": {
+        "SW": "Restricting the number of requests a caller may make in a period."
+      },
       "definition": "The restriction of the number of requests a client, consumer or source can make in a period.",
       "source": "book:CNA:12.5.1",
       "term": "Rate limiting"
@@ -1847,6 +1986,9 @@
         "cloud-infrastructure",
         "data"
       ],
+      "book_definitions": {
+        "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
+      },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
       "source": "book:CNA:2.1.3",
       "term": "Recovery point objective"
@@ -1856,6 +1998,9 @@
         "cloud-infrastructure",
         "data"
       ],
+      "book_definitions": {
+        "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
+      },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
       "source": "book:CNA:2.1.3",
       "term": "Recovery time objective"
@@ -1916,6 +2061,10 @@
         "cloud-infrastructure",
         "architecture"
       ],
+      "book_definitions": {
+        "DIR": "Step-by-step technical instructions for one task, such as isolating a host, used within playbooks.",
+        "SW": "A documented procedure for diagnosing and responding to a specific alert or operational situation."
+      },
       "definition": "A documented procedure for an operational task or failure, with steps, decisions and commands.",
       "source": "book:CNA:22.4.1",
       "term": "Runbook"
@@ -1925,6 +2074,10 @@
         "networking",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SA": "An infrastructure layer of proxies and a control plane applying identity, encryption, traffic policy and telemetry between services.",
+        "SEC": "An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization."
+      },
       "definition": "An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.",
       "source": "book:CNA:14.2.1",
       "term": "Service mesh"
@@ -1942,6 +2095,10 @@
         "cloud-infrastructure",
         "security"
       ],
+      "book_definitions": {
+        "SA": "The per-service split of security and operational duties between the provider and the customer.",
+        "SEC": "The division of security responsibilities between a cloud or SaaS provider and its customer."
+      },
       "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
       "source": "book:CNA:3.3.1",
       "term": "Shared responsibility model"
@@ -1951,6 +2108,9 @@
         "cloud-infrastructure",
         "architecture"
       ],
+      "book_definitions": {
+        "EA": "A Green Software Foundation specification that expresses software emissions as a rate per functional unit."
+      },
       "definition": "The emissions of software expressed per unit of work, such as per order or per request (SCI).",
       "source": "book:CNA:23.3.2",
       "term": "Software carbon intensity"
@@ -2013,6 +2173,9 @@
         "cloud-infrastructure",
         "architecture"
       ],
+      "book_definitions": {
+        "SA": "Cloud providers publish well-architected frameworks that structure workload reviews around pillars such as security, reliability, performance, cost, operations and sustainability."
+      },
       "definition": "A provider's structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars.",
       "source": "book:CNA:4.2.1",
       "term": "Well-architected framework"
@@ -2022,6 +2185,11 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SA": "The identity of a service, job or agent, authenticated without a human.",
+        "SEC": "An identity issued by a platform to a running workload, used instead of static secrets.",
+        "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
+      },
       "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
       "source": "book:ECS:16.3.4",
       "term": "Workload identity"

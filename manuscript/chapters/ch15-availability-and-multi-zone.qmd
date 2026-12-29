@@ -534,8 +534,8 @@ zones. The batch scheduler moved to a managed service.
 
 **Failure scenario.** During the zone incident, the checkout services in zones B and C kept running.
 All their calls to the payment provider went through the NAT gateway in zone A, which was down.
-Operators changed the routes by hand after 38 minutes. The session cache also failed over, logging
-out customers who were shopping.
+Operators changed the routes by hand after 38 minutes. The single cache node was replaced in another
+zone, logging out customers who were shopping.
 
 **Outcome.** The fixes were in place by month 19, and the zone isolation game day began the
 following quarter. Its first run found one more zonal resource, a log forwarder, which was also

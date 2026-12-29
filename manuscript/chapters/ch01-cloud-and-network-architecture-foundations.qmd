@@ -549,7 +549,7 @@ review.
 | Requirements and constraints | 2 | Quality targets, load model, guardrails read | Peak load in December about four times the yearly average |
 | Options and spikes | 2 | Three spikes: database failover, cluster startup, cross-region latency | Managed database failover took 2 to 4 minutes |
 | Views and records | 1 | Six views, 31 decision records | Identity service in one region only |
-| Reviews | 1 | Design authority approval with three conditions | Second-region recovery to be tested before go-live |
+| Reviews | 1 | Design authority approval with three conditions | Second-region recovery to be tested within six months of go-live |
 
 **Decisions.** The order services ran on a managed Kubernetes service in three zones of the primary
 region (Chapter 6). The order database used a managed relational service with a standby in another
@@ -557,12 +557,13 @@ zone and a replica in the second region (Chapter 7). Traffic entered through the
 content delivery and web protection service, then a regional load balancer (Chapters 12 and 13).
 Nine decisions became automated checks.
 
-![Figure 1.6 — The order platform design: one region active, a second region for recovery. Dashed arrows: the dependency found in review and its fix](../../assets/diagrams/rendered/ch01-design.png){#fig-1-6 width="45%"}
+![Figure 1.6 — The order platform design: one region active, a second region for recovery. Dashed arrows: the failover path, and the dependency found in review with its fix](../../assets/diagrams/rendered/ch01-design.png){#fig-1-6 width="45%"}
 
 **Failure scenario.** The resilience view showed that the platform signed customers in through an
 identity service running only in the primary region. A regional failure would have left the second
 region unable to accept logins. The design authority made a second-region identity deployment a
-condition for go-live.
+condition for go-live. The third condition required a load test at the planned Black Friday volume
+before go-live (Chapter 10).
 
 **Outcome.** The order database moved in month 9 of year 1, and the web shop and APIs followed in
 month 10. The old virtual machines were switched off in month 11. The platform's first regional

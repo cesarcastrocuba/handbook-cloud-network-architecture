@@ -102,8 +102,9 @@ and carbon per unit. Incidents and recovery times. Debt items open and closed.
 **Why it is needed.** Without measures, modernization becomes a list of good intentions. With them,
 it becomes a trend that teams can see.
 
-**Example.** Between years 1 and 3, the order platform moved its last reporting component from
-virtual machines to containers. It upgraded its cluster version three times without an emergency.
+**Example.** Between years 1 and 3, the order platform moved search from virtual machines to a
+managed service and retired its last virtual machines. From year 2 it upgraded its cluster version
+three times a year without an emergency.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The rewrite that never shipped. A team stops improving its solution to build a new version from

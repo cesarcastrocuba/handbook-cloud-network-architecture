@@ -504,8 +504,8 @@ Decide what happens when a change raises a solution's cost above a threshold.
 ## 18.6 Worked Example — A Design That Halved Transfer Charges {#sec-halved-transfer-charges}
 
 **Context and constraints.** In year 2 the order platform and the data platform paid about EUR
-41,000 a month in data transfer and processing charges. That was the third-largest cost of the order
-platform. Nobody could say which flows caused it.
+41,000 a month in data transfer and processing charges. Its order platform share was the platform's
+third-largest cost. Nobody could say which flows caused it.
 
 **Approach.** The architect added volumes and charges to the main data flows in the network view.
 
@@ -513,7 +513,7 @@ platform. Nobody could say which flows caused it.
 | :--- | :--- | :--- |
 | Data platform reading order archives through NAT | About EUR 14,000 | Gateway endpoint for object storage |
 | Event broker replication and consumers across zones | About EUR 11,000 | Consumers read from replicas in their own zone |
-| Service calls across zones | About EUR 7,000 | Topology-aware routing, balanced instances per zone |
+| Service calls across zones | About EUR 7,000 | Same-zone routing preference, balanced instances per zone |
 | Replication to the second region | About EUR 6,000 | Compression enabled; unchanged otherwise |
 | Other | About EUR 3,000 | No change |
 
@@ -522,14 +522,14 @@ from compression.
 
 ![Figure 18.6 — Transfer charges by flow. Dashed arrows: the zone routing overload and its fix](../../assets/diagrams/rendered/ch18-transfercase.png){#fig-18-6 width="26%"}
 
-**Failure scenario.** Two weeks after topology-aware routing was enabled, one zone had fewer pods of
-the inventory service after a node replacement. Routing kept sending that zone's traffic to its own
-pods, which overloaded. Inventory latency in that zone rose to three seconds for 20 minutes.
+**Failure scenario.** Two weeks after same-zone routing was enabled, one zone had fewer pods of the
+inventory service after a node replacement. Same-zone preference (PreferClose) kept sending that
+zone's traffic to its own pods, which overloaded. Inventory latency in that zone rose to three seconds for 20 minutes.
 
-**Outcome.** The service gained a minimum number of pods per zone, and routing fell back to all
-zones when instances were unbalanced. Transfer and processing charges fell to about EUR 19,000 a
-month. The flow volumes became part of the network view, and a fitness function warned on new
-storage traffic through NAT.
+**Outcome.** The service gained a minimum number of pods per zone. It moved to proportional
+topology-aware routing, which falls back to all zones when instances are unbalanced. Transfer and
+processing charges fell to about EUR 19,000 a month. The flow volumes became part of the network
+view, and a fitness function warned on new storage traffic through NAT.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Cost-Aware Infrastructure Design"}
 - [ ] Each design names its top cost drivers and a unit cost target.

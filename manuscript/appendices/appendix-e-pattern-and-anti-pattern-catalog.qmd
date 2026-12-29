@@ -207,7 +207,7 @@ Each anti-pattern comes from the Common Pitfall of a section. The first column g
 | The raw copy | A team copies all order events to a second provider every night for one weekly report. Transfer charges exceed the cost of the report's compute ten times over. Move results, not raw data. | 21.4 |
 | Portability for everything | A strategy requires every solution to be portable. Teams spend a year on abstractions and deliver little else. Price portability per solution and layer. | 21.5 |
 | The diagram for everyone | A team draws one large diagram with every component, address and flow. Nobody can read it, so nobody updates it. Draw focused views for named readers. | 22.1 |
-| The generated wall chart | A team generates a diagram of every resource in 40 accounts. It has 1,800 elements and nobody can find anything. Generate views filtered for questions. | 22.2 |
+| The generated wall chart | A team generates a diagram of every resource in 40 accounts. It has 2,500 elements and nobody can find anything. Generate views filtered for questions. | 22.2 |
 | The decision in a chat | A team decides to use one zone for a batch component in a chat thread. A year later, during a zone incident, nobody knows it was deliberate. Record decisions where the design lives. | 22.3 |
 | The runbook with screenshots | A runbook guides operators through console screens with screenshots. The console changed twice since, and operators get lost at 03:00. Use commands and automation. | 22.4 |
 | The document graveyard | A wiki holds 300 infrastructure pages, most last edited years ago. Engineers stop trusting any of them and ask colleagues instead. Keep a small set with dates and owners. | 22.5 |

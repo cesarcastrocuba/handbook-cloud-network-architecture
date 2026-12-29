@@ -378,7 +378,7 @@ provider in the time the exit plan requires.
 **What it includes.** Regular exports to another provider or location. Restore and query tests on
 the exported data. Times measured against the plan. Contracts on export assistance.
 
-**Why it is needed.** The retailer's first yearly restore test at a regional provider took 31 hours
+**Why it is needed.** The retailer's first yearly restore test at a European provider took 31 hours
 against a 24-hour target. The *Enterprise Cloud Strategy Handbook*, Chapter 18 (Concentration, Exit
 and Provider Risk), describes the test. Evidence shows the gap.
 
@@ -396,7 +396,7 @@ enterprise-controlled keys. Transfer paths that stay in the area. Records of cop
 must cover it.
 
 **Example.** The order archive was kept in an open table format in object storage. Its daily export
-to a regional provider supported the exit plan.
+to a European provider supported the exit plan.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The raw copy. A team copies all order events to a second provider every night for one weekly report.
@@ -524,7 +524,9 @@ came from provider modules.
 
 ![Figure 21.6 — Analytics in a second cloud. Dashed arrows: the raw data transfer and its fix](../../assets/diagrams/rendered/ch21-secondcloud.png){#fig-21-6 width="53%"}
 
-**Failure scenario.** The first run took 14 hours instead of four. The job also read six terabytes
+**Failure scenario.** The first weekly forecast run took 14 hours instead of four. It was the
+forecast, not the retraining (the *Enterprise Cloud Strategy Handbook*, Chapter 22 (AI and
+Accelerated Infrastructure Strategy)). The job also read six terabytes
 of clickstream events, which were not in the exports, directly from the primary provider's storage.
 Transfer charges for that one run were larger than the job's monthly compute cost.
 

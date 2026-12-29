@@ -517,7 +517,7 @@ orders than the year before. Checkout had to stay below 800 ms at the 95th perce
 
 | Item | Plan |
 | :--- | :--- |
-| Peak orders | About 210,000 on Black Friday, peak hour about 4.5 times the yearly average |
+| Peak orders | About 210,000 on Black Friday; peak hour about 12 times the yearly average hour, three times a normal December peak hour |
 | Checkout services | Scaled in advance to plan plus 50 % headroom, six hours before the start |
 | Database | Larger instance for the month; read replica for catalogue reads |
 | Search and quotas | Quotas raised six weeks before (Chapter 3) |
@@ -535,8 +535,9 @@ new connection for each call, and the load test had stubbed the provider, so egr
 tested.
 
 **Outcome.** Operators added two NAT addresses per zone, and errors stopped. The payment adapter
-gained a connection pool the following week. Checkout stayed at 620 ms at the 95th percentile
-through the peak. Later load tests used the provider's test environment, so egress was part of every
+gained a connection pool the following week. Checkout stayed at 620 ms at the 95th percentile on
+Black Friday. The next day, a regional outage moved checkout to the second region (Chapter 16).
+Later load tests used the provider's test environment, so egress was part of every
 test.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Performance, Capacity and Observability"}

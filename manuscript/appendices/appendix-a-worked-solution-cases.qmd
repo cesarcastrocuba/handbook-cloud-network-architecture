@@ -24,7 +24,7 @@ All figures are illustrative. They describe a fictitious company and are not ben
 
 | Aspect | Go-live (years 1–2) | Year 3 |
 | :--- | :--- | :--- |
-| Compute | Managed Kubernetes in three zones; reporting on two virtual machines | Shared clusters only; last virtual machines retired in month 34 |
+| Compute | Managed Kubernetes in three zones; search on 12 virtual machines until month 20; four virtual machines for invoices and carrier file transfer | Shared clusters only; last virtual machines retired in month 34 |
 | Regional failover | 5 hours 40 minutes in month 14, with manual steps | 1 hour 50 minutes from the decision in tests; used in the year 3 outage |
 | Traffic entry | Regional balancer, manual DNS change for failover | Global anycast entry, weights moved in steps |
 | Service networking | Flat cluster network | Default deny, strict mutual TLS for all 38 services |
@@ -54,18 +54,18 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | Fact | Value | Chapters |
 | :--- | :--- | :--- |
 | Online orders | About 38,000 on a normal day; about 190,000 on Black Friday, about 210,000 planned in year 3 | 4, 17 |
-| December peak | Peak hour about four times the yearly average | 2, 17 |
+| December peak | Peak hour about four times the yearly average hour; Black Friday peak hour about 12 times | 2, 17 |
 | Order platform targets | 99.9 % a month; checkout below 800 ms at the 95th percentile; no data loss and minutes of interruption for a zone failure; RPO 5 minutes and RTO 1 hour for database corruption; RPO 5 minutes and RTO 4 hours for a regional failure; 24 hours for a destructive attack | 2, 16 |
 | Order platform design | Six weeks, six views, 31 decision records, nine automated checks | 1 |
 | Load per order | About nine service calls and four database writes | 2, 14, 17 |
 | Order database | Managed relational engine; standby in another zone; replica in the second EU region with lag below 20 seconds | 7, 16 |
 | Shared clusters | Four shared (production and non-production in two regions) and two dedicated (data, AI) | 6 |
 | Order platform network | A /20 per region; non-routed /16 pod range per cluster; about 1,400 routable addresses used | 10 |
-| Colocation hubs | Two, each with two 10 Gbit/s interconnects to two provider locations | 10, 11 |
+| Colocation hubs | Two by month 24, each with two 10 Gbit/s interconnects to two provider locations; in year 1 the data centre hub had one 1 Gbit/s interconnect | 10, 11 |
 | Store platform | About 150 of 220 stores in year 2; offline design 4 hours after year 3 | 9 |
 | Regional failover | 5 hours 40 minutes in month 14; 1 hour 50 minutes in month 20 | 1, 12, 16 |
 | Zone incident | Month 17; card payments failed for 38 minutes | 15 |
-| Mesh | 38 services in strict mutual TLS by month 21 | 14 |
+| Mesh | 38 services in strict mutual TLS by month 24 | 14 |
 | Peak week, year 3 | Checkout 620 ms at the 95th percentile; 2 % of payments failed for 25 minutes on Black Friday | 17 |
 | Transfer charges | About EUR 41,000 to about EUR 19,000 a month | 18 |
 | Rebuild exercises | 34 hours in month 27; 22 hours in month 33 | 16 |

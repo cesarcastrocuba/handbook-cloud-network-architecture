@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; w [label="Six workloads"]; m [class="focal", label="Decision method:\nfour questions"]; c [label="Choices: 5\nplatforms used"]; s [label="Analytics on spot\nmachines"]; d [label="December: spot\nscarce, jobs late"]; f [label="Fix: on-demand\nfallback, deadline"]; w -> m; m -> c; c -> s; s -> d [style=dashed]; d -> f [style=dashed];
+ rankdir=TB; w [label="Six workloads"]; m [class="focal", label="Decision method:\nfour questions"]; c [label="Choices: 4 platforms\n+ sandbox class"]; s [label="Analytics on spot\nmachines"]; d [label="December: spot\nscarce, jobs late"]; f [label="Fix: on-demand\nfallback, deadline"]; w -> m; m -> c; c -> s; s -> d [style=dashed]; d -> f [style=dashed];
 }

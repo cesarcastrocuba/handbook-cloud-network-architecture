@@ -60,7 +60,8 @@ Passthrough of encrypted traffic without terminating TLS. Very high throughput a
 latency. Source address preservation, depending on the service.
 
 **Why it is needed.** Layer 4 suits databases, message brokers, custom protocols and cases where TLS
-must end at the backend. It cannot route by path or header.
+must end at the backend. It cannot route by path or header. Long-lived HTTP/2 and gRPC connections
+defeat per-connection balancing. Balance them per request at layer 7.
 
 ### 12.1.3 Layer 7 Load Balancing
 
@@ -86,6 +87,8 @@ whether they can receive traffic.
 **What it includes.** A probe protocol, path and interval. Thresholds for marking a backend
 unhealthy and healthy again. Readiness checks that test what the instance needs to serve. Separate
 liveness checks that only show the process is running. Timeouts shorter than the interval.
+Connection draining, which lets in-flight requests finish before a backend leaves the pool. Slow
+start for new backends. Session affinity only where state cannot move.
 
 **Why it is needed.** A health check that returns success while the instance cannot reach its
 database sends traffic to a broken backend. A check that tests every dependency can remove all
@@ -167,8 +170,9 @@ forwards traffic to the chosen region over the provider's network.
 **Purpose.** It gives fast failover without waiting for DNS caches.
 
 **What it includes.** One global address. Edge locations that terminate connections near users.
-Health-based forwarding to regional backends. TLS termination at the edge. Integration with CDN and
-web protection (Chapter 13).
+Health-based forwarding to regional backends. Layer 7 anycast services terminate TLS at the edge;
+network-layer accelerators pass TLS through to regional balancers. Integration with CDN and web
+protection (Chapter 13).
 
 **Why it is needed.** Anycast balancers shift traffic in seconds because clients keep the same
 address. They are provider-specific, and a solution in two providers needs DNS steering above them.
@@ -269,8 +273,9 @@ from ingress resources to Gateway API resources.
 chosen and tested. Routes created alongside existing ingress. Traffic moved host by host. Old
 controllers removed once unused.
 
-**Why it is needed.** Some widely used ingress controllers have reached end of life. A planned move
-is cheaper than an emergency one when security fixes stop.
+**Why it is needed.** The Kubernetes project's own NGINX-based ingress controller stopped receiving
+releases and security fixes in March 2026. Clusters that still run it need a planned move. A
+planned move is cheaper than an emergency one.
 
 ### 12.3.4 Where the Cluster Entry Sits
 
@@ -361,7 +366,9 @@ to model providers.
 
 **Purpose.** They control how agents use tools and how applications use models.
 
-**What it includes.** Model gateways with routing, quotas and cost tracking (Chapter 8). Tool
+**What it includes.** Model gateways with routing, quotas and cost tracking (Chapter 8). For
+self-hosted models, the Gateway API Inference Extension adds routing that is aware of model server
+load. Tool
 gateways that expose enterprise APIs to agents with narrow scopes. Logs of every call. Rate limits
 tuned to agent behaviour, which can be bursty.
 
@@ -403,6 +410,7 @@ a slowdown into an outage.
 | :--- | :--- | :--- |
 | Managed load balancers | [Elastic Load Balancing]{product=aws-elastic-load-balancing}, [Azure Load Balancer]{product=azure-load-balancer}, [Azure Application Gateway]{product=azure-application-gateway}, [Cloud Load Balancing]{product=google-cloud-load-balancing} | Layers supported, global or regional scope and integration with web protection differ |
 | Global entry services | [AWS Global Accelerator]{product=aws-global-accelerator}, [Azure Front Door]{product=azure-front-door}, [Cloud Load Balancing]{product=google-cloud-load-balancing} global modes | Anycast or DNS, edge features and failover speed differ |
+| DNS steering | [Amazon Route 53]{product=amazon-route-53} routing policies, [Cloud DNS]{product=google-cloud-dns} routing policies | Policy types, health checks and record limits differ |
 | Gateway API implementations | [Envoy Gateway]{product=envoy-gateway}, [Istio]{product=istio}, [NGINX Gateway Fabric]{product=nginx-gateway-fabric}, [Traefik Proxy]{product=traefik} | Supported route types, policies and operating model differ |
 | API gateways | [Amazon API Gateway]{product=amazon-api-gateway}, [Apigee]{product=apigee}, [Azure API Management]{product=azure-api-management}, [Kong Gateway]{product=kong-gateway} | Hosting model, portal, policy language and pricing differ |
 
@@ -413,8 +421,8 @@ documentation.
 Internal service calls went through the cluster gateway and did not touch the API gateway.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Retries everywhere. The API gateway, the cluster gateway, the mesh and the client library each retry
-failed calls three times. A slow inventory service receives 81 calls for each user request and fails
+Retries everywhere. The API gateway, the cluster gateway, the mesh and the client library each try
+a failed call up to three times in all. A slow inventory service receives 81 calls for each user request and fails
 completely. Retry at one layer only.
 :::
 
@@ -543,7 +551,9 @@ database, so traffic could move only after the replica in the second region was 
 | Store systems | Follow the order platform's address | Through the global address |
 
 **Decisions.** A global anycast balancer replaced the DNS change. One runbook command moved checkout
-weights. The standby cluster scaled up before the first step.
+weights. The standby cluster scaled up before the first step. The CDN ended client TLS and applied
+web protection. The regional balancer re-encrypted to the gateway. The gateway owned routing and
+timeouts. Only the client library retried.
 
 ![Figure 12.6 — Shifting checkout between regions. Dashed arrows: the first drill without scaling and the fix](../../assets/diagrams/rendered/ch12-shift.png){#fig-12-6 width="51%"}
 

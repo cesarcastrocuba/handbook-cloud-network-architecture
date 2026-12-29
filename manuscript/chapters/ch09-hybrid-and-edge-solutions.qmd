@@ -505,8 +505,8 @@ and wiping rules prevent data leaks from discarded nodes.
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
 
-**Example.** The retailer's store fleet used rings of a lab, 12 pilot stores and regional groups. A
-till update reached all stores in 2 days instead of 3 weeks before the platform.
+**Example.** The retailer's store fleet used rings of a lab, the 12 pilot stores, then the other
+stores in waves by country. A till update reached all stores in 2 days instead of 3 weeks before the platform.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Desired state with local edits. A store technician changes a setting on a node to fix a printer. The
@@ -550,7 +550,7 @@ avoid many stores returning at once.
 
 **Failure scenario.** At 1 hour 10 minutes, handheld sessions expired. The handhelds tried to renew
 tokens with the central identity service, failed, and logged staff out. Stock checks and shelf
-replenishment stopped in the three stores. Monthly 1-hour tests had never run long enough to see it.
+replenishment stopped in the three stores. Monthly tests ran 1 hour, half the 2-hour requirement, and never reached the expiry.
 
 **Outcome.** After the fix, a second 4-hour test passed for every function. When the regional outage
 of year 3 left stores offline for 3 hours 20 minutes, handhelds kept working. WAN-off tests became

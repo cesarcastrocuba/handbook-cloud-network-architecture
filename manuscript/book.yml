@@ -11,6 +11,7 @@ chapters:
   - chapters/ch05-choosing-compute.qmd
   - chapters/ch06-kubernetes-platform-architecture.qmd
   - chapters/ch07-storage-and-stateful-workloads.qmd
+  - chapters/ch08-infrastructure-for-ai-accelerators-and-agent-sandboxes.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

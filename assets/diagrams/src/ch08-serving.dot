@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Applications\nand agents"]; g [class="focal", label="Model gateway"]; m [label="Managed model\nservice: provider\nruns the model"]; s [label="Self-served model:\nmodel server on\nthe AI cluster"]; e [label="Edge model\non store nodes"]; a -> g; g -> m; g -> s; e -> a [style=dashed];
+}

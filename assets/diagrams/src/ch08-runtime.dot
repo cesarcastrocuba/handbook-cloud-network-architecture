@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="User or event"]; r [class="focal", label="Agent runtime:\nsession, loop,\nstate"]; m [label="Model gateway"]; t [label="Tools: APIs\nwith scoped\nidentities"]; x [label="Sandbox for\ngenerated code"]; u -> r; r -> m; r -> t; r -> x;
+}

@@ -2,6 +2,22 @@
   "commit": "96186cdc495c7fb954925bf7eceab60eb107aef4",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
+    "amazon-bedrock": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Amazon Bedrock",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/"
+    },
+    "amazon-bedrock-agentcore": {
+      "category": "agent-runtime",
+      "licence": "proprietary service",
+      "name": "Amazon Bedrock AgentCore Runtime",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/agentcore/"
+    },
     "amazon-ecs": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -18,6 +34,14 @@
       "status": "active",
       "url": "https://aws.amazon.com/eks/"
     },
+    "amd-instinct": {
+      "category": "accelerator",
+      "licence": "proprietary hardware",
+      "name": "AMD Instinct",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.amd.com/en/products/accelerators/instinct.html"
+    },
     "aws-fargate": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -26,6 +50,13 @@
       "status": "active",
       "url": "https://aws.amazon.com/fargate/"
     },
+    "aws-trainium": {
+      "category": "accelerators-in-hyperscaler-clouds",
+      "licence": "proprietary",
+      "name": "AWS Trainium",
+      "status": "active",
+      "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
+    },
     "azure-container-apps": {
       "category": "serverless-containers",
       "licence": "proprietary service",
@@ -33,6 +64,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-apps/"
+    },
+    "azure-container-apps-dynamic-sessions": {
+      "category": "agent-runtime",
+      "licence": "proprietary service",
+      "name": "Azure Container Apps dynamic sessions",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/container-apps/sessions"
     },
     "azure-container-instances": {
       "category": "container-service",
@@ -82,6 +121,30 @@
       "status": "active",
       "url": "https://cloudnative-pg.io/"
     },
+    "daytona": {
+      "category": "agent-sandbox",
+      "licence": "AGPL-3.0; hosted service commercial",
+      "name": "Daytona",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.daytona.io/"
+    },
+    "docker-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary",
+      "name": "Docker Sandboxes",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.docker.com/ai/sandboxes/"
+    },
+    "e2b": {
+      "category": "agent-sandbox",
+      "licence": "Apache-2.0; hosted service commercial",
+      "name": "E2B",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://e2b.dev/"
+    },
     "firecracker": {
       "category": "microvm",
       "licence": "Apache-2.0",
@@ -89,6 +152,15 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
+    },
+    "gemini-enterprise-agent-platform": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Gemini Enterprise Agent Platform",
+      "notes": "Formerly Vertex AI.",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform"
     },
     "gke-fleet-management": {
       "category": "kubernetes-fleet",
@@ -105,6 +177,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://cloud.google.com/run"
+    },
+    "google-cloud-tpu": {
+      "category": "accelerators-in-hyperscaler-clouds",
+      "licence": "proprietary service",
+      "name": "Google Cloud TPU",
+      "status": "active",
+      "url": "https://cloud.google.com/tpu"
     },
     "google-kubernetes-engine": {
       "category": "managed-kubernetes",
@@ -152,6 +231,14 @@
       "status": "active",
       "url": "https://knative.dev/"
     },
+    "kserve": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "KServe",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://kserve.github.io/website/"
+    },
     "longhorn": {
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
@@ -166,6 +253,37 @@
       "name": "MicroK8s",
       "status": "active",
       "url": "https://microk8s.io/"
+    },
+    "microsoft-foundry-agent-service": {
+      "category": "agent-runtime",
+      "licence": "proprietary service",
+      "name": "Microsoft Foundry Agent Service",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-foundry/agents/overview"
+    },
+    "microsoft-foundry-models": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Microsoft Foundry Models",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-foundry/concepts/foundry-models-overview"
+    },
+    "modal-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary service",
+      "name": "Modal Sandboxes",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://modal.com/docs/guide/sandbox"
+    },
+    "nvidia-data-center-gpus": {
+      "category": "accelerators-in-hyperscaler-clouds",
+      "licence": "proprietary hardware",
+      "name": "NVIDIA data centre GPUs",
+      "status": "active",
+      "url": "https://www.nvidia.com/en-us/data-center/"
     },
     "open-cluster-management": {
       "category": "kubernetes-fleet",
@@ -239,6 +357,14 @@
       "status": "active",
       "url": "https://rook.io/"
     },
+    "sglang": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "SGLang",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.sglang.ai/"
+    },
     "spin": {
       "category": "webassembly",
       "licence": "Apache-2.0",
@@ -254,6 +380,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://vitess.io/"
+    },
+    "vllm": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "vLLM",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.vllm.ai/"
     },
     "wasmedge": {
       "category": "webassembly",
@@ -736,6 +870,16 @@
       "definition": "The allocation of address space to regions, clouds, sites and environments in a hierarchy.",
       "source": "book:ECS:13.1.2",
       "term": "Address plan"
+    },
+    "agent-sandbox": {
+      "areas": [
+        "ai",
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.",
+      "source": "book:CNA:8.4.1",
+      "term": "Agent sandbox"
     },
     "architecture-fitness-function": {
       "areas": [

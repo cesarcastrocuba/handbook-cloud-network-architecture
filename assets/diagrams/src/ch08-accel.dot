@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [label="GPUs"]; c [label="Provider-designed\nchips"]; i [class="focal", label="Accelerator\ninstance families"]; o [label="On-demand"]; r [label="Reservations and\ncapacity blocks"]; s [label="Spot capacity"]; g -> i; c -> i; i -> o; i -> r; i -> s;
+}

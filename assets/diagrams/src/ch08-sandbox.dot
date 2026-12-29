@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Standard container"]; g [label="Sandboxed container\nruntime"]; m [class="focal", label="MicroVM per\nsession"]; s [label="Managed sandbox\nservice"]; v [label="Separate account\nand network"]; c -> g; g -> m; m -> s [style=dashed]; m -> v;
+}

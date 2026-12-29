@@ -303,7 +303,8 @@ item, so both targets must be stated.
 
 **Example.** The retailer set a latency budget for checkout. It gave 80 ms to reach the entry point
 and 20 ms to entry and load balancing. Services had 400 ms, the database 150 ms and payment calls
-150 ms. The first test showed the database step at 310 ms, from 11 queries per checkout.
+150 ms. The first test showed the database step at 310 ms, from 14 queries per checkout. The team
+cut them to 6 before go-live.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Budgets only for the happy path. Store stock lookups meet their target on fibre. On the cellular

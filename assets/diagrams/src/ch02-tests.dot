@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Requirement\nwith a number"]; t [class="focal", label="Test: load, failover,\nrestore, policy"]; p [label="Before go-live"]; c [label="Continuously or\non a schedule"]; f [label="Finding: fix\ndesign or target"]; r -> t; t -> p; t -> c; p -> f [style=dashed]; c -> f [style=dashed];
+}

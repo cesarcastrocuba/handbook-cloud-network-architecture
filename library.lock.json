@@ -253,6 +253,14 @@
       "url": "https://www.iso.org/standard/80351.html",
       "year": 2023
     },
+    "iso-iec-25010": {
+      "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
+      "kind": "standard",
+      "label": "ISO/IEC 25010:2023",
+      "title": "Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model",
+      "url": "https://www.iso.org/standard/78176.html",
+      "year": 2023
+    },
     "iso-iec-27001": {
       "aliases": [
         "ISO/IEC 27001"
@@ -822,6 +830,14 @@
       "source": "book:AIG:2.5.2",
       "term": "Guardrail"
     },
+    "headroom": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.",
+      "source": "book:CNA:2.2.4",
+      "term": "Headroom"
+    },
     "hybrid-stack": {
       "areas": [
         "cloud-infrastructure"
@@ -958,6 +974,15 @@
       "definition": "A system too large, old or specific for standard migration methods, such as a mainframe or a heavily customized enterprise package.",
       "source": "book:ECS:9.3.1",
       "term": "Large legacy platform"
+    },
+    "latency-budget": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The division of an end-to-end latency target among the components of a request path, each with a share its owner can test.",
+      "source": "book:CNA:2.3.2",
+      "term": "Latency budget"
     },
     "licence-metric": {
       "areas": [
@@ -1392,6 +1417,15 @@
       "definition": "A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.",
       "source": "book:ECS:11.2.1",
       "term": "SD-WAN"
+    },
+    "solution-infrastructure-design": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.",
+      "source": "book:CNA:1.1.1",
+      "term": "Solution infrastructure design"
     },
     "sovereign-partition": {
       "areas": [

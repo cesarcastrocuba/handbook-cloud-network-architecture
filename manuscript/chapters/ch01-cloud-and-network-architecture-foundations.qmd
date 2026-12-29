@@ -3,7 +3,7 @@ title: "1. Cloud and Network Architecture Foundations"
 profile: standard
 ---
 
-# 1. Cloud and Network Architecture Foundations {#sec-cna-foundations}
+# 1. Cloud and Network Architecture Foundations {#sec-foundations}
 
 A strategy says which providers, places and networks the enterprise uses. A solution still needs
 someone to decide how its compute, storage and networks fit together. That person is the cloud and
@@ -36,8 +36,8 @@ describes what falls inside it.
 
 ### 1.1.1 The Solution Infrastructure Design
 
-**Definition.** The solution infrastructure design is the set of decisions on where a solution runs,
-how its parts connect and how it meets its targets.
+**Definition.** The [solution infrastructure design]{term=solution-infrastructure-design} is the set
+of decisions on where a solution runs, how its parts connect and how it meets its targets.
 
 **Purpose.** It makes one person accountable for infrastructure choices that span teams.
 
@@ -536,9 +536,9 @@ Decide how much prototyping a solution design should include.
 **Context and constraints.** In year 1 the retailer replaced its online order service with a new
 order platform. The old service ran on virtual machines in the primary cloud. Online ordering was an
 important business service with an impact tolerance of 4 hours. The order database needed a recovery
-point of 5 minutes and a recovery time of 1 hour (the *Data Architecture Handbook*, Chapter 18
-({DA:18})). The strategy set two EU regions of the primary provider, a landing zone and an
-enterprise network with hubs in colocation.
+point of 5 minutes and a recovery time of 1 hour. The *Data Architecture Handbook*, Chapter 18
+(Backup, Restore and Disaster Recovery) ({DA:18}), sets these targets. The strategy set two EU
+regions of the primary provider, a landing zone and an enterprise network with hubs in colocation.
 
 **Approach.** A cloud and network architect owned the infrastructure design. The design followed the
 working method: requirements, constraints, options with three spikes, views and records, then

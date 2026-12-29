@@ -5,6 +5,7 @@ front:
   - front-matter/cloud-strategist-role.qmd
 chapters:
   - chapters/ch01-cloud-and-network-architecture-foundations.qmd
+  - chapters/ch02-infrastructure-requirements.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

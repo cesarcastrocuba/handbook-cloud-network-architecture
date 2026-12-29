@@ -42,8 +42,8 @@ performance, that describes how well it works.
 
 **What it includes.** Availability, recovery, performance, capacity, security, cost and operability.
 A source for each target: an impact tolerance, a service level, a contract or a law. An owner who
-can trade one attribute against another. [ISO/IEC 25010]{source=iso-iec-25010} defines a product
-quality model with nine characteristics.
+can trade one attribute against another. [ISO/IEC 25010:2023]{source=iso-iec-25010} defines a
+product quality model with nine characteristics.
 
 **Why it is needed.** Quality attributes compete. More regions raise availability and cost; more
 encryption raises security and latency. Stating them together lets owners choose the trade-off.
@@ -588,4 +588,4 @@ rollout wave. The monthly WAN-off test in pilot stores became part of operations
   recovery objectives for data stores.
 - *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): security
   requirements for cloud designs.
-- [ISO/IEC 25010]{source=iso-iec-25010}: the product quality model and its characteristics.
+- [ISO/IEC 25010:2023]{source=iso-iec-25010}: the product quality model and its characteristics.

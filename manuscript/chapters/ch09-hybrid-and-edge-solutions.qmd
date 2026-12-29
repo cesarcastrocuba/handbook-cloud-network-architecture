@@ -500,7 +500,7 @@ and wiping rules prevent data leaks from discarded nodes.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| GitOps and fleet delivery for edge clusters | [Argo CD]{product=argo-cd}, [Flux]{product=flux}, [KubeEdge]{product=kubeedge}, [Rancher Fleet]{product=rancher-fleet} | Scale of fleets, offline behaviour and device support differ |
+| GitOps and fleet delivery for edge clusters | [Argo CD]{product=argo-cd}, [Flux]{product=flux}, [KubeEdge]{product=kubeedge}, Rancher [Fleet]{product=rancher-fleet} | Scale of fleets, offline behaviour and device support differ |
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.

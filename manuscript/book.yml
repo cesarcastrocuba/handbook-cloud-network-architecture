@@ -2,7 +2,7 @@
 front:
   - front-matter/document-control.qmd
   - front-matter/introduction.qmd
-  - front-matter/cloud-strategist-role.qmd
+  - front-matter/cloud-network-architect-role.qmd
 chapters:
   - chapters/ch01-cloud-and-network-architecture-foundations.qmd
   - chapters/ch02-infrastructure-requirements.qmd
@@ -30,7 +30,7 @@ chapters:
 back:
   - back-matter/conclusions.qmd
 appendices:
-  - appendices/appendix-a-worked-cloud-strategy-cases.qmd
+  - appendices/appendix-a-worked-solution-cases.qmd
   - appendices/appendix-b-artifact-templates.qmd
   - appendices/appendix-c-reference-models-and-viewpoints.qmd
   - appendices/appendix-d-review-checklist.qmd

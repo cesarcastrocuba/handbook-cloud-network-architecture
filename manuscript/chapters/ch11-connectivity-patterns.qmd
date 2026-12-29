@@ -402,7 +402,7 @@ protocols. Keep a small, time-boxed VPN for them rather than delaying everyone.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Zero trust access services | [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Prisma Access]{product=prisma-sase}, [Zscaler Zero Trust Exchange]{product=zscaler-zero-trust-exchange} | Points of presence, device checks, protocol support and bundling with other security services differ |
+| Zero trust access services | [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Prisma SASE]{product=prisma-sase}, [Zscaler Zero Trust Exchange]{product=zscaler-zero-trust-exchange} | Points of presence, device checks, protocol support and bundling with other security services differ |
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.

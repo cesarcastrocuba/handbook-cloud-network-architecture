@@ -134,7 +134,7 @@ and the services that belong in hubs.
 
 ### 10.2.1 The Hub-and-Spoke Model
 
-**Definition.** The [hub-and-spoke]{term=hub-and-spoke} model connects many spoke networks, one per
+**Definition.** The [hub and spoke]{term=hub-and-spoke} model connects many spoke networks, one per
 account or solution, to a central hub that provides transit and shared services.
 
 **Purpose.** It gives every spoke the same connectivity and controls without full meshes.
@@ -341,8 +341,8 @@ Even small colocation footprints benefit from two spines and a few leaves.
 
 ### 10.4.2 VXLAN Overlays
 
-**Definition.** [VXLAN]{source=rfc-7348} is an overlay that carries layer 2 segments inside IP
-packets across a routed fabric.
+**Definition.** VXLAN ([RFC 7348]{source=rfc-7348}) is an overlay that carries layer 2 segments
+inside IP packets across a routed fabric.
 
 **Purpose.** It lets segments span racks without stretching layer 2 across the physical network.
 
@@ -355,8 +355,8 @@ between racks without readdressing.
 
 ### 10.4.3 EVPN Control Plane
 
-**Definition.** [EVPN]{source=rfc-7432} is a control plane that uses BGP to distribute address and
-segment information between fabric switches.
+**Definition.** EVPN ([RFC 7432]{source=rfc-7432}) is a control plane that uses BGP to distribute
+address and segment information between fabric switches.
 
 **Purpose.** It makes overlays scale without flooding traffic to learn addresses.
 

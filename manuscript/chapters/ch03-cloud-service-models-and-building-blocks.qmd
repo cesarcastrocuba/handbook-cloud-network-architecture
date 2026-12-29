@@ -44,7 +44,7 @@ that the customer configures and runs.
 **What it includes.** Virtual machines in many sizes. Block storage and snapshots. Virtual networks,
 load balancers and firewalls. Images and templates. Customer work: operating systems, patching,
 middleware, scaling and recovery. The service models follow [NIST SP
-800-145]{source=nist-sp-800-145} and [ISO/IEC 22123-1]{source=iso-iec-22123-1}.
+800-145]{source=nist-sp-800-145} and [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1}.
 
 **Why it is needed.** IaaS suits software that needs a full operating system or server-based
 licences. It also suits migrations that move servers as they are. It keeps most operational work
@@ -138,7 +138,7 @@ and edge locations and how designs use them.
 
 ### 3.2.1 Regions
 
-**Definition.** A [cloud region]{term=cloud-region} is a geographic area where a provider runs a
+**Definition.** A cloud [region]{term=cloud-region} is a geographic area where a provider runs a
 group of data centres with its own set of services.
 
 **Purpose.** It decides where data lives and what latency users get.
@@ -152,7 +152,7 @@ the recovery region. Check service availability in every region the design uses.
 
 ### 3.2.2 Availability Zones
 
-**Definition.** An [availability zone]{term=availability-zone} is an isolated location within a
+**Definition.** An availability [zone]{term=availability-zone} is an isolated location within a
 region with independent power, cooling and network.
 
 **Purpose.** It lets designs survive the loss of a data centre without leaving the region.
@@ -585,4 +585,4 @@ seasons.
 - *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): enterprise
   choices on providers and platforms.
 - [NIST SP 800-145]{source=nist-sp-800-145}: the service and deployment models.
-- [ISO/IEC 22123-1]{source=iso-iec-22123-1}: cloud computing vocabulary.
+- [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1}: cloud computing vocabulary.

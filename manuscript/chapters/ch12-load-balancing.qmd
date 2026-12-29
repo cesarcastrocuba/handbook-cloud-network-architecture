@@ -403,7 +403,7 @@ a slowdown into an outage.
 | :--- | :--- | :--- |
 | Managed load balancers | [Elastic Load Balancing]{product=aws-elastic-load-balancing}, [Azure Load Balancer]{product=azure-load-balancer}, [Azure Application Gateway]{product=azure-application-gateway}, [Cloud Load Balancing]{product=google-cloud-load-balancing} | Layers supported, global or regional scope and integration with web protection differ |
 | Global entry services | [AWS Global Accelerator]{product=aws-global-accelerator}, [Azure Front Door]{product=azure-front-door}, [Cloud Load Balancing]{product=google-cloud-load-balancing} global modes | Anycast or DNS, edge features and failover speed differ |
-| Gateway API implementations | [Envoy Gateway]{product=envoy-gateway}, [Istio]{product=istio}, [NGINX Gateway Fabric]{product=nginx-gateway-fabric}, [Traefik]{product=traefik} | Supported route types, policies and operating model differ |
+| Gateway API implementations | [Envoy Gateway]{product=envoy-gateway}, [Istio]{product=istio}, [NGINX Gateway Fabric]{product=nginx-gateway-fabric}, [Traefik Proxy]{product=traefik} | Supported route types, policies and operating model differ |
 | API gateways | [Amazon API Gateway]{product=amazon-api-gateway}, [Apigee]{product=apigee}, [Azure API Management]{product=azure-api-management}, [Kong Gateway]{product=kong-gateway} | Hosting model, portal, policy language and pricing differ |
 
 Examples, not recommendations; names and offers change, so check the provider's current

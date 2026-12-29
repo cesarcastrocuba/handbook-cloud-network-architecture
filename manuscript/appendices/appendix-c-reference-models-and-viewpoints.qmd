@@ -1,108 +1,72 @@
 # Appendix C — Reference Models and Viewpoints
 
-This appendix collects the models that the chapters use, in compact form. Each model is a way of
-looking at an infrastructure estate that has proved useful in decisions. None is a standard. Adapt
-the names to the enterprise, but keep the distinctions, because each distinction prevents a known
-mistake.
+This appendix collects the models that the chapters use, in compact form. Each model is a way of looking at a solution's infrastructure that has proved useful in decisions. None is a standard. Adapt the names to the enterprise, but keep the distinctions, because each distinction prevents a known mistake.
 
-## C.1 A Metamodel for Infrastructure Strategy
+## C.1 A Metamodel for Solution Infrastructure
 
 | Element | Definition | Related to |
 | :--- | :--- | :--- |
-| Site | A place with infrastructure: data centre, colocation cage, store, warehouse, office | Hosts, network services |
-| Provider | An organization that sells infrastructure or services | Offers, contracts, exit plans |
-| Offer | One service or contract form of a provider | Workloads, sovereignty levels |
-| Account | A provider's unit of isolation and billing; also called subscription or project | Landing zone, workloads |
-| Host | A physical server, virtual machine, cloud instance or edge node | Site or account, owner |
-| Workload | An application or part of it, with its data and runtime | Placement, tier, level |
-| Network service | Connectivity offered to the enterprise: stores, clouds, internet, remote access, partners | Sites, suppliers |
-| Contract | The legal and commercial terms with a provider | Provider, commitment, exit |
-| Standard | An approved product, version, image or design | Catalogue, lifecycle |
-| Decision record | The reasons behind a strategic choice | All elements |
+| Solution | A system that serves a business purpose | Components, requirements, owner |
+| Component | A deployable part of a solution | Platform, data store, network |
+| Platform | A shared runtime, such as a cluster or a serverless service | Components, guardrails |
+| Data store | A database, volume, bucket, queue or index | Replication, backup, keys |
+| Network | A virtual network, subnet, segment or fabric | Ranges, routes, policies |
+| Entry point | A designed place where traffic enters | Protection, owner |
+| Identity | A person group, workload or agent | Roles, actions |
+| Failure domain | A set of things that fail together | Redundancy, tests |
+| Decision record | The reasons behind a design choice | All elements |
 
-: Metamodel for infrastructure strategy
+: Metamodel for solution infrastructure
 
-## C.2 Placement Options
+## C.2 Compute Models
 
-| Place | Fits best | Main risk | Chapter |
+| Model | Fits best | Main risk | Chapter |
 | :--- | :--- | :--- | :--- |
-| Software as a service | Standard capabilities without differentiation | Fit, data access, exit | 5 |
-| Public cloud, managed services | Variable demand, fast change, managed data services | Concentration, cost discipline | 5, 18 |
-| Public cloud, infrastructure services | Lift-and-shift, licence constraints | Cost without modernization | 5, 9 |
-| Private cloud or hybrid stack | Steady demand, data or latency rules | Skills, scale, licences | 7 |
-| Colocation | Long-lived systems, hubs, regulated hardware | Capital, refresh | 6 |
-| Edge | Work that must continue without the network | Fleet management, physical security | 8 |
+| Virtual machines | Licences, special software, steady load | Patching, low utilization | 5 |
+| Kubernetes | Many services, shared platform, portability | Operating effort | 5, 6 |
+| Serverless containers | Small web services, variable load | Limits, cold starts | 5 |
+| Functions | Events and glue at low volume | Cost at high steady load | 5 |
+| Sandboxes and microVMs | Untrusted or agent-generated code | Integration effort | 5, 8 |
+| Edge nodes | Work that must continue offline | Fleet management | 9 |
 
-: Placement options and their fit
+: Compute models and their fit
 
-## C.3 Sourcing Postures
+## C.3 Recovery Topologies
 
-| Posture | Description | When it fits |
-| :--- | :--- | :--- |
-| Single provider | One provider for nearly everything | Small estates, strong exit plans |
-| Primary provider with exit plans | One primary, others for specific needs | Most mid-size enterprises |
-| Multi-provider by workload | Each workload on the provider that fits it | Large estates with strong platform teams |
-| Active multi-cloud | The same workload across providers | Rare; very high resilience or regulatory needs |
-
-: Sourcing postures
-
-## C.4 Network Domains and Services
-
-| Domain | Typical owner | Main services | Chapter |
+| Topology | Recovery time | Cost | Chapter |
 | :--- | :--- | :--- | :--- |
-| Branch and store | Store technology or managed service provider | Store connectivity, Wi-Fi, backup links | 11, 14 |
-| Campus and office | Internal network team | Wired and wireless access, remote access | 10, 14 |
-| Data centre and colocation | Infrastructure team | Fabrics, hubs, interconnects | 12 |
-| Cloud | Cloud platform team | Transit hubs, private endpoints, egress | 12, 16 |
-| Wide area and internet | Network lead | Transport, SD-WAN, security service edge | 11 |
+| Backup and restore | Hours to a day | Lowest | 16 |
+| Pilot light | A few hours | Low | 16 |
+| Warm standby | Under one or two hours | Moderate | 16 |
+| Active-active | Minutes or none | Highest | 12, 16 |
+| Rebuild from vault | About a day | Low when idle | 16 |
 
-: Network domains and their services
+: Recovery topologies
 
-## C.5 Sovereignty Levels
+## C.4 The Traffic Path
 
-| Level | Meaning | Typical controls |
+| Layer | Job | Chapter |
 | :--- | :--- | :--- |
-| 0 | Standard public cloud in European regions | Region choice, contract terms |
-| 1 | Data protected against provider access | Customer-managed or external keys, access transparency |
-| 2 | Data and operations under European control | Certified national or sovereign offers, local operations |
-| 3 | Technology under enterprise or national control | Private or national infrastructure |
+| DNS | Finds the entry | 13 |
+| Edge: CDN, web firewall, DDoS | Caches, filters, absorbs | 13 |
+| Global entry | Chooses the region | 12 |
+| Regional balancer | Spreads across zones | 12 |
+| API gateway | Manages consumers | 12 |
+| Cluster gateway | Routes to services | 12 |
+| Mesh or network policies | Secures service-to-service calls | 14 |
 
-: Sovereignty levels used in Chapter 17
+: Layers of the traffic path
 
-## C.6 Resilience Tiers
+## C.5 Seams with the Sibling Books
 
-| Tier | Contents | Design |
-| :--- | :--- | :--- |
-| 0 | Identity, transit hubs, DNS, keys | Multi-zone, multi-region, rebuild from code, tested first |
-| 1 | Applications of important business services | Multi-zone; second region recovery within tolerance |
-| 2 | Important internal applications | Multi-zone; recovery from backup within a day |
-| 3 | Other applications | Backup and rebuild within days |
-
-: Resilience tiers used in Chapter 19
-
-## C.7 Seams with the Sibling Books and the Other Series
-
-| Topic | This book decides | Sibling or other book |
-| :--- | :--- | :--- |
-| Compute and storage of one solution | Placement rules and standards | *Cloud and Network Architecture Handbook* designs; *Infrastructure Engineering Handbook* builds |
-| Landing zone | Design, hierarchy and guardrails | *Infrastructure Engineering Handbook* builds it as code; {SEC:12} sets security controls |
-| Network security | Service model and suppliers | {SEC:11} designs segmentation, inspection and egress |
-| Recovery of data | Resilience tiers and tolerances | {DA:18} designs backup and recovery of data |
-| Cyber recovery vault | Place in the resilience strategy | {SEC:21} designs the vault |
-| AI platform | Capacity, regions, contracts | {AIG:16} governs models and access |
-| Cloud strategy at enterprise level | Depth on each topic | {EA:14} sets the direction in one chapter |
-
-: Seams between this book and the others
-
-## C.8 Viewpoints
-
-| Viewpoint | Shows | Audience | Chapter |
+| Topic | Enterprise Cloud Strategy Handbook | This book | Infrastructure Engineering Handbook |
 | :--- | :--- | :--- | :--- |
-| Estate map | Sites, providers and accounts with workloads | Leaders, architects | 2 |
-| Placement view | Applications by place and wave | Programme, architects | 5, 9 |
-| Network view | Sites, hubs, interconnects and suppliers | Network, security | 10, 12 |
-| Landing zone view | Account hierarchy and policies | Cloud platform, security | 16 |
-| Dependency and exit view | Providers, tiers and exit routes | Risk, auditors | 18 |
-| Scorecard | Indicators and trends | Executive committee | 23 |
+| Providers and placement | Chooses providers, sets placement rules | Applies them per component | Builds accounts and resources |
+| Landing zones | Designs the hierarchy and guardrails | Designs within them, asks for exceptions | Builds them as code |
+| Networks | Sets hubs, interconnects, addressing standards | Designs the solution's networks and paths | Configures and monitors them |
+| Kubernetes | Sets the platform direction | Designs clusters and their use | Builds and operates clusters |
+| Resilience | Sets tiers and the vault | Designs and tests recovery per solution | Automates backups and rebuilds |
+| Cost | Commitments and showback | Unit costs and cost drivers | Tagging and cost checks in pipelines |
+| Security | Organization identity and guardrails | Roles, exposure, keys and agent actions | Secrets, hardening and policy as code |
 
-: Viewpoints of infrastructure strategy
+: Where the three books of the series meet

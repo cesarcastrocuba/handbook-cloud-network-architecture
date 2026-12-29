@@ -22,7 +22,7 @@ All figures are illustrative. They describe a fictitious company and are not ben
 
 ## A.2 The Order Platform before and after
 
-| Aspect | Year 1 | Year 3 |
+| Aspect | Go-live (years 1–2) | Year 3 |
 | :--- | :--- | :--- |
 | Compute | Managed Kubernetes in three zones; reporting on two virtual machines | Shared clusters only; last virtual machines retired in month 34 |
 | Regional failover | 5 hours 40 minutes in month 14, with manual steps | 1 hour 50 minutes from the decision in tests; used in the year 3 outage |
@@ -34,7 +34,7 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | Rebuild from the vault | Not tested | 22 hours in the month 33 exercise |
 | Decision records | 31 | 58, nine superseding earlier ones |
 
-: The order platform in year 1 and year 3
+: The order platform at go-live and in year 3
 
 ## A.3 The Failures Together
 
@@ -44,7 +44,7 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | Limits under load | Search reindex hit a quota (3); pods ran out of addresses (10); scale-up overloaded the standby (12); NAT ports exhausted on Black Friday (17) | Test at peak with real paths, and plan quotas, addresses and ports |
 | Assumptions about time | Handheld sessions expired offline (9); promotions an hour early from local times (7); flow checks that missed a monthly job (14) | Test longer than the design limit and over full business cycles |
 | Hidden callers and paths | Shared ticket token (8); DNS zone linked in one region (11); warehouse jobs on the old database (20); carrier firewall with the old address (23) | Separate identities, check every region and make old systems fail loudly |
-| Cost and data paths | Spot capacity scarce in December (5); tracking tags in the cache key (13); storage through NAT (18); raw data across providers (21) | Put fallbacks, volumes and charges into the design |
+| Cost and data paths | Spot capacity scarce in December (5); tracking tags in the cache key (13); zone-aware routing overloaded one zone (18); raw data across providers (21) | Put fallbacks, volumes and charges into the design |
 | Control of automation | Job without resource requests evicted checkout pods (6); agent in a human group deleted a policy (19); rebuild that depended on the production registry (16) | Guardrails, own identities and copies that production cannot reach |
 
 : The failures of the worked examples by group (chapter numbers in brackets)
@@ -55,7 +55,7 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | :--- | :--- | :--- |
 | Online orders | About 38,000 on a normal day; about 190,000 on Black Friday, about 210,000 planned in year 3 | 4, 17 |
 | December peak | Peak hour about four times the yearly average | 2, 17 |
-| Order platform targets | 99.9 % a month; checkout below 800 ms at the 95th percentile; RPO 5 minutes and RTO 1 hour for zone and database failures; 4 hours for a regional failure; 24 hours for a destructive attack | 2, 16 |
+| Order platform targets | 99.9 % a month; checkout below 800 ms at the 95th percentile; no data loss and minutes of interruption for a zone failure; RPO 5 minutes and RTO 1 hour for database corruption; RPO 5 minutes and RTO 4 hours for a regional failure; 24 hours for a destructive attack | 2, 16 |
 | Order platform design | Six weeks, six views, 31 decision records, nine automated checks | 1 |
 | Load per order | About nine service calls and four database writes | 2, 14, 17 |
 | Order database | Managed relational engine; standby in another zone; replica in the second EU region with lag below 20 seconds | 7, 16 |

@@ -64,8 +64,8 @@ from application subnets. Too many tiny subnets waste addresses and complicate o
 
 ### 10.1.3 Security Rules
 
-**Definition.** Security rules are the stateful filters that allow or deny traffic to resources and
-subnets inside a virtual network.
+**Definition.** Security rules are the filters, usually stateful, that allow or deny traffic to
+resources and subnets inside a virtual network.
 
 **Purpose.** They enforce which tiers and services can talk.
 
@@ -151,7 +151,8 @@ which must be highly available and carefully changed.
 **Definition.** Transit services are the provider components that route traffic between many virtual
 networks and on-premises links.
 
-**Purpose.** They replace dozens of peerings with one routing point.
+**Purpose.** They replace dozens of peerings with one routing point. Peering alone is not
+transitive, so a hub needs a transit service or a routing appliance.
 
 **What it includes.** Provider transit gateways or virtual WAN hubs. Route tables that separate
 environments, such as production and non-production. Attachments for spokes, VPNs and interconnects.
@@ -189,7 +190,26 @@ firewalls.
 **Why it is needed.** Sending all traffic through central firewalls adds cost and latency. Inspect
 centrally where zones meet and enforce locally within zones.
 
-### 10.2.5 Hub Resilience
+### 10.2.5 Connecting Regional Hubs
+
+**Definition.** Inter-region connectivity is the design of the paths between the hubs of two or more
+regions.
+
+**Purpose.** It carries replication and failover traffic, which must work when one region is
+failing.
+
+**What it includes.** Peering between regional transit services, or a provider's global network
+backbone. Route tables that keep environments apart across regions. Bandwidth for database
+replication and backup copies. Charges per gigabyte between regions. A test of the path during
+failover exercises.
+
+**Why it is needed.** Peering is not transitive, so spokes in one region do not reach the other
+region through it. The path needs its own design, routes and tests.
+
+**Example.** The order platform's database replica in the second region was fed over the peering
+between the two transit hubs. Replication used about 40 Mbit/s at peak, well below the link limits.
+
+### 10.2.6 Hub Resilience
 
 **Definition.** Hub resilience is the design that keeps hub services available through failures and
 changes.
@@ -203,9 +223,9 @@ independent failure. Tests of hub failover.
 **Why it is needed.** A hub change that breaks routing breaks every spoke. Hub changes need the most
 careful testing in the estate.
 
-**Example.** The retailer's 42 accounts at the end of wave 1 each connected to the regional transit
-hub of the primary provider. Production and non-production used separate route tables, and central
-firewalls inspected traffic to colocation and the internet.
+**Example.** In year 2, the retailer's 42 accounts each connected to the regional transit hub of the
+primary provider. Production and non-production used separate route tables, and central firewalls
+inspected traffic to colocation and the internet.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Every account its own firewall. Each team deploys firewall appliances in its account. Licences
@@ -470,8 +490,9 @@ advertised to the wider network.
 **Purpose.** They save scarce routable space for addresses that must be reachable.
 
 **What it includes.** Pod and service ranges in Kubernetes clusters. Reuse of the same non-routed
-range in many clusters. Shared address space from [RFC 6598]{source=rfc-6598} for some uses.
-Gateways or load balancers that translate at the edge of the platform.
+range in many clusters. Shared address space from [RFC 6598]{source=rfc-6598} for some uses, checked
+against carrier and SD-WAN ranges. Gateways or load balancers that translate at the edge of the
+platform.
 
 **Why it is needed.** Non-routed ranges let every cluster use large pod ranges without exhausting
 the plan. Traffic into the cluster must then enter through load balancers or gateways.

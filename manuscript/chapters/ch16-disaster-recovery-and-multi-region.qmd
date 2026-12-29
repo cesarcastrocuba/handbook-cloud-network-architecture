@@ -60,10 +60,10 @@ disaster.
 **Purpose.** They reflect that recovering from a region outage and recovering from ransomware are
 different problems.
 
-**What it includes.** Zone failure: no impact for tier 1. Region failure: recovery in hours, data
-loss in minutes. Destructive attack: recovery in about a day from immutable copies, data loss up to
-the last clean copy. Provider exit: weeks (the *Enterprise Cloud Strategy Handbook*, Chapter 18
-(Concentration, Exit and Provider Risk)).
+**What it includes.** Zone failure: no data loss and minutes of interruption for tier 1. Region
+failure: recovery in hours, data loss in minutes. Destructive attack: recovery in about a day from
+immutable copies, data loss up to the last clean copy. Provider exit: weeks (the *Enterprise Cloud
+Strategy Handbook*, Chapter 18 (Concentration, Exit and Provider Risk)).
 
 **Why it is needed.** A one-hour objective for ransomware is not realistic for most enterprises.
 Separate objectives keep plans honest and show where manual or offline bridges are needed.
@@ -79,8 +79,9 @@ needs in the recovery region to work.
 Network paths to stores, partners and providers. Secrets and keys. Shared platform services.
 Third-party allow lists that include the recovery region's addresses.
 
-**Why it is needed.** The retailer's first regional test failed partly on an expired certificate and
-identity in one region. Recovery is a property of the whole path, not of the database.
+**Why it is needed.** The retailer's first regional test failed partly on an expired certificate.
+Design review had already found identity in one region (Chapter 1). Recovery is a property of the
+whole path, not of the database.
 
 ### 16.1.4 Recovery Tiers and Costs
 
@@ -89,9 +90,9 @@ them.
 
 **Purpose.** They show the business what faster recovery costs.
 
-**What it includes.** Cost per topology: backups only, standby, warm standby, active-active. Costs
-of replication, idle capacity, licences and tests. Costs reported per tier. Trade-offs presented to
-service owners.
+**What it includes.** Cost per topology: backup and restore, pilot light, warm standby,
+active-active. Costs of replication, idle capacity, licences and tests. Costs reported per tier.
+Trade-offs presented to service owners.
 
 **Why it is needed.** Each step towards zero downtime costs more. Showing the cost lets owners
 choose objectives they will pay for.
@@ -109,9 +110,10 @@ runbook links. Last test date and measured times. Known gaps and their plans (Ch
 **Why it is needed.** Objectives in a separate continuity plan drift from the design. In the design,
 they change when the design changes.
 
-**Example.** For zone and database failures, the order platform's recovery point objective was 5
-minutes and its recovery time objective 1 hour (Chapter 2). For a regional failure the objective was
-4 hours; for a destructive attack, 24 hours.
+**Example.** For a zone failure, the order platform's target was no data loss and minutes of
+interruption. For database corruption or a failed database failover, the recovery point objective
+was 5 minutes and the recovery time objective 1 hour (Chapter 2). For a regional failure, the
+targets were 5 minutes and 4 hours; for a destructive attack, 24 hours.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 One objective for every disaster. A solution states a one-hour recovery time for all scenarios. The
@@ -167,7 +169,7 @@ the control plane is constrained, recovery slows.
 **Definition.** [Warm standby]{term=warm-standby} runs a smaller, working copy of the solution in
 the recovery region, scaled up at failover.
 
-**Purpose.** It gives recovery in under an hour or two without the cost of a full copy.
+**Purpose.** It gives recovery in one to a few hours without the cost of a full copy.
 
 **What it includes.** Replicated data. A running, smaller cluster or instance set. Regular tests
 against the standby. Scale-up steps in the runbook. Traffic shift by the global entry (Chapter 12).
@@ -205,7 +207,7 @@ Per-component choices give most of the speed for much less.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Cloud recovery services | [AWS Elastic Disaster Recovery]{product=aws-elastic-disaster-recovery}, [Azure Site Recovery]{product=azure-site-recovery}, [Backup and DR Service]{product=google-backup-and-dr} | Supported workloads, replication method and recovery orchestration differ |
+| Cloud recovery services | [AWS Elastic Disaster Recovery]{product=aws-elastic-disaster-recovery}, [Azure Site Recovery]{product=azure-site-recovery}, Google Cloud [Backup and DR Service]{product=google-backup-and-dr} | Supported workloads, replication method and recovery orchestration differ |
 | Kubernetes backup and recovery | [Velero]{product=velero}, [Veeam Kasten]{product=veeam-kasten} | Application awareness, storage support and immutability features differ |
 
 Examples, not recommendations; names and offers change, so check the provider's current
@@ -546,8 +548,8 @@ build tool that was itself only in production.
 
 **Outcome.** Signed copies of every released image and base image went to the vault registry weekly.
 Manifests gained a registry setting per environment. The second exercise, in month 33, built a
-working order platform in 22 hours. Store and warehouse bridges covered the gap between the two-hour
-and four-hour tolerances and the rebuild time.
+working order platform in 22 hours. Store and warehouse bridges covered the gap between the rebuild
+time and two tolerances: the stores' two hours offline and online ordering's four hours.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Disaster Recovery and Multi-Region Architecture"}
 - [ ] Each solution has recovery objectives per scenario, derived from business tolerance.

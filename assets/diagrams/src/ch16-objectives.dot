@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="Impact tolerance\nof the business\nservice"]; o [class="focal", label="RTO and RPO\nper solution"]; d [label="Topology and\nreplication design"]; v [label="Tests that measure\nreal times"]; t -> o; o -> d; d -> v; v -> o [style=dashed];
+}

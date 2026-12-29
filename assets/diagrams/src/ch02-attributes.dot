@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; n [class="focal", label="Business need"]; a [label="Availability:\nuptime target"]; r [label="Recovery:\nRPO and RTO"]; p [label="Performance:\nlatency, throughput"]; s [label="Security:\nexposure, keys"]; c [label="Cost:\nper unit, budget"]; o [label="Operability:\nchange, observe"]; n -> a; n -> r; n -> p; n -> s; n -> c; n -> o;
+}

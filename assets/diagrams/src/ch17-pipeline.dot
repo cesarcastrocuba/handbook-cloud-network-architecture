@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Services and\ninfrastructure"]; c [class="focal", label="Collectors:\none standard,\nfilter and enrich"]; m [label="Metrics store"]; l [label="Logs store"]; t [label="Traces store"]; s -> c; c -> m; c -> l; c -> t;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Agent identity"]; r [label="Read: telemetry,\nconfiguration"]; x [class="focal", label="Actions API:\nallow-listed\noperations"]; h [label="Human approval\nfor production\nchanges"]; l [label="Logs per action\nand request"]; a -> r; a -> x; x -> h; h -> l;
+}

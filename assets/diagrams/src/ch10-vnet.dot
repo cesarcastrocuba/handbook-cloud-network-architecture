@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; v [class="focal", label="Virtual network:\none range"]; e [label="Entry subnets:\nload balancers"]; a [label="Application subnets:\nnodes per zone"]; d [label="Data subnets:\nprivate endpoints"]; r [label="Route tables and\nsecurity rules"]; v -> e; v -> a; v -> d; r -> v [style=dashed];
+}

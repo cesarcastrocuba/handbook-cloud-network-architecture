@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; v [class="focal", label="Infrastructure views"]; c [label="Context: solution,\nusers, providers"]; d [label="Deployment: zones,\nregions, clusters"]; n [label="Network: paths,\nsegments, entries"]; r [label="Recovery and\nsecurity views"]; v -> c; v -> d; v -> n; v -> r;
+}

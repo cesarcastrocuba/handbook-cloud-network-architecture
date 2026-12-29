@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="Workload"]; d [label="Private DNS zone:\nservice name to\nprivate address"]; e [class="focal", label="Private endpoint\nin data subnet"]; s [label="Managed service:\npublic access off"]; w -> d; w -> e; e -> s;
+}

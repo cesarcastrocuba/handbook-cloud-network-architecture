@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [class="focal", label="Regional hub:\ntransit, firewalls,\nDNS, egress"]; s1 [label="Spoke: order\nplatform prod"]; s2 [label="Spoke: data\nplatform"]; s3 [label="Spoke: shared\ntooling"]; o [label="Interconnects to\ncolocation hubs"]; s1 -> h; s2 -> h; s3 -> h; h -> o;
+}

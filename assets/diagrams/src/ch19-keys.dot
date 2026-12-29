@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; k [class="focal", label="Key service:\nmaster keys,\nowners, policies"]; d [label="Data keys per\nresource"]; s [label="Encrypted data:\nstorage, databases"]; l [label="Logs of key use"]; k -> d; d -> s; k -> l [style=dashed];
+}

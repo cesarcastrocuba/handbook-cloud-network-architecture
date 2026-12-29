@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Service A,\ncluster 1"]; d1 [label="Cluster DNS:\nservice names"]; m [class="focal", label="Multi-cluster\ndiscovery"]; b [label="Service B,\ncluster 2"]; a -> d1; d1 -> m; m -> b;
+}

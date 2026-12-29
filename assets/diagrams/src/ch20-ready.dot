@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Design and\ndependencies\ncomplete"]; t [label="Tests and\nrehearsals passed"]; o [class="focal", label="Operations ready:\nmonitoring, runbooks,\nowners"]; g [label="Go or no-go\ndecision"]; d -> t; t -> o; o -> g;
+}

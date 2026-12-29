@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [class="focal", label="Identity sources:\nenterprise directory,\nplatform issuers"]; p [label="People: engineers,\noperators"]; w [label="Workloads:\nservices, jobs"]; a [label="Agents"]; i -> p; i -> w; i -> a;
+}

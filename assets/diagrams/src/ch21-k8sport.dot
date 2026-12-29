@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; k [class="focal", label="Kubernetes API:\nworkloads, services,\nroutes, policies"]; p [label="Portable: manifests,\npipelines, skills"]; n [label="Provider-specific:\nstorage, balancers,\nidentity, networks"]; k -> p; k -> n;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Rehost: same\nsystem, new\ninfrastructure"]; p [class="focal", label="Replatform:\nmanaged services,\nsmall changes"]; f [label="Refactor:\nnew architecture"]; s [label="Replace with\nSaaS or retire"]; r -> p; p -> f; f -> s;
+}

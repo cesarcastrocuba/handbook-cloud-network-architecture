@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; n [label="Team needs"]; k [class="focal", label="Kubernetes: many\nservices, operators,\nportability"]; s [label="Serverless or\nmanaged containers"]; o [label="Other orchestrators"]; v [label="Virtual machines\nin scaling groups"]; n -> k; n -> s; n -> o; n -> v;
+}

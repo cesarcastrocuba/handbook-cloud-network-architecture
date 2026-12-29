@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Freeze writes\nto old system"]; s [label="Final sync\nand checks"]; w [class="focal", label="Switch names\nand traffic"]; v [label="Verify with\nreal transactions"]; n [label="Point of no\nreturn"]; f -> s; s -> w; w -> v; v -> n;
+}

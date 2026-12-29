@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; aa [class="focal", label="Active-active:\nall zones serve"]; as [label="Active-standby:\nstandby takes over"]; n [label="N+1 capacity:\nsurvivors carry\nthe load"]; aa -> n; as -> n;
+}

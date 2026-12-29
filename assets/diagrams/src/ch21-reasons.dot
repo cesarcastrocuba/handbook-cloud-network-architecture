@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [class="focal", label="Reasons"]; e [label="Exit and\nconcentration risk"]; s [label="Sovereignty and\nregulation"]; c [label="Best service\nfor a workload"]; a [label="Acquisitions\nand history"]; r -> e; r -> s; r -> c; r -> a;
+}

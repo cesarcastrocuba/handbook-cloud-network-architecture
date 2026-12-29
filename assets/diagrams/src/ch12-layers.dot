@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Clients"]; l4 [label="Layer 4 balancer:\naddresses, ports,\nconnections"]; l7 [class="focal", label="Layer 7 balancer:\nhosts, paths,\nheaders, TLS"]; a [label="Service A\ninstances"]; b [label="Service B\ninstances"]; c -> l4; c -> l7; l4 -> a; l7 -> a; l7 -> b;
+}

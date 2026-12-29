@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="Internet traffic"]; d [label="DDoS absorption\nacross locations"]; w [class="focal", label="Web application\nfirewall rules"]; b [label="Bot and rate\ncontrols"]; o [label="Origin accepts\nonly edge traffic"]; t -> d; d -> w; w -> b; b -> o;
+}

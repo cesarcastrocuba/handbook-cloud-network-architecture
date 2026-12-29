@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Code change"]; e [class="focal", label="Cost estimate\nin the pull request"]; g [label="Guardrails: tags,\nsizes, regions"]; r [label="Monthly review:\nunit cost, anomalies"]; c -> e; e -> g; g -> r;
+}

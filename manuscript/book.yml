@@ -1,0 +1,42 @@
+# Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/cloud-network-architect-role.qmd
+chapters:
+  - chapters/ch01-cloud-and-network-architecture-foundations.qmd
+  - chapters/ch02-infrastructure-requirements.qmd
+  - chapters/ch03-cloud-service-models-and-building-blocks.qmd
+  - chapters/ch04-reference-architectures-and-well-architected-reviews.qmd
+  - chapters/ch05-choosing-compute.qmd
+  - chapters/ch06-kubernetes-platform-architecture.qmd
+  - chapters/ch07-storage-and-stateful-workloads.qmd
+  - chapters/ch08-infrastructure-for-ai-accelerators-and-agent-sandboxes.qmd
+  - chapters/ch09-hybrid-and-edge-solutions.qmd
+  - chapters/ch10-virtual-and-data-centre-network-design.qmd
+  - chapters/ch11-connectivity-patterns.qmd
+  - chapters/ch12-load-balancing.qmd
+  - chapters/ch13-dns-cdn-and-edge.qmd
+  - chapters/ch14-service-to-service-networking.qmd
+  - chapters/ch15-availability-and-multi-zone.qmd
+  - chapters/ch16-disaster-recovery-and-multi-region.qmd
+  - chapters/ch17-performance-capacity-and-observability.qmd
+  - chapters/ch18-cost-aware-infrastructure.qmd
+  - chapters/ch19-identity-access-and-security.qmd
+  - chapters/ch20-migrating-workloads.qmd
+  - chapters/ch21-multi-cloud-and-portable.qmd
+  - chapters/ch22-documenting-infrastructure.qmd
+  - chapters/ch23-evolving-cloud-solutions.qmd
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-solution-cases.qmd
+  - appendices/appendix-b-artifact-templates.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

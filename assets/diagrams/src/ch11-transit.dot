@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Spoke A"]; b [label="Spoke B"]; c [label="Spoke C"]; h [class="focal", label="Transit hub:\nroute tables per\nenvironment"]; p [label="Direct peering:\none pair only"]; a -> h; b -> h; c -> h; a -> p [style=dashed]; p -> b [style=dashed];
+}

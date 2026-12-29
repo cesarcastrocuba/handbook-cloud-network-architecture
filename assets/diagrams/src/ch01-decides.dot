@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Enterprise choices:\nproviders, places,\nlanding zone"]; a [class="focal", label="Solution infrastructure\ndesign"]; c [label="Compute and\nstorage"]; n [label="Networks and\ntraffic"]; q [label="Availability,\nrecovery, cost"]; s [label="Identity and\nsecurity design"]; b [label="Engineering:\ncode, clusters,\nnetworks as code"]; e -> a; a -> c; a -> n; a -> q; a -> s; c -> b; n -> b; q -> b; s -> b;
+}

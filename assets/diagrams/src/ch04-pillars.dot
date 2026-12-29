@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; w [class="focal", label="Well-architected\nframework"]; r [label="Reliability"]; s [label="Security"]; c [label="Cost"]; p [label="Performance"]; o [label="Operations"]; g [label="Sustainability"]; w -> r; w -> s; w -> c; w -> p; w -> o; w -> g;
+}

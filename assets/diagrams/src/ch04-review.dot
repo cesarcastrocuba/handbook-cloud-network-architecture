@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Scope and\nquality targets"]; e [label="Evidence: views,\nrecords, data"]; w [class="focal", label="Workshop:\nquestions by pillar"]; f [label="Findings with\nrisk ratings"]; o [label="Owners and\ndue dates"]; s -> e; e -> w; w -> f; f -> o;
+}

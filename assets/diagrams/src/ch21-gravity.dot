@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [class="focal", label="Large data set\nin provider A"]; w [label="Work in\nprovider A"]; r [label="Results or\nfeatures"]; b [label="Work in\nprovider B"]; d -> w; w -> r; r -> b;
+}

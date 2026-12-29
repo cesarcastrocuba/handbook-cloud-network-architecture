@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Assess against\nquality targets"]; p [class="focal", label="Pick the next\nstep: largest gain,\nsmallest risk"]; c [label="Change behind\nflags and splits"]; m [label="Measure and\nrecord"]; a -> p; p -> c; c -> m; m -> a [style=dashed];
+}

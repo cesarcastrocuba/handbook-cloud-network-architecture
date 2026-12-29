@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Primary database,\nzone 1"]; s [label="Standby, zone 2:\nsynchronous"]; r [class="focal", label="Replica, second\nregion: asynchronous,\nlag in seconds"]; b [label="Backups to vault"]; p -> s; p -> r; p -> b [style=dashed];
+}

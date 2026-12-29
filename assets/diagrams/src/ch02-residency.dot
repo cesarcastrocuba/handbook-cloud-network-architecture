@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; l [label="Laws and\nregulations"]; c [label="Contracts and\ncustomer promises"]; p [label="Enterprise\npolicies"]; r [class="focal", label="Design requirements:\nregions, keys,\nlogs, access"]; e [label="Evidence for\nauditors"]; l -> r; c -> r; p -> r; r -> e;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; dd [class="focal", label="Default deny\nper namespace"]; a [label="Allow: gateway\nto front services"]; b [label="Allow: services\nto their stores"]; c [label="Allow: DNS and\ntelemetry"]; dd -> a; dd -> b; dd -> c;
+}

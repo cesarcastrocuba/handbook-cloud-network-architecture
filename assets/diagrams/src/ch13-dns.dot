@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Customers"]; pz [label="Public zone:\nshop names"]; w [label="Workloads, sites,\ncolocation"]; r [class="focal", label="Central resolvers\nand forwarding rules"]; pr [label="Private zones:\nservices, endpoints"]; c -> pz; w -> r; r -> pr; r -> pz [style=dashed];
+}

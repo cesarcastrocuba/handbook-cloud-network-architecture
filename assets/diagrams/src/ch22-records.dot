@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Context and\nconstraints"]; o [label="Options\nconsidered"]; d [class="focal", label="Decision"]; q [label="Consequences\nand review date"]; c -> o; o -> d; d -> q;
+}

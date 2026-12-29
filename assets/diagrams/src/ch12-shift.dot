@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Database replica\npromoted"]; s [class="focal", label="Scale standby\ncluster first"]; w [label="Weights 10, 50,\n100 % with checks"]; x [label="Drill 1: 100 % at\nonce, 12 min errors"]; f [label="Fix: pre-scale\nand step weights"]; d -> s; s -> w; x -> f [style=dashed]; f -> s [style=dashed];
+}

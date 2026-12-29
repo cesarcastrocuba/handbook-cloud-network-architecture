@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="Workload needs:\nOS, licences,\nhardware"]; v [class="focal", label="Virtual machine:\nsize, image,\nscaling group"]; b [label="Bare metal:\nwhole server,\nno hypervisor"]; o [label="Operations: patch,\nback up, scale,\nrecover"]; w -> v; w -> b; v -> o; b -> o;
+}

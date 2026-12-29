@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Account guardrails:\nwhat nobody may do"]; r [class="focal", label="Roles per task:\ndeploy, operate,\nread"]; j [label="Just-in-time\nelevation for\nadmin tasks"]; l [label="Logs and reviews"]; b -> r; r -> j; j -> l;
+}

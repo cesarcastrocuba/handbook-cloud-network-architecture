@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Design rule from\na decision or review"]; m [label="Measure from\naccounts, code,\nmonitoring"]; t [class="focal", label="Fitness function:\nthreshold and owner"]; p [label="Pipeline check\n(block)"]; d [label="Daily report\n(warn)"]; r -> m; m -> t; t -> p; t -> d;
+}

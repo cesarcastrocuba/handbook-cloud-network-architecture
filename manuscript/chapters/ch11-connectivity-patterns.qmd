@@ -1,0 +1,599 @@
+---
+title: "11. Connectivity Patterns"
+profile: standard
+---
+
+# 11. Connectivity Patterns {#sec-connectivity-patterns}
+
+Solutions talk to other networks: other accounts, managed services, partners, sites and remote
+users. Each connection is a path that must be designed for capacity, failure and security. This
+chapter describes peering and transit between networks and private access to managed services. It
+covers site-to-site and user VPNs, zero trust network access and the use of dedicated links in
+solution designs. It closes with private access to the retailer's model endpoints. The enterprise
+WAN and interconnect strategy belongs to the *Enterprise Cloud Strategy Handbook*, Chapters 11 and
+12; this chapter covers how solutions use them.
+
+::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
+- A solution must reach a managed service without crossing the internet.
+- Partners or suppliers need access to a solution's APIs or systems.
+- Remote users and administrators reach internal applications through a VPN that everyone shares.
+- A design depends on a dedicated link and nobody knows what happens when it fails.
+- Private endpoints work in one region and fail in another.
+:::
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+Each connection in a solution is chosen from a small set of patterns: transit through the hub,
+private endpoints, VPNs, zero trust access for users and dedicated links. Private by default means
+services are reached over private addresses with public access disabled. Every path has a capacity,
+a failure behaviour and a DNS design, tested in each region the solution uses.
+:::
+
+## 11.1 Peering and Transit {#sec-peering-and-transit}
+
+Networks inside clouds connect by peering or through transit hubs. This section describes the
+options and when each fits.
+
+![Figure 11.1 — Peering and transit: direct pairs versus a hub that routes between many networks](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="39%"}
+
+### 11.1.1 Network Peering
+
+**Definition.** Network peering connects two virtual networks directly so that their resources
+communicate over private addresses.
+
+**Purpose.** It gives low-latency, private connectivity between a pair of networks.
+
+**What it includes.** A direct connection between two networks, in one region or across regions. No
+transitive routing: A to B and B to C does not give A to C. Non-overlapping ranges required. Charges
+for traffic across regions and sometimes across zones.
+
+**Why it is needed.** Peering is simple for a few networks. With dozens, the number of pairs grows
+quickly and becomes hard to manage.
+
+### 11.1.2 Transit through a Hub
+
+**Definition.** Transit through a hub connects many networks to a central routing point that decides
+which can reach which.
+
+**Purpose.** It scales connectivity to many accounts with central control.
+
+**What it includes.** Spokes attached to a transit service (Chapter 10). Route tables that separate
+environments and trust zones. Central inspection. Attachments to on-premises links and other
+regions. Per-attachment and per-gigabyte charges.
+
+**Why it is needed.** Transit is the default for enterprise landing zones. Direct peering remains
+useful for very high traffic between two networks where hub charges or latency matter.
+
+### 11.1.3 Connecting Regions
+
+**Definition.** Connecting regions links hubs or networks in two regions so that solutions can
+replicate data and fail over.
+
+**Purpose.** It provides the paths that multi-region designs need.
+
+**What it includes.** Peering between regional hubs over the provider's backbone. Capacity for
+replication and recovery traffic (Chapter 2). Routing that prefers local paths. Charges for traffic
+between regions.
+
+**Why it is needed.** Cross-region paths carry replication all the time and recovery traffic during
+failover. Size them for the second, not only the first.
+
+### 11.1.4 Connecting Providers
+
+**Definition.** Connecting providers links networks in different clouds for solutions that span
+them.
+
+**Purpose.** It allows multi-cloud solutions with private paths.
+
+**What it includes.** Links through colocation hubs and cloud exchanges. Provider-to-provider
+interconnect services. VPN tunnels over the internet as a lower-capacity option. Address plans
+without overlaps across providers. The *Enterprise Cloud Strategy Handbook*, Chapter 12 (Connecting
+Sites and Clouds), describes the enterprise options.
+
+**Why it is needed.** Paths between providers add latency and charges on both sides. Keep chatty
+traffic within one provider and cross only with batches or events.
+
+### 11.1.5 Segmentation in Transit
+
+**Definition.** Segmentation in transit is the use of route tables, firewalls and policies to keep
+zones apart as traffic crosses the hub.
+
+**Purpose.** It stops a compromised spoke from reaching every other network.
+
+**What it includes.** Separate route tables for production, non-production and shared services.
+Firewalls between trust zones. Deny by default for new attachments. Regular review of routes.
+
+**Why it is needed.** A hub with one flat route table connects everything to everything. That is
+convenient and dangerous.
+
+**Example.** The retailer's regional hubs used three route tables: production, non-production and
+shared services. A production spoke could reach shared services and colocation, but not
+non-production spokes.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The peering web. Teams peer accounts directly as needs arise. After two years there are 70 peerings,
+two of them create unexpected paths between production and test. Use the hub and record any direct
+peering.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how two high-traffic networks in the same region should connect.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Through the transit hub | Traffic is moderate or needs inspection | Central control; hub charges |
+| Direct peering, recorded and reviewed | Very high traffic between two trusted networks | Lower cost and latency; an exception to manage |
+| Merge into one network | Components belong to one solution | Simplest; larger blast radius |
+:::
+
+## 11.2 Private Endpoints and Private Service Access {#sec-private-endpoints}
+
+Managed services have public endpoints by default. This section describes how to reach them
+privately.
+
+![Figure 11.2 — Private access to a managed service: endpoint in the solution's subnet, private DNS, public access disabled](../../assets/diagrams/rendered/ch11-private.png){#fig-11-2 width="51%"}
+
+### 11.2.1 Private Endpoints
+
+**Definition.** A [private endpoint]{term=private-endpoint} is a network interface with a private
+address in a customer's network that connects to a managed service.
+
+**Purpose.** It lets workloads reach managed services without the internet.
+
+**What it includes.** An interface in a subnet of the solution's network. A private address for the
+service. Policies on the service that reject public access. Support per service and region. Charges
+per endpoint and per gigabyte.
+
+**Why it is needed.** Private endpoints are the main tool for "private by default". Each one needs
+an address, a DNS record and a policy that disables public access, or the private path is
+decorative.
+
+### 11.2.2 Private DNS for Endpoints
+
+**Definition.** Private DNS for endpoints is the set of zones and records that resolve a service's
+public name to its private address inside the enterprise.
+
+**Purpose.** It lets applications use standard service names while traffic stays private.
+
+**What it includes.** Private DNS zones for service domains. Records for each endpoint. Zones linked
+to every network and resolver that needs them. Forwarding from colocation and sites (Chapter 13).
+Tests that names resolve to private addresses from every place.
+
+**Why it is needed.** DNS is where private endpoints most often fail. A zone linked in one region
+but not another sends the other region to the public address.
+
+### 11.2.3 Shared and Dedicated Endpoints
+
+**Definition.** Shared and dedicated endpoints describe whether one endpoint serves many solutions
+from the hub or each solution has its own.
+
+**Purpose.** It balances cost and administration against isolation.
+
+**What it includes.** Shared endpoints in the hub for widely used services, such as key management
+or a model gateway. Dedicated endpoints in a solution's network for its own databases and storage.
+Policies that limit which networks can use shared endpoints.
+
+**Why it is needed.** Shared endpoints reduce cost and DNS work. Dedicated endpoints give clearer
+ownership and limit what a compromised spoke can reach.
+
+### 11.2.4 Service Endpoint Policies
+
+**Definition.** Service endpoint policies are rules on a private endpoint or service that limit
+which resources can be reached through it.
+
+**Purpose.** They prevent private endpoints from becoming exfiltration paths.
+
+**What it includes.** Policies that allow only the enterprise's own storage accounts or buckets.
+Rules that deny access to other customers' resources through the same endpoint. Identity policies on
+the service. Logs of access.
+
+**Why it is needed.** Without such policies, a private endpoint to object storage can reach any
+customer's bucket. An attacker could copy data to their own bucket over the private path.
+
+### 11.2.5 Exposing Services Privately to Others
+
+**Definition.** Exposing services privately to others means offering a solution's own service to
+other networks or partners through private connectivity.
+
+**Purpose.** It gives partners and other accounts access without public endpoints.
+
+**What it includes.** Provider services that publish a load balancer as a private endpoint in
+consumers' networks. Approval of each consumer. No address overlap concerns, because consumers see
+their own private address. Access logs per consumer.
+
+**Why it is needed.** Publishing a service privately avoids peering whole networks. Consumers reach
+one service, not everything behind it.
+
+**Example.** The retailer's database, cache, storage and search services used private endpoints with
+public access disabled by a landing zone guardrail. Key management and the model gateway used shared
+endpoints in the hub.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Private endpoint, public door open. A team adds a private endpoint to its database but leaves public
+access enabled. An internet scan finds the public endpoint with weak credentials. Disable public
+access when adding private endpoints.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide where to place private endpoints for a widely used managed service.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Shared endpoint in the hub | Many solutions use the service | Lower cost and DNS work; wider reach from each spoke |
+| Dedicated endpoint per solution | Service holds sensitive data | Clear ownership and isolation; more endpoints and records |
+| Both, by sensitivity | Mixed use | Fit per use; two patterns to document |
+:::
+
+## 11.3 Site-to-Site and User VPNs {#sec-vpns}
+
+VPNs carry private traffic over public networks. This section describes their roles in solution
+designs.
+
+![Figure 11.3 — VPN roles: site-to-site tunnels for networks, user VPNs for people, each with limits](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="49%"}
+
+### 11.3.1 Site-to-Site VPNs
+
+**Definition.** A site-to-site VPN is an encrypted tunnel, usually IPsec, that connects two networks
+over the internet.
+
+**Purpose.** It gives private connectivity quickly and cheaply where dedicated links are not
+justified.
+
+**What it includes.** Tunnels between a cloud gateway and a site, partner or other cloud. Two
+tunnels for redundancy. Routing by BGP or static routes. Bandwidth limited per tunnel. Latency and
+variation of the internet.
+
+**Why it is needed.** Site-to-site VPNs suit small sites, partners with modest traffic and temporary
+links. They also serve as backup paths for dedicated links.
+
+### 11.3.2 VPNs as Backup Paths
+
+**Definition.** VPNs as backup paths are tunnels that carry traffic when a dedicated link fails.
+
+**Purpose.** They give a cheap second path for links that need one.
+
+**What it includes.** Tunnels that remain established but carry little traffic. Routing preferences
+that favour the dedicated link. Capacity, usually less than the dedicated link. Tests of failover to
+the tunnel.
+
+**Why it is needed.** A backup VPN rarely carries the full load of a dedicated link. Design which
+traffic must flow during the failover and size the tunnel for it.
+
+### 11.3.3 User VPNs
+
+**Definition.** A user VPN connects a person's device to the enterprise network through an encrypted
+tunnel.
+
+**Purpose.** It gives remote users network-level access to internal resources.
+
+**What it includes.** Clients on devices. Concentrators in the hub or colocation. Authentication
+with strong methods. Access to networks rather than to individual applications. Capacity planned for
+peak remote work.
+
+**Why it is needed.** User VPNs give broad network access once connected. That breadth is their main
+weakness, and the reason many enterprises replace them with zero trust access.
+
+### 11.3.4 Partner Connectivity
+
+**Definition.** Partner connectivity is the set of paths by which suppliers, carriers and other
+partners reach the enterprise's solutions.
+
+**Purpose.** It gives partners what they need without opening the network.
+
+**What it includes.** APIs through gateways as the default. Private service exposure for partners
+with private connectivity. Site-to-site VPNs for partners that need network paths. Links through
+exchanges for large partners. Contracts that define each partner's access.
+
+**Why it is needed.** Each network-level partner link is a door into the enterprise. APIs limit
+partners to what they need; network links give them more than that.
+
+### 11.3.5 Managing Tunnels
+
+**Definition.** Managing tunnels is the operation of VPNs over their life: keys, monitoring,
+capacity and retirement.
+
+**Purpose.** It keeps tunnels secure and their purpose known.
+
+**What it includes.** Key and certificate rotation. Monitoring of tunnel state and throughput.
+Owners and expiry dates for each tunnel. Removal of tunnels when partners or sites change.
+Configuration in code (the *Infrastructure Engineering Handbook*).
+
+**Why it is needed.** Tunnels outlive their purpose. A yearly review often finds tunnels to partners
+who left years ago.
+
+**Example.** The retailer moved five of its 14 partner links to APIs and nine to exchange links. The
+*Enterprise Cloud Strategy Handbook*, Chapter 12 (Connecting Sites and Clouds), describes the move.
+A temporary tunnel carried the payment processor's traffic until its exchange link was ready.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The forgotten tunnel. A VPN to a former logistics partner stays up for three years. A vulnerability
+in the partner's old router gives an attacker a path into a production network. Give every tunnel an
+owner and an expiry date.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how a partner should reach a solution.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| APIs through the gateway | The partner needs functions, not networks | Narrow access; partner integration work |
+| Private service exposure | The partner has private connectivity to the same provider | Private path to one service; provider-specific |
+| Site-to-site VPN | The partner needs network-level access | Broad access; needs strict controls and expiry |
+:::
+
+## 11.4 Zero Trust Network Access {#sec-zero-trust-network-access}
+
+Zero trust network access gives people access to applications rather than networks. This section
+describes how solutions use it.
+
+![Figure 11.4 — Zero trust network access: identity, device and policy decide access per application](../../assets/diagrams/rendered/ch11-ztna.png){#fig-11-4 width="69%"}
+
+### 11.4.1 Principles of Zero Trust Access
+
+**Definition.** [Zero trust network access]{term=zero-trust-network-access} grants a user access to
+specific applications after checking identity, device and context, without placing the user on the
+network.
+
+**Purpose.** It limits each user to the applications they need.
+
+**What it includes.** Verification of identity with strong authentication. Checks of device health.
+Policies per application and user group. Continuous evaluation during sessions. Connectors near
+applications that make outbound connections only. The model follows [NIST SP
+800-207]{source=nist-sp-800-207}.
+
+**Why it is needed.** Zero trust access hides applications from users who should not see them. An
+attacker with one user's credentials reaches that user's applications, not the network.
+
+### 11.4.2 Publishing Applications
+
+**Definition.** Publishing applications is making a solution's internal applications available
+through the access service.
+
+**Purpose.** It lets solutions offer remote access without VPNs or public endpoints.
+
+**What it includes.** Connectors in the solution's network or the hub. Application definitions with
+names and ports. Policies by group. Logs of access per user and application. No inbound firewall
+openings.
+
+**Why it is needed.** Solutions publish applications rather than ask for network access for users.
+The design states which applications are published and to whom.
+
+### 11.4.3 Administrative Access
+
+**Definition.** Administrative access is the way administrators reach systems to manage them.
+
+**Purpose.** It protects the most powerful access paths.
+
+**What it includes.** Privileged access management with just-in-time elevation. Session recording.
+Access through the zero trust service or a bastion service, not a general VPN. Break-glass paths for
+emergencies. The *Security Architecture Handbook*, Chapter 7 (Authorization and Access Governance)
+({SEC:7}), covers privileged access.
+
+**Why it is needed.** Administrators on a general VPN have broad network reach and broad privileges
+at once. Separating the network path from privilege elevation limits both.
+
+### 11.4.4 Zero Trust for Workloads
+
+**Definition.** Zero trust for workloads applies the same principles to service-to-service traffic:
+verify identity, authorize per request, assume the network is hostile.
+
+**Purpose.** It extends zero trust beyond user access.
+
+**What it includes.** Workload identities and mutual TLS. Authorization policies per service.
+Service mesh or gateways that enforce policies (Chapter 14). Network policies as an extra layer.
+
+**Why it is needed.** User zero trust and workload zero trust use different tools. Both rely on
+identity rather than network location.
+
+### 11.4.5 Moving from VPN to Zero Trust Access
+
+**Definition.** Moving from VPN to zero trust access is the transition of users and applications
+from network VPNs to per-application access.
+
+**Purpose.** It reduces broad network access step by step.
+
+**What it includes.** Inventory of applications used over the VPN. Publication of the most used
+applications first. Groups of users moved in waves. A small VPN kept for exceptions with an end
+date. Measurement of remaining VPN use.
+
+**Why it is needed.** Some applications do not fit zero trust access easily, such as those using odd
+protocols. Keep a small, time-boxed VPN for them rather than delaying everyone.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Zero trust access services | [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Prisma SASE]{product=prisma-sase}, [Zscaler Zero Trust Exchange]{product=zscaler-zero-trust-exchange} | Points of presence, device checks, protocol support and bundling with other security services differ |
+
+Examples, not recommendations; names and offers change, so check the provider's current
+documentation.
+
+**Example.** The retailer moved about 2,100 remote users to zero trust access during its hub
+migration. A VPN for 40 administrators remained until month 28, when privileged access management
+replaced it.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Zero trust in name. A team publishes its application through the access service but gives every
+employee access. The policy is the old VPN with a new client. Write policies per application and
+group.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how remote administrators reach production systems.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Privileged access management with just-in-time elevation | Most enterprises | Strong control and audit; setup effort |
+| Zero trust access to a bastion service | Interim step | Narrower than VPN; bastion to maintain |
+| User VPN with strong authentication | Legacy systems only, time-boxed | Familiar; broad network reach |
+:::
+
+## 11.5 Dedicated Links in Solution Designs {#sec-dedicated-links}
+
+Dedicated links carry heavy or critical traffic between sites and clouds. This section describes how
+solutions depend on them.
+
+![Figure 11.5 — Dedicated links in a solution: two locations, two paths, known capacity and failover](../../assets/diagrams/rendered/ch11-links.png){#fig-11-5 width="53%"}
+
+### 11.5.1 When Solutions Need Dedicated Links
+
+**Definition.** When solutions need dedicated links is the set of conditions under which a
+solution's traffic should use private circuits rather than the internet.
+
+**Purpose.** It ties link costs to real solution needs.
+
+**What it includes.** High, steady volumes between cloud and colocation or sites. Latency or jitter
+requirements. Recovery traffic that must flow at known speed. Regulatory or contractual demands for
+private paths.
+
+**Why it is needed.** Most solutions use the enterprise's dedicated links rather than their own. A
+solution needs its own only when its traffic changes the capacity plan.
+
+### 11.5.2 Path Diversity
+
+**Definition.** Path diversity means traffic has at least two independent paths, through separate
+locations, devices and carriers.
+
+**Purpose.** It keeps a single failure from cutting the solution off.
+
+**What it includes.** Two provider locations. Two colocation hubs. Separate devices and, where
+possible, separate carriers. Routing that uses both paths and fails over automatically. Tests that
+cut one path at a time.
+
+**Why it is needed.** Two links in the same building share its risks. Diversity is only real if the
+paths share no single point of failure.
+
+### 11.5.3 Capacity and Failover
+
+**Definition.** Capacity and failover describe how much traffic each path can carry and what happens
+when one fails.
+
+**Purpose.** It makes sure the remaining paths can carry critical traffic.
+
+**What it includes.** Normal load per path. Load when one path fails, which must fit in the
+survivors. Priorities for critical traffic during reduced capacity. Monitoring of utilization
+against thresholds.
+
+**Why it is needed.** Four links at 60 % each cannot lose one without congestion. Size links so that
+the survivors carry the load.
+
+### 11.5.4 Encryption on Dedicated Links
+
+**Definition.** Encryption on dedicated links protects traffic on private circuits that are not
+encrypted by default.
+
+**Purpose.** It removes reliance on the privacy of a carrier's network.
+
+**What it includes.** Link-layer encryption where supported. IPsec over the interconnect.
+Application-level TLS in all cases. Key management for link encryption.
+
+**Why it is needed.** Private does not mean encrypted. The retailer's strategy required encryption
+on all WAN links, including private circuits (the *Security Architecture Handbook*, Chapter 11
+(Network Security Architecture) ({SEC:11})).
+
+### 11.5.5 Solution Dependencies on Links
+
+**Definition.** Solution dependencies on links are the records of which solutions depend on which
+dedicated links and with what traffic.
+
+**Purpose.** It shows the impact of a link failure or change.
+
+**What it includes.** A list of solutions per link. Traffic volumes and peaks. Behaviour when the
+link fails. Contacts for each solution. Updates when solutions move.
+
+**Why it is needed.** When a link fails, the network team must know which solutions suffer. Without
+records, the first sign is a flood of incident tickets.
+
+**Example.** Each of the retailer's colocation hubs had two 10 Gbit/s interconnects to two provider
+locations, encrypted at the network layer. Warehouse systems in colocation reached the order
+platform over these paths.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Two links, one building. A solution's two interconnects terminate in the same provider location. A
+power failure there cuts both, and warehouse picking stops for four hours. Use separate locations.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how a solution's critical traffic between cloud and colocation is protected against link
+failure.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Two diverse dedicated links | Critical, high-volume traffic | Strong continuity; cost of the second link |
+| Dedicated link plus VPN backup | Moderate criticality | Cheaper; reduced capacity during failover |
+| Single dedicated link | Non-critical traffic | Cheapest; outage when the link fails |
+:::
+
+## 11.6 Worked Example — Private Access to Model Endpoints {#sec-private-model-endpoints}
+
+**Context and constraints.** In year 2 the retailer's model gateway ran in the AI platform account
+in both EU regions (Chapter 8). It called models in the primary provider's catalogue and one
+external developer's enterprise service. The contact centre assistant handled personal data, so
+model traffic had to stay private where possible. The gateway had a fallback route to the same model
+in the second region.
+
+**Approach.** The architect designed private access per model source and reviewed DNS for both
+regions.
+
+| Path | Design | DNS |
+| :--- | :--- | :--- |
+| Gateway to primary provider's models | Private endpoint in each region's AI platform network; public access off | Private zone for the model service domain |
+| Gateway to external developer's service | Private connectivity offered by the developer through the primary provider; egress allow-list as fallback | Private zone for the developer's domain |
+| Applications to gateway | Shared private endpoint in each hub | Private zone for the gateway name |
+| Agents to gateway | Same shared endpoint, separate policy | Same zone |
+
+**Decisions.** Both model sources used private paths. The gateway's fallback route pointed to the
+private endpoint in the second region.
+
+![Figure 11.6 — Private paths to model endpoints. Dashed arrows: the DNS gap found in the fallback test and its fix](../../assets/diagrams/rendered/ch11-models.png){#fig-11-6 width="50%"}
+
+**Failure scenario.** In the first fallback test, the gateway in the second region could not reach
+its models. The private DNS zone for the model service was linked only to the first region's
+resolvers. In the second region the name resolved to the public address, where public access was
+disabled, and every call failed.
+
+**Outcome.** The zone was linked to resolvers in both regions, and DNS resolution checks from each
+region joined every failover drill. The second test switched model traffic to the second region in
+under a minute. The December quota event in the following year used this route (the *Enterprise
+Cloud Strategy Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy)).
+
+::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Connectivity Patterns"}
+- [ ] Spokes connect through the hub; direct peerings are recorded exceptions.
+- [ ] Managed services are reached by private endpoints with public access disabled.
+- [ ] Private DNS zones are linked in every region and network that needs them.
+- [ ] Endpoint policies prevent access to resources outside the enterprise.
+- [ ] Partners reach functions through APIs unless network access is justified and time-boxed.
+- [ ] Users reach applications through zero trust access with per-application policies.
+- [ ] Administrators use privileged access management rather than a general VPN.
+- [ ] Dedicated links have diverse paths, encryption, and capacity for one path failing.
+:::
+
+## 11.7 Chapter Review
+
+### 11.7.1 Key Takeaways
+
+- Transit through hubs scales connectivity with central control; peering suits a few high-traffic
+  pairs.
+- Private endpoints make services private only with public access disabled and DNS correct in every
+  region.
+- VPNs suit small sites, partners and backup paths; every tunnel needs an owner and an expiry date.
+- Zero trust access replaces broad network access with per-application policies for users and
+  administrators.
+- Dedicated links need diverse paths, encryption and capacity that survives one failure.
+
+### 11.7.2 Review Questions
+
+1. Which of your managed services still accept public connections?
+2. In which regions are your private DNS zones linked, and have you tested resolution from each?
+3. How many VPN tunnels do you have, and who owns each?
+4. Which applications still require remote users to join the network?
+5. Which solutions would stop if one of your dedicated links failed?
+
+## 11.8 Further Reading
+
+- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+  connectivity in solution designs.
+- *Security Architecture Handbook*, Chapter 10 (Zero Trust Architecture in Depth) ({SEC:10}): zero
+  trust principles and architecture.
+- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): network
+  segmentation and controls.
+- [NIST SP 800-207]{source=nist-sp-800-207}: zero trust architecture.

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; l [label="Landing zone:\nhub, plan, DNS,\nguardrails"]; s [class="focal", label="Spoke for the\nsolution: range,\nattachment"]; d [label="Solution decides:\nsubnets, rules,\nendpoints"]; x [label="Exceptions: public\nentry, extra links"]; l -> s; s -> d; d -> x [style=dashed];
+}

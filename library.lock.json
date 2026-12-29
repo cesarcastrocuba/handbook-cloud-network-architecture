@@ -50,6 +50,22 @@
       "status": "active",
       "url": "https://argo-cd.readthedocs.io/"
     },
+    "arista-cloudvision": {
+      "category": "fabric-manager",
+      "licence": "proprietary",
+      "name": "Arista CloudVision",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.arista.com/en/products/eos/eos-cloudvision"
+    },
+    "arista-eos": {
+      "category": "fabric-os",
+      "licence": "proprietary",
+      "name": "Arista EOS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.arista.com/en/products/eos"
+    },
     "aws-fargate": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -112,6 +128,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://ubuntu.com/kubernetes"
+    },
+    "cisco-nx-os": {
+      "category": "fabric-os",
+      "licence": "proprietary",
+      "name": "Cisco NX-OS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.cisco.com/site/us/en/products/networking/cloud-networking-switches/nx-os/index.html"
     },
     "cloud-hypervisor": {
       "category": "microvm",
@@ -216,6 +240,14 @@
       "status": "active",
       "url": "https://gvisor.dev/"
     },
+    "juniper-apstra": {
+      "category": "fabric-manager",
+      "licence": "proprietary",
+      "name": "Juniper Apstra",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.juniper.net/us/en/products/network-automation/apstra.html"
+    },
     "k0s": {
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
@@ -308,6 +340,22 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
+    },
+    "nokia-eda": {
+      "category": "fabric-manager",
+      "licence": "proprietary",
+      "name": "Nokia Event-Driven Automation",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.nokia.com/data-center-networks/data-center-fabric/event-driven-automation/"
+    },
+    "nokia-sr-linux": {
+      "category": "fabric-os",
+      "licence": "proprietary",
+      "name": "Nokia SR Linux",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.nokia.com/ip-networks/service-router-linux-NOS/"
     },
     "nvidia-data-center-gpus": {
       "category": "accelerators-in-hyperscaler-clouds",
@@ -426,6 +474,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://docs.sglang.ai/"
+    },
+    "sonic": {
+      "category": "open-source-network-operating-systems",
+      "licence": "Apache-2.0",
+      "name": "SONiC",
+      "status": "active",
+      "url": "https://sonicfoundation.dev/"
     },
     "spin": {
       "category": "webassembly",
@@ -890,6 +945,22 @@
       "url": "https://www.rfc-editor.org/rfc/rfc6598",
       "year": 2012
     },
+    "rfc-7348": {
+      "citation": "Mahalingam, M. et al. *Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks*. RFC 7348, IETF, August 2014.",
+      "kind": "standard",
+      "label": "RFC 7348",
+      "title": "Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks",
+      "url": "https://www.rfc-editor.org/rfc/rfc7348",
+      "year": 2014
+    },
+    "rfc-7432": {
+      "citation": "Sajassi, A. et al. *BGP MPLS-Based Ethernet VPN*. RFC 7432, IETF, February 2015.",
+      "kind": "standard",
+      "label": "RFC 7432",
+      "title": "BGP MPLS-Based Ethernet VPN",
+      "url": "https://www.rfc-editor.org/rfc/rfc7432",
+      "year": 2015
+    },
     "rfc-8200": {
       "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
       "kind": "standard",
@@ -897,6 +968,14 @@
       "title": "Internet Protocol, Version 6 (IPv6) Specification",
       "url": "https://www.rfc-editor.org/rfc/rfc8200",
       "year": 2017
+    },
+    "rfc-8365": {
+      "citation": "Sajassi, A. et al. *A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)*. RFC 8365, IETF, March 2018.",
+      "kind": "standard",
+      "label": "RFC 8365",
+      "title": "A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8365",
+      "year": 2018
     },
     "storment-2023-cloud-finops": {
       "aliases": [
@@ -1383,6 +1462,15 @@
       "definition": "Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.",
       "source": "book:CNA:2.2.4",
       "term": "Headroom"
+    },
+    "hub-and-spoke": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.",
+      "source": "book:CNA:10.2.1",
+      "term": "Hub and spoke"
     },
     "hybrid-stack": {
       "areas": [
@@ -2024,6 +2112,14 @@
       "definition": "A promise to spend a total amount with a provider over several years, in exchange for a discount on most services.",
       "source": "book:ECS:4.2.2",
       "term": "Enterprise spend commitment"
+    },
+    "spine-leaf": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "A network topology in which every leaf switch connects to every spine switch, giving equal paths between any two servers.",
+      "source": "book:CNA:10.4.1",
+      "term": "Spine-leaf"
     },
     "spot-capacity": {
       "areas": [

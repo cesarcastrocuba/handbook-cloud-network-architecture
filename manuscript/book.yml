@@ -13,6 +13,7 @@ chapters:
   - chapters/ch07-storage-and-stateful-workloads.qmd
   - chapters/ch08-infrastructure-for-ai-accelerators-and-agent-sandboxes.qmd
   - chapters/ch09-hybrid-and-edge-solutions.qmd
+  - chapters/ch10-virtual-and-data-centre-network-design.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

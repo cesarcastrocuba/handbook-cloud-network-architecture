@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s1 [label="Spine 1"]; s2 [label="Spine 2"]; l1 [label="Leaf: servers"]; l2 [label="Leaf: servers"]; l3 [class="focal", label="Border leaf:\nWAN, cloud links"]; o [label="VXLAN overlays\nper segment"]; s1 -> l1; s1 -> l2; s1 -> l3; s2 -> l1; s2 -> l2; s2 -> l3; l3 -> o [style=dashed];
+}

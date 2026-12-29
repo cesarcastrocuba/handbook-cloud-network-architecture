@@ -10,6 +10,7 @@ chapters:
   - chapters/ch04-reference-architectures-and-well-architected-reviews.qmd
   - chapters/ch05-choosing-compute.qmd
   - chapters/ch06-kubernetes-platform-architecture.qmd
+  - chapters/ch07-storage-and-stateful-workloads.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

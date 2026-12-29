@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Compute"]; z [class="focal", label="Data in the\nsame region"]; k [label="Cache near\ncompute"]; r [label="Read replicas\nnear readers"]; x [label="Cross-region calls:\nlatency and charges"]; c -> z; c -> k; c -> r; c -> x [style=dashed];
+}

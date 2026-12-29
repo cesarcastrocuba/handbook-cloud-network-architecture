@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Database need"]; m [class="focal", label="Managed service:\nprovider runs\nengine and failover"]; o [label="Operator on\nKubernetes"]; v [label="Self-run on\nvirtual machines"]; d -> m; d -> o; d -> v;
+}

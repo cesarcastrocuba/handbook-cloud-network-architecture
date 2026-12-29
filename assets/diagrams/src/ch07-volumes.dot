@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="Workload"]; z [class="focal", label="Zonal block\nvolume"]; r [label="Regional volume:\nreplicated across\nzones"]; l [label="Local disk:\nfast, lost with\nthe machine"]; s [label="Snapshots to\nanother account\nor region"]; w -> z; w -> r; w -> l; z -> s; r -> s;
+}

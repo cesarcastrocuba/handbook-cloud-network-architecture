@@ -49,6 +49,11 @@
       "title": "16. Shared AI Platform Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch16-shared-ai-platform-strategy.html#sec-shared-ai-platform-strategy"
     },
+    "DA:10": {
+      "number": "10",
+      "title": "10. Distributed Data Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch10-distributed-data-systems.html#sec-distributed-data-systems"
+    },
     "DA:18": {
       "number": "18",
       "title": "18. Backup, Restore and Disaster Recovery",
@@ -58,6 +63,11 @@
       "number": "3",
       "title": "3. Choosing Data Stores",
       "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch03-choosing-data-stores.html#sec-choosing-data-stores"
+    },
+    "DA:4": {
+      "number": "4",
+      "title": "4. Storage Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch04-storage-architecture.html#sec-storage-architecture"
     },
     "EA:13": {
       "number": "13",

@@ -74,6 +74,14 @@
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
     },
+    "cloudnativepg": {
+      "category": "database-operator",
+      "licence": "Apache-2.0",
+      "name": "CloudNativePG",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloudnative-pg.io/"
+    },
     "firecracker": {
       "category": "microvm",
       "licence": "Apache-2.0",
@@ -144,6 +152,14 @@
       "status": "active",
       "url": "https://knative.dev/"
     },
+    "longhorn": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "Longhorn",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://longhorn.io/"
+    },
     "microk8s": {
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
@@ -159,6 +175,14 @@
       "status": "active",
       "url": "https://open-cluster-management.io/"
     },
+    "openebs": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "OpenEBS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://openebs.io/"
+    },
     "oracle-kubernetes-engine": {
       "category": "managed-kubernetes",
       "licence": "proprietary service",
@@ -166,6 +190,22 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine/"
+    },
+    "percona-operators": {
+      "category": "database-operator",
+      "licence": "Apache-2.0",
+      "name": "Percona Operators",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.percona.com/software/percona-operators"
+    },
+    "portworx": {
+      "category": "kubernetes-storage",
+      "licence": "commercial",
+      "name": "Portworx",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://portworx.com/"
     },
     "rancher": {
       "category": "kubernetes-fleet",
@@ -191,6 +231,14 @@
       "status": "active",
       "url": "https://docs.rke2.io/"
     },
+    "rook": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "Rook",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://rook.io/"
+    },
     "spin": {
       "category": "webassembly",
       "licence": "Apache-2.0",
@@ -198,6 +246,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://spinframework.dev/"
+    },
+    "vitess": {
+      "category": "database-operator",
+      "licence": "Apache-2.0",
+      "name": "Vitess",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://vitess.io/"
     },
     "wasmedge": {
       "category": "webassembly",
@@ -895,6 +951,15 @@
       "definition": "Emptying a facility of all workloads and hardware, then handing back or selling the building.",
       "source": "book:ECS:6.1.4",
       "term": "Data centre exit"
+    },
+    "data-gravity": {
+      "areas": [
+        "data",
+        "cloud-infrastructure"
+      ],
+      "definition": "The tendency of large datasets to attract the applications and services that use them, because moving the data is slow and costly.",
+      "source": "book:CNA:7.4.5",
+      "term": "Data gravity"
     },
     "data-sovereignty": {
       "areas": [

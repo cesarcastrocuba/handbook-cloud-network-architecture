@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Applications"]; f [label="Managed file\nshares: NFS, SMB"]; o [class="focal", label="Object storage:\nbuckets, versions"]; t [label="Tiers: hot, cool,\narchive"]; l [label="Lifecycle rules\nand immutability"]; a -> f; a -> o; o -> t; o -> l;
+}

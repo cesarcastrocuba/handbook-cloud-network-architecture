@@ -2,6 +2,14 @@
   "commit": "e09e0c317bec99b8cd3a851c8ee35121e686bf00",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
+    "akamai-cdn": {
+      "category": "cdn",
+      "licence": "proprietary service",
+      "name": "Akamai",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.akamai.com/solutions/content-delivery-network"
+    },
     "amazon-api-gateway": {
       "category": "api-gateway",
       "licence": "proprietary service",
@@ -26,6 +34,14 @@
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/agentcore/"
     },
+    "amazon-cloudfront": {
+      "category": "cdn",
+      "licence": "proprietary service",
+      "name": "Amazon CloudFront",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/cloudfront/"
+    },
     "amazon-ecs": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -41,6 +57,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://aws.amazon.com/eks/"
+    },
+    "amazon-route-53": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Amazon Route 53",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/route53/"
     },
     "amd-instinct": {
       "category": "accelerator",
@@ -153,6 +177,14 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-instances/"
     },
+    "azure-dns": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Azure DNS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/dns/"
+    },
     "azure-front-door": {
       "category": "global-entry",
       "licence": "proprietary service",
@@ -209,12 +241,36 @@
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
     },
+    "cloudflare-application-services": {
+      "category": "cdn",
+      "licence": "proprietary service",
+      "name": "Cloudflare",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.cloudflare.com/application-services/"
+    },
     "cloudflare-one": {
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Cloudflare One",
       "status": "active",
       "url": "https://www.cloudflare.com/zero-trust/"
+    },
+    "cloudflare-workers": {
+      "category": "edge-compute",
+      "licence": "proprietary service",
+      "name": "Cloudflare Workers",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://developers.cloudflare.com/workers/"
+    },
+    "cloudfront-functions": {
+      "category": "edge-compute",
+      "licence": "proprietary service",
+      "name": "CloudFront Functions",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html"
     },
     "cloudnativepg": {
       "category": "database-operator",
@@ -256,6 +312,22 @@
       "status": "active",
       "url": "https://gateway.envoyproxy.io/"
     },
+    "fastly": {
+      "category": "cdn",
+      "licence": "proprietary service",
+      "name": "Fastly",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.fastly.com/"
+    },
+    "fastly-compute": {
+      "category": "edge-compute",
+      "licence": "proprietary service",
+      "name": "Fastly Compute",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.fastly.com/products/edge-compute"
+    },
     "firecracker": {
       "category": "microvm",
       "licence": "Apache-2.0",
@@ -287,6 +359,22 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://cloud.google.com/kubernetes-engine/fleet-management/docs"
+    },
+    "google-cloud-cdn": {
+      "category": "cdn",
+      "licence": "proprietary service",
+      "name": "Cloud CDN",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/cdn"
+    },
+    "google-cloud-dns": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Cloud DNS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/dns"
     },
     "google-cloud-load-balancing": {
       "category": "load-balancer",
@@ -1067,6 +1155,12 @@
       "title": "Documenting Architecture Decisions",
       "year": 2011
     },
+    "ogsp-2025-owasp-top-10": {
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
+      "kind": "web",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "year": 2025
+    },
     "opentelemetry-specification": {
       "aliases": [
         "OpenTelemetry"
@@ -1084,6 +1178,14 @@
       "title": "Address Allocation for Private Internets",
       "url": "https://www.rfc-editor.org/rfc/rfc1918",
       "year": 1918
+    },
+    "rfc-4786": {
+      "citation": "Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.",
+      "kind": "standard",
+      "label": "RFC 4786",
+      "title": "RFC 4786: Operation of Anycast Services",
+      "url": "https://www.rfc-editor.org/rfc/rfc4786",
+      "year": 2006
     },
     "rfc-6598": {
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
@@ -1133,6 +1235,14 @@
       "url": "https://www.rfc-editor.org/rfc/rfc9110",
       "year": 2022
     },
+    "rfc-9111": {
+      "citation": "Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9111: HTTP Caching*. IETF, June 2022.",
+      "kind": "standard",
+      "label": "RFC 9111",
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111",
+      "year": 2022
+    },
     "storment-2023-cloud-finops": {
       "aliases": [
         "Cloud FinOps"
@@ -1177,6 +1287,14 @@
       "definition": "An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.",
       "source": "book:CNA:8.4.1",
       "term": "Agent sandbox"
+    },
+    "anycast": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.",
+      "source": "book:CNA:13.2.1",
+      "term": "Anycast"
     },
     "architecture-fitness-function": {
       "areas": [
@@ -1343,6 +1461,15 @@
       "definition": "A description of a component of a service and its relationships, often kept in a configuration management database.",
       "source": "book:ECS:15.4.1",
       "term": "Configuration record"
+    },
+    "content-delivery-network": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A distributed set of edge caches that serve content to users from locations close to them (CDN).",
+      "source": "book:CNA:13.3.1",
+      "term": "Content delivery network"
     },
     "contract-register": {
       "areas": [
@@ -2451,6 +2578,15 @@
       "definition": "A user's desktop run in a data centre or cloud and streamed to any device.",
       "source": "book:ECS:8.4.3",
       "term": "Virtual desktop"
+    },
+    "web-application-firewall": {
+      "areas": [
+        "networking",
+        "security"
+      ],
+      "definition": "A component that inspects HTTP requests and blocks those that match attack patterns or violate rules (WAF).",
+      "source": "book:CNA:13.4.1",
+      "term": "Web application firewall"
     },
     "well-architected-framework": {
       "areas": [

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="User request"]; f [class="focal", label="Edge function:\nredirects, headers,\nimage sizes"]; c [label="Edge cache"]; r [label="Regional services:\nstate, business rules"]; u -> f; f -> c; f -> r [style=dashed];
+}

@@ -16,6 +16,7 @@ chapters:
   - chapters/ch10-virtual-and-data-centre-network-design.qmd
   - chapters/ch11-connectivity-patterns.qmd
   - chapters/ch12-load-balancing.qmd
+  - chapters/ch13-dns-cdn-and-edge.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u1 [label="Users in\ncountry A"]; u2 [label="Users in\ncountry B"]; a [class="focal", label="One address\nannounced from\nmany locations"]; p1 [label="Edge location 1"]; p2 [label="Edge location 2"]; u1 -> a; u2 -> a; a -> p1; a -> p2;
+}

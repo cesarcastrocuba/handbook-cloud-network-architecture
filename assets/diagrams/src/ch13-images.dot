@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="Shoppers in\nnine countries"]; e [class="focal", label="Edge: resize,\ncache one year"]; s [label="Shield cache"]; o [label="Image storage,\nreplica origin"]; k [label="Tracking tags in\nkey: 61 % hits"]; f [label="Fix: key from path,\nsize, format: 96 %"]; u -> e; e -> s; s -> o; k -> f [style=dashed];
+}

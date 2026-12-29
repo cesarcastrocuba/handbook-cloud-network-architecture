@@ -170,9 +170,9 @@ provider.
 **Purpose.** They supply the questions and practices a review uses.
 
 **What it includes.** The [AWS Well-Architected Framework]{source=aws-well-architected-framework}.
-The [Azure Well-Architected Framework]{source=azure-well-architected-framework}. The [Google Cloud
-Well-Architected Framework]{source=google-cloud-well-architected}. Workload lenses, such as the AI
-lenses that each provider publishes. Provider tools to record reviews.
+The [Azure Well-Architected Framework]{source=azure-well-architected-framework}. The
+[Google Cloud Well-Architected Framework]{source=google-cloud-well-architected}. Workload lenses,
+such as the AI lenses that each provider publishes. Provider tools to record reviews.
 
 **Why it is needed.** Use the framework of the provider that hosts the solution, because its
 practices name the services in use. For multi-provider solutions, use one framework as the base and
@@ -185,10 +185,10 @@ workloads, such as AI, data, serverless or regulated industries.
 
 **Purpose.** They add questions that a general review misses.
 
-**What it includes.** Lenses for machine learning and generative AI, such as the [AWS Generative AI
-Lens]{source=amazon-web-services-2025-aws-well-architected}. Lenses for serverless, containers and
-analytics. Industry lenses for finance, health or government. The enterprise's own additions, such
-as questions on its landing zone and standards.
+**What it includes.** Lenses for machine learning and generative AI, such as the
+[AWS Generative AI Lens]{source=amazon-web-services-2025-aws-well-architected}. Lenses for
+serverless, containers and analytics. Industry lenses for finance, health or government. The
+enterprise's own additions, such as questions on its landing zone and standards.
 
 **Why it is needed.** A general review of an AI workload misses accelerator capacity, model access
 and evaluation questions. The lens covers them.
@@ -336,8 +336,8 @@ automated check that measures how well a system meets a chosen architectural cha
 
 **What it includes.** The rule it checks, such as three zones for production clusters. The
 measurement, from code, accounts or monitoring. A threshold. An owner. A mode: block a change, warn,
-or report. The idea comes from [*Building Evolutionary
-Architectures*]{source=ford-2022-building-evolutionary-architectures}.
+or report. The idea comes from
+[*Building Evolutionary Architectures*]{source=ford-2022-building-evolutionary-architectures}.
 
 **Why it is needed.** Infrastructure suits fitness functions well, because its configuration can be
 read by machines. Most design rules on placement, exposure and redundancy can be checked
@@ -509,28 +509,29 @@ Decide how to handle high-risk findings that compete with feature work.
 
 ## 4.6 Worked Example — Reviewing the Checkout Platform {#sec-reviewing-checkout}
 
-**Context and constraints.** In year 2 the retailer reviewed its checkout platform, part of the
+**Context and constraints.** In month 19 the retailer reviewed its checkout platform, part of the
 order platform built in year 1 (Chapter 1). Checkout handled about 38,000 orders a day and 190,000
 on Black Friday (the *Data Architecture Handbook*, Chapter 3 (Choosing Data Stores) ({DA:3})). It
 supported online ordering, with a 4-hour impact tolerance.
 
 **Approach.** A peer architect from the data platform facilitated. The review used the primary
 provider's framework, its serverless lens for the notification component and the 18 enterprise
-questions. Evidence went to participants a week ahead: six views, 31 decision records, a year of
-incidents and cost data.
+questions. Evidence went to participants a week ahead: six views, 31 decision records, eight months
+of incidents since go-live and cost data.
 
 | Pillar | Findings | High | Example of a high finding |
 | :--- | :--- | :--- | :--- |
 | Reliability | 6 | 2 | Payment provider callback endpoint in one zone |
 | Security | 4 | 1 | Two workload roles with write access to all order tables |
-| Cost | 5 | 0 | Recovery cluster sized at full production capacity all year |
+| Cost | 5 | 0 | Recovery cluster kept at full production capacity since go-live |
 | Performance | 3 | 0 | Database queries per checkout grew from 6 to 11 |
 | Operations | 4 | 1 | Failover runbook steps not automated |
 | Sustainability | 2 | 0 | Batch reports run at peak grid intensity hours |
 
 **Decisions.** The four high findings were scheduled before the next peak season. Three became
 fitness functions: zone spread of every endpoint, role scope per table and automated failover steps.
-The cost finding led to a smaller standby cluster that scaled on failover.
+The cost finding led to a standby cluster with a third of the primary's nodes, scaled up on
+failover.
 
 ![Figure 4.6 — Reviewing checkout: 24 findings, 4 high, 3 new fitness functions. Dashed arrows: the finding left open and its consequence](../../assets/diagrams/rendered/ch04-checkout.png){#fig-4-6 width="48%"}
 

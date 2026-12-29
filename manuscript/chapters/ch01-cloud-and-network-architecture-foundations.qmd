@@ -564,10 +564,11 @@ identity service running only in the primary region. A regional failure would ha
 region unable to accept logins. The design authority made a second-region identity deployment a
 condition for go-live.
 
-**Outcome.** The platform went live in month 11 of year 1. Its first regional failover test, in
-month 14, took 5 hours 40 minutes against the 4-hour tolerance. Three manual steps and an expired
-certificate caused the delay (Chapter 16). The design's 31 records and six views became the model
-for the other three solution designs.
+**Outcome.** The order database moved in month 9 of year 1, and the web shop and APIs followed in
+month 10. The old virtual machines were switched off in month 11. The platform's first regional
+failover test, in month 14, took 5 hours 40 minutes against the 4-hour tolerance. Three manual steps
+and an expired certificate caused the delay (Chapter 16). The design's 31 records and six views
+became the model for the other three solution designs.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Cloud and Network Architecture Foundations"}
 - [ ] Each large or critical solution has a named owner of its infrastructure design.

@@ -239,8 +239,8 @@ copy alone exceeds most windows.
 
 ### 20.3.2 Continuous Replication
 
-**Definition.** Continuous replication migrates data by an initial copy followed by [change data
-capture]{term=change-data-capture}, which keeps the target current until the switch.
+**Definition.** Continuous replication migrates data by an initial copy followed by
+[change data capture]{term=change-data-capture}, which keeps the target current until the switch.
 
 **Purpose.** It reduces downtime to the time needed for the last changes and the switch.
 

@@ -554,8 +554,9 @@ expected load and recorded the review trigger.
 | Nightly analytics jobs | Interruptible, heavy | Spot virtual machines with checkpoints | Spot interruptions above 10 % |
 | Supplier portal plugin runner | Supplier-provided scripts | Sandboxed container runtime | Any change of supplier access |
 
-**Decisions.** The six choices used five of the approved platforms. The supplier portal plugin
-runner received the sandboxed runtime because suppliers uploaded their own scripts.
+**Decisions.** The six choices used five of the approved platforms, counting the sandboxed runtime
+as a platform of its own. The supplier portal plugin runner received the sandboxed runtime because
+suppliers uploaded their own scripts.
 
 ![Figure 5.6 — Six workloads through the decision method. Dashed arrows: the spot choice that failed in December and its fix](../../assets/diagrams/rendered/ch05-six.png){#fig-5-6 width="23%"}
 

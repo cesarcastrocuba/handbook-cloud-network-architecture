@@ -528,9 +528,9 @@ Decide how a service protects itself from more traffic than it can serve.
 
 **Context and constraints.** The first regional failover test in month 14 took 5 hours 40 minutes
 against a 4-hour target (Chapter 1). One of the manual steps was a DNS change for the order
-platform's public name. The second region ran a smaller standby cluster to save cost (Chapter 4).
-Checkout wrote to the database, so traffic could move only after the replica in the second region
-was promoted.
+platform's public name. The second region then ran a full-size standby cluster. After the review in
+month 19, it kept a third of the primary's nodes to save cost (Chapter 4). Checkout wrote to the
+database, so traffic could move only after the replica in the second region was promoted.
 
 **Approach.** The architect designed the traffic path for the move between regions.
 

@@ -206,6 +206,11 @@
       "title": "21. Cyber Resilience Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch21-cyber-resilience-architecture.html#sec-cyber-resilience-architecture"
     },
+    "SEC:6": {
+      "number": "6",
+      "title": "6. Identity Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch06-identity-architecture.html#sec-identity-architecture"
+    },
     "SEC:7": {
       "number": "7",
       "title": "7. Authorization and Access Governance",

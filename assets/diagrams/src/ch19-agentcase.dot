@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Agent identity"]; s [class="focal", label="Actions service:\nsix actions,\nlimits, approval"]; c [label="Clusters"]; x [label="Staging: agent in\nplatform group\ndeletes a policy"]; f [label="Fix: own role,\ndeny rules, pipeline\ncheck"]; a -> s; s -> c; x -> f [style=dashed];
+}

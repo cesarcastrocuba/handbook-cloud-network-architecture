@@ -170,6 +170,22 @@
       "status": "active",
       "url": "https://aws.amazon.com/global-accelerator/"
     },
+    "aws-kms": {
+      "category": "key-management",
+      "licence": "proprietary service",
+      "name": "AWS Key Management Service",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/kms/"
+    },
+    "aws-secrets-manager": {
+      "category": "secrets",
+      "licence": "proprietary service",
+      "name": "AWS Secrets Manager",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/secrets-manager/"
+    },
     "aws-trainium": {
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary",
@@ -240,6 +256,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/frontdoor/"
+    },
+    "azure-key-vault": {
+      "category": "key-management",
+      "licence": "proprietary service",
+      "name": "Azure Key Vault",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/key-vault/"
     },
     "azure-kubernetes-fleet-manager": {
       "category": "kubernetes-fleet",
@@ -504,6 +528,14 @@
       "status": "active",
       "url": "https://cloud.google.com/dns"
     },
+    "google-cloud-kms": {
+      "category": "key-management",
+      "licence": "proprietary service",
+      "name": "Cloud KMS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/kms/docs"
+    },
     "google-cloud-load-balancing": {
       "category": "load-balancer",
       "licence": "proprietary service",
@@ -543,6 +575,14 @@
       "status": "active",
       "url": "https://cloud.google.com/kubernetes-engine"
     },
+    "google-secret-manager": {
+      "category": "secrets",
+      "licence": "proprietary service",
+      "name": "Secret Manager",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/secret-manager"
+    },
     "grafana-cloud": {
       "category": "observability",
       "licence": "proprietary service; Grafana is AGPL-3.0",
@@ -566,6 +606,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://gvisor.dev/"
+    },
+    "hashicorp-vault": {
+      "category": "secrets",
+      "licence": "BUSL-1.1; enterprise editions are commercial",
+      "name": "HashiCorp Vault",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/vault"
     },
     "infracost": {
       "category": "cost-management",
@@ -817,6 +865,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://open-cluster-management.io/"
+    },
+    "openbao": {
+      "category": "secrets",
+      "licence": "MPL-2.0",
+      "name": "OpenBao",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://openbao.org/"
     },
     "opencost": {
       "category": "cost-management",
@@ -1461,6 +1517,14 @@
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
       "year": 2010
     },
+    "nist-sp-800-57p1": {
+      "citation": "Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-57 Part 1",
+      "title": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General",
+      "url": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
+      "year": 2020
+    },
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
@@ -2019,6 +2083,15 @@
       "source": "book:ECS:8.4.2",
       "term": "Endpoint management"
     },
+    "envelope-encryption": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
+      "source": "book:CNA:19.4.3",
+      "term": "Envelope encryption"
+    },
     "error-budget": {
       "areas": [
         "cloud-infrastructure",
@@ -2316,6 +2389,15 @@
       "source": "book:CNA:2.3.2",
       "term": "Latency budget"
     },
+    "least-privilege": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.",
+      "source": "book:CNA:19.2.1",
+      "term": "Least privilege"
+    },
     "licence-metric": {
       "areas": [
         "governance-compliance"
@@ -2356,6 +2438,24 @@
       "definition": "A contract under which a provider operates part or all of the enterprise's network to agreed service levels.",
       "source": "book:ECS:14.2.1",
       "term": "Managed network service"
+    },
+    "mandate-of-an-agent": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "A one-page decision on what an agent may do, for whom, within which limits and until when.",
+      "example": {
+        "source": "book:AIG:19.3.1",
+        "text": "Limits: value, quantity, number per hour, group of customers, time of day."
+      },
+      "not_confused_with": [
+        "purchase-mandate"
+      ],
+      "note": "The mandate is a business decision; the technical access rights are derived from it.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:19.3.1",
+      "term": "Mandate (of an agent)"
     },
     "microvm": {
       "areas": [

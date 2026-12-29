@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Internet"]; e [class="focal", label="Designed entry:\nedge, gateway"]; s [label="Services on\nprivate addresses"]; m [label="Managed services:\nprivate endpoints,\npublic access off"]; i -> e; e -> s; s -> m;
+}

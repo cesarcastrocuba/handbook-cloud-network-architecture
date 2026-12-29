@@ -160,6 +160,11 @@
       "title": "13. Platform and Workload Security",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch13-platform-and-workload-security.html#sec-platform-workload-security"
     },
+    "SEC:18": {
+      "number": "18",
+      "title": "18. Operational Technology, Stores and IoT",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch18-ot-stores-and-iot.html#sec-ot-stores-iot"
+    },
     "SEC:21": {
       "number": "21",
       "title": "21. Cyber Resilience Architecture",

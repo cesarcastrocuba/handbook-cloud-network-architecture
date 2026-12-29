@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [label="Fleet repository"]; r [label="Rings: lab, pilot,\nregions"]; n [class="focal", label="Site cluster:\none or two nodes"]; w [label="Edge workloads"]; d [label="Device connections"]; g -> r; r -> n; n -> w; w -> d;
+}

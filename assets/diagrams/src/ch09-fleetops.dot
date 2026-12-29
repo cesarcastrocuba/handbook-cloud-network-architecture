@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [class="focal", label="Desired state\nin a repository"]; z [label="Zero-touch\nprovisioning"]; r [label="Rollout rings"]; m [label="Fleet monitoring"]; x [label="Node replacement\nby courier"]; c -> z; c -> r; r -> m; m -> x;
+}

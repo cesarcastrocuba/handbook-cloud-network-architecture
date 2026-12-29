@@ -42,6 +42,14 @@
       "status": "active",
       "url": "https://www.amd.com/en/products/accelerators/instinct.html"
     },
+    "argo-cd": {
+      "category": "gitops",
+      "licence": "Apache-2.0",
+      "name": "Argo CD",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://argo-cd.readthedocs.io/"
+    },
     "aws-fargate": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -153,6 +161,13 @@
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
     },
+    "flux": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "Apache-2.0",
+      "name": "Flux",
+      "status": "active",
+      "url": "https://fluxcd.io/"
+    },
     "gemini-enterprise-agent-platform": {
       "category": "model-catalogue",
       "licence": "commercial service",
@@ -239,6 +254,22 @@
       "status": "active",
       "url": "https://kserve.github.io/website/"
     },
+    "kubeedge": {
+      "category": "edge-fleet",
+      "licence": "Apache-2.0",
+      "name": "KubeEdge",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://kubeedge.io/"
+    },
+    "litert": {
+      "category": "edge-inference",
+      "licence": "Apache-2.0",
+      "name": "LiteRT",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://ai.google.dev/edge/litert"
+    },
     "longhorn": {
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
@@ -285,6 +316,22 @@
       "status": "active",
       "url": "https://www.nvidia.com/en-us/data-center/"
     },
+    "nvidia-tensorrt": {
+      "category": "edge-inference",
+      "licence": "proprietary SDK; open-source parts Apache-2.0",
+      "name": "NVIDIA TensorRT",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://developer.nvidia.com/tensorrt"
+    },
+    "onnx-runtime": {
+      "category": "edge-inference",
+      "licence": "MIT",
+      "name": "ONNX Runtime",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://onnxruntime.ai/"
+    },
     "open-cluster-management": {
       "category": "kubernetes-fleet",
       "licence": "Apache-2.0",
@@ -300,6 +347,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://openebs.io/"
+    },
+    "openvino": {
+      "category": "edge-inference",
+      "licence": "Apache-2.0",
+      "name": "OpenVINO",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.openvino.ai/"
     },
     "oracle-kubernetes-engine": {
       "category": "managed-kubernetes",
@@ -332,6 +387,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://www.rancher.com/"
+    },
+    "rancher-fleet": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "Apache-2.0",
+      "name": "Fleet",
+      "status": "active",
+      "url": "https://fleet.rancher.io/"
     },
     "red-hat-openshift": {
       "category": "kubernetes-distribution",

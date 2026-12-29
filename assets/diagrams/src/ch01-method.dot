@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Requirements and\nquality targets"]; c [label="Constraints:\nstrategy, landing\nzone, standards"]; o [label="Options and\nprototypes"]; d [class="focal", label="Design: views\nand records"]; v [label="Review and\nfitness checks"]; k [label="Keep true\nas it changes"]; r -> o; c -> o; o -> d; d -> v; v -> k; k -> d [style=dashed];
+}

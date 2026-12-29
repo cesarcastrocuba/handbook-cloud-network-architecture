@@ -1,0 +1,20 @@
+# Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/cloud-strategist-role.qmd
+chapters:
+  - chapters/ch01-cloud-and-network-architecture-foundations.qmd
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-cloud-strategy-cases.qmd
+  - appendices/appendix-b-artifact-templates.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

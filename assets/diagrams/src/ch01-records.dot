@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; n [label="Decision need:\nhard to reverse\nor contested"]; o [label="Options with\ntrade-offs"]; r [class="focal", label="Decision record:\ncontext, choice,\nconsequences"]; v [label="Review by the\ndesign authority"]; t [label="Fitness checks\nthat test it"]; n -> o; o -> r; r -> v; r -> t;
+}

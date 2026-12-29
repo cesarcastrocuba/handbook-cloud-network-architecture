@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="User and device"]; p [class="focal", label="Access service:\nidentity, device,\npolicy"]; a1 [label="Application A"]; a2 [label="Application B"]; n [label="No network-level\naccess"]; u -> p; p -> a1; p -> a2; p -> n [style=dashed];
+}

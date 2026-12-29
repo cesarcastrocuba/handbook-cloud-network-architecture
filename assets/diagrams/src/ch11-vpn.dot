@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Partner or small\nsite network"]; t [class="focal", label="Site-to-site\nIPsec tunnels"]; h [label="Regional hub"]; u [label="Administrators"]; v [label="User VPN:\nlimited, time-boxed"]; s -> t; t -> h; u -> v; v -> h;
+}

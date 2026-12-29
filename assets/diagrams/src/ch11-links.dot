@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c1 [label="Colocation hub 1"]; c2 [label="Colocation hub 2"]; p1 [class="focal", label="Provider location A"]; p2 [label="Provider location B"]; r [label="Regional hubs"]; c1 -> p1; c1 -> p2; c2 -> p1; c2 -> p2; p1 -> r; p2 -> r;
+}

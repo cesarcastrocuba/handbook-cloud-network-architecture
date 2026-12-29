@@ -14,6 +14,7 @@ chapters:
   - chapters/ch08-infrastructure-for-ai-accelerators-and-agent-sandboxes.qmd
   - chapters/ch09-hybrid-and-edge-solutions.qmd
   - chapters/ch10-virtual-and-data-centre-network-design.qmd
+  - chapters/ch11-connectivity-patterns.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

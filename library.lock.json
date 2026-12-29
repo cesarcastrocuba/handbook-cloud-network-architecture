@@ -145,6 +145,13 @@
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
     },
+    "cloudflare-one": {
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Cloudflare One",
+      "status": "active",
+      "url": "https://www.cloudflare.com/zero-trust/"
+    },
     "cloudnativepg": {
       "category": "database-operator",
       "licence": "Apache-2.0",
@@ -341,6 +348,13 @@
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
     },
+    "netskope-one": {
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Netskope One",
+      "status": "active",
+      "url": "https://www.netskope.com/netskope-one"
+    },
     "nokia-eda": {
       "category": "fabric-manager",
       "licence": "proprietary",
@@ -427,6 +441,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://portworx.com/"
+    },
+    "prisma-sase": {
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Prisma SASE",
+      "status": "active",
+      "url": "https://www.paloaltonetworks.com/sase"
     },
     "rancher": {
       "category": "kubernetes-fleet",
@@ -521,6 +542,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://wasmtime.dev/"
+    },
+    "zscaler-zero-trust-exchange": {
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Zscaler Zero Trust Exchange",
+      "status": "active",
+      "url": "https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte"
     }
   },
   "schema_version": "1.0",

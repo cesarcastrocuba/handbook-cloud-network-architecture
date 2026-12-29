@@ -23,6 +23,7 @@ chapters:
   - chapters/ch17-performance-capacity-and-observability.qmd
   - chapters/ch18-cost-aware-infrastructure.qmd
   - chapters/ch19-identity-access-and-security.qmd
+  - chapters/ch20-migrating-workloads.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

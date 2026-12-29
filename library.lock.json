@@ -122,6 +122,13 @@
       "status": "active",
       "url": "https://www.arista.com/en/products/eos"
     },
+    "aws-application-migration-service": {
+      "category": "provider-migration-services",
+      "licence": "proprietary service",
+      "name": "AWS Application Migration Service",
+      "status": "active",
+      "url": "https://aws.amazon.com/application-migration-service/"
+    },
     "aws-cost-explorer": {
       "category": "cost-management",
       "licence": "proprietary service",
@@ -129,6 +136,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/"
+    },
+    "aws-database-migration-service": {
+      "category": "database-migration-services",
+      "licence": "proprietary service",
+      "name": "AWS Database Migration Service",
+      "status": "active",
+      "url": "https://aws.amazon.com/dms/"
     },
     "aws-elastic-disaster-recovery": {
       "category": "disaster-recovery",
@@ -241,6 +255,13 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-instances/"
     },
+    "azure-database-migration-service": {
+      "category": "database-migration-services",
+      "licence": "proprietary service",
+      "name": "Azure Database Migration Service",
+      "status": "active",
+      "url": "https://azure.microsoft.com/products/database-migration"
+    },
     "azure-dns": {
       "category": "dns",
       "licence": "proprietary service",
@@ -288,6 +309,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/load-balancer/"
+    },
+    "azure-migrate": {
+      "category": "provider-migration-services",
+      "licence": "proprietary service",
+      "name": "Azure Migrate",
+      "status": "active",
+      "url": "https://azure.microsoft.com/products/azure-migrate"
     },
     "azure-monitor": {
       "category": "observability",
@@ -520,6 +548,13 @@
       "status": "active",
       "url": "https://cloud.google.com/cdn"
     },
+    "google-cloud-database-migration-service": {
+      "category": "database-migration-services",
+      "licence": "proprietary service",
+      "name": "Google Cloud Database Migration Service",
+      "status": "active",
+      "url": "https://cloud.google.com/database-migration"
+    },
     "google-cloud-dns": {
       "category": "dns",
       "licence": "proprietary service",
@@ -543,6 +578,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://cloud.google.com/load-balancing"
+    },
+    "google-cloud-migration-center": {
+      "category": "provider-migration-services",
+      "licence": "proprietary service",
+      "name": "Google Cloud Migration Center",
+      "status": "active",
+      "url": "https://cloud.google.com/migration-center/docs"
     },
     "google-cloud-observability": {
       "category": "observability",
@@ -2438,24 +2480,6 @@
       "definition": "A contract under which a provider operates part or all of the enterprise's network to agreed service levels.",
       "source": "book:ECS:14.2.1",
       "term": "Managed network service"
-    },
-    "mandate-of-an-agent": {
-      "areas": [
-        "ai",
-        "governance-compliance"
-      ],
-      "definition": "A one-page decision on what an agent may do, for whom, within which limits and until when.",
-      "example": {
-        "source": "book:AIG:19.3.1",
-        "text": "Limits: value, quantity, number per hour, group of customers, time of day."
-      },
-      "not_confused_with": [
-        "purchase-mandate"
-      ],
-      "note": "The mandate is a business decision; the technical access rights are derived from it.",
-      "reviewed": "2026-12-28",
-      "source": "book:AIG:19.3.1",
-      "term": "Mandate (of an agent)"
     },
     "microvm": {
       "areas": [

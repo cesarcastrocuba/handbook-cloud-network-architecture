@@ -15,6 +15,7 @@ chapters:
   - chapters/ch09-hybrid-and-edge-solutions.qmd
   - chapters/ch10-virtual-and-data-centre-network-design.qmd
   - chapters/ch11-connectivity-patterns.qmd
+  - chapters/ch12-load-balancing.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

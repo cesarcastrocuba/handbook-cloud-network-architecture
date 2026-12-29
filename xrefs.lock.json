@@ -55,6 +55,14 @@
       "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.2/book-source.zip",
       "source_sha256": "f7bbf62c8b7ddb255e6e98f9e3b7a4d55b1a0d63d08da3775f38f0034a0185f9",
       "tag": "v1.13.2"
+    },
+    "SW": {
+      "edition": "1.10.3",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.3/book-source.zip",
+      "source_sha256": "60b6c91ac04f4f8acbdac432143339f9da0d8541ce01f66780deae7cbd531194",
+      "tag": "v1.10.3"
     }
   },
   "companions": [],
@@ -179,6 +187,11 @@
       "number": "7",
       "title": "7. Authorization and Access Governance",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch07-authorization-and-access-governance.html#sec-authorization-access-governance"
+    },
+    "SW:15": {
+      "number": "15",
+      "title": "15. Distributed Workflows and Resilience",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch15-distributed-workflows-resilience.html#sec-distributed-workflows"
     }
   }
 }

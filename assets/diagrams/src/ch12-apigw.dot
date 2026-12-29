@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Partners, apps,\nagents"]; e [label="Edge: CDN and\nweb protection"]; a [class="focal", label="API gateway:\nkeys, quotas,\nversions"]; g [label="Cluster gateway:\nroutes to services"]; s [label="Services"]; c -> e; e -> a; a -> g; g -> s;
+}

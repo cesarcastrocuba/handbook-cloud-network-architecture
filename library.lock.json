@@ -1,7 +1,15 @@
 {
-  "commit": "96186cdc495c7fb954925bf7eceab60eb107aef4",
+  "commit": "e09e0c317bec99b8cd3a851c8ee35121e686bf00",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
+    "amazon-api-gateway": {
+      "category": "api-gateway",
+      "licence": "proprietary service",
+      "name": "Amazon API Gateway",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/api-gateway/"
+    },
     "amazon-bedrock": {
       "category": "model-catalogue",
       "licence": "commercial service",
@@ -42,6 +50,14 @@
       "status": "active",
       "url": "https://www.amd.com/en/products/accelerators/instinct.html"
     },
+    "apigee": {
+      "category": "api-gateway",
+      "licence": "proprietary service",
+      "name": "Apigee",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/apigee"
+    },
     "argo-cd": {
       "category": "gitops",
       "licence": "Apache-2.0",
@@ -66,6 +82,14 @@
       "status": "active",
       "url": "https://www.arista.com/en/products/eos"
     },
+    "aws-elastic-load-balancing": {
+      "category": "load-balancer",
+      "licence": "proprietary service",
+      "name": "Elastic Load Balancing",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/elasticloadbalancing/"
+    },
     "aws-fargate": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -74,12 +98,36 @@
       "status": "active",
       "url": "https://aws.amazon.com/fargate/"
     },
+    "aws-global-accelerator": {
+      "category": "global-entry",
+      "licence": "proprietary service",
+      "name": "AWS Global Accelerator",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/global-accelerator/"
+    },
     "aws-trainium": {
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary",
       "name": "AWS Trainium",
       "status": "active",
       "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
+    },
+    "azure-api-management": {
+      "category": "api-gateway",
+      "licence": "proprietary service",
+      "name": "Azure API Management",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/api-management/"
+    },
+    "azure-application-gateway": {
+      "category": "load-balancer",
+      "licence": "proprietary service",
+      "name": "Azure Application Gateway",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/application-gateway/"
     },
     "azure-container-apps": {
       "category": "serverless-containers",
@@ -105,6 +153,14 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-instances/"
     },
+    "azure-front-door": {
+      "category": "global-entry",
+      "licence": "proprietary service",
+      "name": "Azure Front Door",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/frontdoor/"
+    },
     "azure-kubernetes-fleet-manager": {
       "category": "kubernetes-fleet",
       "licence": "proprietary service",
@@ -120,6 +176,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/aks/"
+    },
+    "azure-load-balancer": {
+      "category": "load-balancer",
+      "licence": "proprietary service",
+      "name": "Azure Load Balancer",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/load-balancer/"
     },
     "canonical-kubernetes": {
       "category": "kubernetes-distribution",
@@ -184,6 +248,14 @@
       "status": "active",
       "url": "https://e2b.dev/"
     },
+    "envoy-gateway": {
+      "category": "gateway-api",
+      "licence": "Apache-2.0",
+      "name": "Envoy Gateway",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://gateway.envoyproxy.io/"
+    },
     "firecracker": {
       "category": "microvm",
       "licence": "Apache-2.0",
@@ -216,6 +288,14 @@
       "status": "active",
       "url": "https://cloud.google.com/kubernetes-engine/fleet-management/docs"
     },
+    "google-cloud-load-balancing": {
+      "category": "load-balancer",
+      "licence": "proprietary service",
+      "name": "Cloud Load Balancing",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/load-balancing"
+    },
     "google-cloud-run": {
       "category": "serverless-containers",
       "licence": "proprietary service",
@@ -246,6 +326,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://gvisor.dev/"
+    },
+    "istio": {
+      "category": "service-mesh",
+      "licence": "Apache-2.0",
+      "name": "Istio",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://istio.io/"
     },
     "juniper-apstra": {
       "category": "fabric-manager",
@@ -284,6 +372,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://knative.dev/"
+    },
+    "kong-gateway": {
+      "category": "api-gateway",
+      "licence": "Apache-2.0 core; enterprise editions are commercial",
+      "name": "Kong Gateway",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://developer.konghq.com/gateway/"
     },
     "kserve": {
       "category": "model-server",
@@ -354,6 +450,14 @@
       "name": "Netskope One",
       "status": "active",
       "url": "https://www.netskope.com/netskope-one"
+    },
+    "nginx-gateway-fabric": {
+      "category": "gateway-api",
+      "licence": "Apache-2.0",
+      "name": "NGINX Gateway Fabric",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.nginx.com/nginx-gateway-fabric/"
     },
     "nokia-eda": {
       "category": "fabric-manager",
@@ -510,6 +614,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://spinframework.dev/"
+    },
+    "traefik": {
+      "category": "gateway-api",
+      "licence": "MIT",
+      "name": "Traefik Proxy",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://doc.traefik.io/traefik/"
     },
     "vitess": {
       "category": "database-operator",
@@ -902,6 +1014,14 @@
       "url": "https://kubernetes.io/docs/home/",
       "year": 2026
     },
+    "kubernetes-gateway-api": {
+      "citation": "Kubernetes SIG Network. *Gateway API*. Consulted December 2026.",
+      "kind": "web",
+      "label": "Kubernetes Gateway API",
+      "title": "Gateway API",
+      "url": "https://gateway-api.sigs.k8s.io/",
+      "year": 2026
+    },
     "madr-contributors-markdown-architectural-decision": {
       "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
       "kind": "web",
@@ -1004,6 +1124,14 @@
       "title": "A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)",
       "url": "https://www.rfc-editor.org/rfc/rfc8365",
       "year": 2018
+    },
+    "rfc-9110": {
+      "citation": "Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.",
+      "kind": "standard",
+      "label": "RFC 9110",
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "year": 2022
     },
     "storment-2023-cloud-finops": {
       "aliases": [
@@ -1453,6 +1581,34 @@
       "source": "book:CNA:6.2.2",
       "term": "Fleet management"
     },
+    "gateway": {
+      "areas": [
+        "architecture",
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "definition": "The shared service through which uses reach models, with identity, limits, protection, records and fallback.",
+      "example": {
+        "source": "book:AIG:16.2.1",
+        "text": "The gateway knows the use that is calling and therefore its tier, its data class and its budget."
+      },
+      "not_confused_with": [
+        "guardrail"
+      ],
+      "note": "The gateway does not know whether an answer is correct for the business.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:16.2.1",
+      "term": "Gateway"
+    },
+    "gateway-api": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A Kubernetes API for describing traffic entry and routing, with separate resources for the infrastructure, the gateway and the routes.",
+      "source": "book:CNA:12.3.2",
+      "term": "Gateway API"
+    },
     "gdpr-acronym": {
       "areas": [
         "data",
@@ -1661,6 +1817,15 @@
       "definition": "The status of a technology in the standards catalogue: emerging, preferred, allowed, contained or retired.",
       "source": "book:ECS:20.1.2",
       "term": "Lifecycle state"
+    },
+    "load-balancer": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A component that receives traffic on one address and distributes it across several backend instances.",
+      "source": "book:CNA:12.1.1",
+      "term": "Load balancer"
     },
     "local-internet-breakout": {
       "areas": [
@@ -1946,6 +2111,15 @@
       "definition": "The power drawn per rack, which determines cooling and power distribution design.",
       "source": "book:ECS:6.4.3",
       "term": "Rack density"
+    },
+    "rate-limiting": {
+      "areas": [
+        "networking",
+        "architecture"
+      ],
+      "definition": "The restriction of the number of requests a client, consumer or source can make in a period.",
+      "source": "book:CNA:12.5.1",
+      "term": "Rate limiting"
     },
     "rebuild-test": {
       "areas": [

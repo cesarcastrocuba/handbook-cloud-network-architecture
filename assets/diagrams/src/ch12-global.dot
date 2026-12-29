@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="Users"]; g [class="focal", label="Global entry:\nDNS steering or\nanycast balancer"]; r1 [label="Region 1\nregional balancer"]; r2 [label="Region 2\nregional balancer"]; h [label="Health of each\nregion's path"]; u -> g; g -> r1; g -> r2; h -> g [style=dashed];
+}

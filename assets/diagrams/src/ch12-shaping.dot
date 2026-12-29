@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="Incoming traffic"]; e [label="Edge: bot and\nabuse limits"]; a [class="focal", label="API gateway:\nquotas per consumer"]; s [label="Service: concurrency\nlimits, shedding"]; q [label="Queue for work\nthat can wait"]; t -> e; e -> a; a -> s; s -> q [style=dashed];
+}

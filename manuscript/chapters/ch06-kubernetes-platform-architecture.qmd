@@ -44,8 +44,8 @@ schedule workloads; nodes are the machines that run them.
 
 **What it includes.** API server, state store, scheduler and controllers. Managed control planes run
 by the provider, or self-run ones. Nodes as virtual machines, bare metal or provider-managed
-capacity. Node operating system images from the standards catalogue. The [Kubernetes
-documentation]{source=kubernetes-documentation} describes the components.
+capacity. Node operating system images from the standards catalogue. The
+[Kubernetes documentation]{source=kubernetes-documentation} describes the components.
 
 **Why it is needed.** The control plane is the hardest part to run well. Managed services take it
 over, which is the main reason most enterprises use them in the cloud.
@@ -309,9 +309,10 @@ control plane on shared nodes. Separate node pools for sensitive tenants.
 **Why it is needed.** Teams in the same enterprise usually fit soft tenancy. External tenants and
 untrusted code need hard tenancy.
 
-**Example.** Each retailer team received namespaces with quotas, default-deny network policies and
-roles scoped to them. Admission policies rejected workloads without resource requests or from
-unapproved registries.
+**Example.** From year 2, each retailer team received namespaces with quotas, default-deny network
+policies and roles scoped to them. The order platform's first cluster had been flat in year 1
+(Chapter 14). Admission policies rejected workloads without resource requests or from unapproved
+registries.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Namespaces without quotas. A data team runs a large job in the shared production cluster. It

@@ -214,8 +214,8 @@ Examples, not recommendations; names and offers change, so check the provider's 
 documentation.
 
 **Example.** The order platform used warm standby for checkout and its database, with a standby
-cluster a third of the primary's size. Static content and catalogue reads ran active-active through
-the CDN and the global balancer.
+cluster a third of the primary's size from month 19. Static content and catalogue reads ran
+active-active through the CDN and the global balancer.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Pilot light without quotas. A pilot light design needs 120 nodes in the recovery region at failover.

@@ -1,5 +1,5 @@
 {
-  "commit": "993a7577d7002cfc1614fd143696adc7b6b6cdf3",
+  "commit": "ad1e496e2523c2d96a97fea3c9c674915925faac",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -1524,6 +1524,15 @@
       "definition": "The share of users, services or data affected when a component fails.",
       "source": "book:CNA:15.1.4",
       "term": "Blast radius"
+    },
+    "change-data-capture": {
+      "areas": [
+        "data",
+        "cloud-infrastructure"
+      ],
+      "definition": "The capture of changes from a database's logs so that they can be applied to another system, keeping it current (CDC).",
+      "source": "book:CNA:20.3.2",
+      "term": "Change data capture"
     },
     "cloud-commitment": {
       "areas": [

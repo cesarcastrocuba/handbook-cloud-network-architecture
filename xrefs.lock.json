@@ -1,12 +1,12 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.9.2",
+      "edition": "1.10.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.2/book-source.zip",
-      "source_sha256": "f2091943aac5db83d76d4fdc05b8ff174773b2a7e5608687b8c2ac8f6026b5bd",
-      "tag": "v1.9.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.10.0/book-source.zip",
+      "source_sha256": "5c57f97b0f3278169864811ad83352dd2491f4f4ee8b321adbe01da86739e7c9",
+      "tag": "v1.10.0"
     },
     "AIG": {
       "edition": "1.8.1",
@@ -17,12 +17,12 @@
       "tag": "v1.8.1"
     },
     "AIS": {
-      "edition": "1.8.1",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.8.1/book-source.zip",
-      "source_sha256": "002ee8086904c64471ea7be35dce7ae7c99bf9e2cb5a47f820841ddcb4f49af1",
-      "tag": "v1.8.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "41ff2e5a2e1f94e6a7d0d9e8755def46002209ba86deaad25971f4ebdbf34c3d",
+      "tag": "v1.9.0"
     },
     "DA": {
       "edition": "1.0.1",
@@ -33,44 +33,44 @@
       "tag": "v1.0.1"
     },
     "DIR": {
-      "edition": "1.13.2",
+      "edition": "1.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.2/book-source.zip",
-      "source_sha256": "85f3e69aa77963c2fa7d65f5138e6426500b06e4c39c50566c080222b163d6e9",
-      "tag": "v1.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.14.0/book-source.zip",
+      "source_sha256": "dcf9e3ec094150bb6d1cd53d83e07b505f9bc9b254c41077d63531b8af18648f",
+      "tag": "v1.14.0"
     },
     "EA": {
-      "edition": "1.10.2",
+      "edition": "1.11.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.2/book-source.zip",
-      "source_sha256": "70571d5a2aae68ff2c0fcfae61d8834206eada23c5fd28175f14b6961f4b1a63",
-      "tag": "v1.10.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.11.0/book-source.zip",
+      "source_sha256": "a58996603898e66c2f50542e14d542c294b84215577aa323a73ae12e99bb8a5c",
+      "tag": "v1.11.0"
     },
     "SA": {
-      "edition": "6.13.2",
+      "edition": "6.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.2/book-source.zip",
-      "source_sha256": "72cf24705a423d68c8e1214a455a250dac135c798c6041f8f2307254efaf39b9",
-      "tag": "v6.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.14.0/book-source.zip",
+      "source_sha256": "937f7ea2bc369fc6a0dcff55b2dd7c6e41d26e64f47a0649a56dcafd16c36bca",
+      "tag": "v6.14.0"
     },
     "SEC": {
-      "edition": "1.13.2",
+      "edition": "1.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.2/book-source.zip",
-      "source_sha256": "f7bbf62c8b7ddb255e6e98f9e3b7a4d55b1a0d63d08da3775f38f0034a0185f9",
-      "tag": "v1.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.14.0/book-source.zip",
+      "source_sha256": "4dc8ca7655c4278a5b84cc96fe78c6755354f77ec691e4f11afe64fc4ad9186f",
+      "tag": "v1.14.0"
     },
     "SW": {
-      "edition": "1.10.3",
+      "edition": "1.11.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.3/book-source.zip",
-      "source_sha256": "60b6c91ac04f4f8acbdac432143339f9da0d8541ce01f66780deae7cbd531194",
-      "tag": "v1.10.3"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.11.0/book-source.zip",
+      "source_sha256": "911232b03cf972451ab897571fd495c735b7f51227c45b4d47536b6c2ea37551",
+      "tag": "v1.11.0"
     }
   },
   "companions": [
@@ -89,7 +89,7 @@
           ],
           "slug": "mesh-and-agents",
           "title": "Mutual TLS for 38 services without a release freeze, and a night-time agent that may only do six things",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/mesh-and-agents/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/mesh-and-agents/index.html"
         },
         {
           "sections": [
@@ -103,7 +103,7 @@
           ],
           "slug": "order-platform-design",
           "title": "The infrastructure design of the new order platform, and a sign-in that lived in one region",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/order-platform-design/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/order-platform-design/index.html"
         },
         {
           "sections": [
@@ -119,7 +119,7 @@
           ],
           "slug": "peak-and-transfer",
           "title": "Halving the transfer bill and getting through Black Friday, where the network hides its costs and limits",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/peak-and-transfer/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/peak-and-transfer/index.html"
         },
         {
           "sections": [
@@ -132,7 +132,7 @@
           ],
           "slug": "shared-clusters",
           "title": "Six clusters for 180 services, five compute platforms, and a report that evicted checkout",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/shared-clusters/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/shared-clusters/index.html"
         },
         {
           "sections": [
@@ -145,7 +145,7 @@
           ],
           "slug": "two-region-network",
           "title": "A network for the order platform in two regions, private paths to models and an entry that moves checkout in steps",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/two-region-network/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/two-region-network/index.html"
         },
         {
           "sections": [
@@ -160,12 +160,12 @@
           ],
           "slug": "zone-and-region-recovery",
           "title": "Finding the single zone in a multi-zone design, and rebuilding the order platform from the vault",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/zone-and-region-recovery/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/zone-and-region-recovery/index.html"
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture/releases/latest/download/cases-index.json",
-      "index_sha256": "6e844b5077095fb2e751981eca10f38deac26f7cb8ef64cd0b6c126cccffbe77",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture/releases/download/v1.0.0/",
+      "index_sha256": "71659b435804d22d952dc7e87468e1d328db43b8c5af4b25318990c0e2e4609a",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture/releases/download/v1.0.3/",
       "repository": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture",
       "site": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/",
       "title": "Cloud and network architecture cases"

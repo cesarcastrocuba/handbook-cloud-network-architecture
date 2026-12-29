@@ -223,7 +223,7 @@ independent failure. Tests of hub failover.
 **Why it is needed.** A hub change that breaks routing breaks every spoke. Hub changes need the most
 careful testing in the estate.
 
-**Example.** In year 2, the retailer's 42 accounts each connected to the regional transit hub of the
+**Example.** In year 1, the retailer's 42 accounts each connected to the regional transit hub of the
 primary provider. Production and non-production used separate route tables, and central firewalls
 inspected traffic to colocation and the internet.
 

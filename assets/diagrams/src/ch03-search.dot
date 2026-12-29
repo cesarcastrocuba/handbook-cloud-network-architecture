@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; v [label="Self-run cluster:\n12 virtual machines"]; s [label="Spike: three\noptions in\nthree weeks"]; m [class="focal", label="Managed search\nservice, two regions"]; q [label="December reindex\nblocked by quota"]; f [label="Fix: quota raised\nsix weeks before\npeaks"]; v -> s; s -> m; m -> q [style=dashed]; q -> f [style=dashed];
+}

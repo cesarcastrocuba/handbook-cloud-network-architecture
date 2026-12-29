@@ -6,6 +6,7 @@ front:
 chapters:
   - chapters/ch01-cloud-and-network-architecture-foundations.qmd
   - chapters/ch02-infrastructure-requirements.qmd
+  - chapters/ch03-cloud-service-models-and-building-blocks.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

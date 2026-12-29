@@ -1,5 +1,5 @@
 {
-  "commit": "be6b10042e9861b48a028d5936b31342292f863b",
+  "commit": "96186cdc495c7fb954925bf7eceab60eb107aef4",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {},
   "schema_version": "1.0",
@@ -1417,6 +1417,23 @@
       "definition": "A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.",
       "source": "book:ECS:11.2.1",
       "term": "SD-WAN"
+    },
+    "service-quota": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "An adjustable limit that a cloud provider sets per account or region, such as compute cores or accelerators, raised on request.",
+      "source": "book:CNA:3.4.2",
+      "term": "Service quota"
+    },
+    "shared-responsibility-model": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
+      "source": "book:CNA:3.3.1",
+      "term": "Shared responsibility model"
     },
     "solution-infrastructure-design": {
       "areas": [

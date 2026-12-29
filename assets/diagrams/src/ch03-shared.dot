@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Provider: facilities,\nhardware, platform\nsoftware"]; s [class="focal", label="Shared: patching\nwindows, backups,\nfailover settings"]; c [label="Customer: data,\nidentity, access,\nconfiguration"]; m [label="Responsibility\nmatrix per service"]; p -> s; s -> c; c -> m;
+}

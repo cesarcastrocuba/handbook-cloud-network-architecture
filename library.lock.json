@@ -82,6 +82,14 @@
       "status": "active",
       "url": "https://www.amd.com/en/products/accelerators/instinct.html"
     },
+    "apache-iceberg": {
+      "category": "table-format",
+      "licence": "Apache-2.0",
+      "name": "Apache Iceberg",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://iceberg.apache.org/"
+    },
     "apache-jmeter": {
       "category": "load-testing",
       "licence": "Apache-2.0",
@@ -428,6 +436,14 @@
       "status": "active",
       "url": "https://developer.hashicorp.com/consul"
     },
+    "crossplane": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0",
+      "name": "Crossplane",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.crossplane.io/"
+    },
     "datadog": {
       "category": "observability",
       "licence": "proprietary service",
@@ -443,6 +459,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://www.daytona.io/"
+    },
+    "delta-lake": {
+      "category": "table-format",
+      "licence": "Apache-2.0",
+      "name": "Delta Lake",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://delta.io/"
     },
     "docker-sandboxes": {
       "category": "agent-sandbox",
@@ -940,6 +964,14 @@
       "status": "active",
       "url": "https://opentelemetry.io/docs/collector/"
     },
+    "opentofu": {
+      "category": "infrastructure-code",
+      "licence": "MPL-2.0",
+      "name": "OpenTofu",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://opentofu.org/"
+    },
     "openvino": {
       "category": "edge-inference",
       "licence": "Apache-2.0",
@@ -986,6 +1018,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://prometheus.io/"
+    },
+    "pulumi": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0; cloud service is commercial",
+      "name": "Pulumi",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.pulumi.com/"
     },
     "rancher": {
       "category": "kubernetes-fleet",
@@ -1048,6 +1088,14 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://spinframework.dev/"
+    },
+    "terraform": {
+      "category": "infrastructure-code",
+      "licence": "BUSL-1.1; cloud service is commercial",
+      "name": "Terraform",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/terraform"
     },
     "traefik": {
       "category": "gateway-api",
@@ -1407,6 +1455,14 @@
       "title": "Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements",
       "url": "https://www.iso.org/standard/68531.html",
       "year": 2017
+    },
+    "iso-iec-19941": {
+      "citation": "ISO/IEC 19941:2017. *Information Technology — Cloud Computing — Interoperability and Portability*.",
+      "kind": "standard",
+      "label": "ISO/IEC 19941",
+      "title": "Information Technology — Cloud Computing — Interoperability and Portability",
+      "url": "https://www.iso.org/standard/66639.html",
+      "year": 1994
     },
     "iso-iec-20000-1": {
       "citation": "ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.",
@@ -2159,6 +2215,15 @@
       "reviewed": "2026-12-28",
       "source": "book:AIG:20.4.1",
       "term": "Exception"
+    },
+    "exit-plan": {
+      "areas": [
+        "cloud-infrastructure",
+        "governance-compliance"
+      ],
+      "definition": "A description of how a use can leave its provider, in an orderly way or in an emergency.",
+      "source": "book:AIG:18.4.4",
+      "term": "Exit plan"
     },
     "exit-strategy": {
       "areas": [

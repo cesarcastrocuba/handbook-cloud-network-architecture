@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Daily exports in\nopen table format"]; j [class="focal", label="Forecast job on\nsecond provider"]; f [label="Forecasts back to\nprimary platform"]; x [label="First run read\n6 TB of extra\nevents from primary"]; g [label="Fix: features\nbuilt in primary,\nabout 200 GB"]; e -> j; j -> f; x -> g [style=dashed];
+}

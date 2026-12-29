@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [class="focal", label="Cost: engineering,\nfeatures given up,\noperations"]; r [label="Risk reduced:\nexit, concentration,\nsovereignty"]; d [label="Decision per\nsolution and layer"]; c -> d; r -> d;
+}

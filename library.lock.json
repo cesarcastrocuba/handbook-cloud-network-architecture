@@ -1,5 +1,5 @@
 {
-  "commit": "96d774774a0287dee71da8e747a2d9829b46cf26",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -426,6 +426,9 @@
       "url": "https://cloudnative-pg.io/"
     },
     "consul": {
+      "aliases": [
+        "HashiCorp Consul"
+      ],
       "category": "service-mesh",
       "licence": "BUSL-1.1; enterprise editions are commercial",
       "name": "Consul",
@@ -524,6 +527,9 @@
       "url": "https://fluxcd.io/"
     },
     "gemini-enterprise-agent-platform": {
+      "aliases": [
+        "Vertex AI"
+      ],
       "category": "model-catalogue",
       "licence": "commercial service",
       "name": "Gemini Enterprise Agent Platform",
@@ -544,7 +550,8 @@
     },
     "google-backup-and-dr": {
       "aliases": [
-        "Google Cloud Backup and DR Service"
+        "Google Cloud Backup and DR Service",
+        "Google Cloud Backup and DR"
       ],
       "category": "disaster-recovery",
       "licence": "proprietary service",
@@ -596,7 +603,8 @@
     },
     "google-cloud-kms": {
       "aliases": [
-        "Google Cloud Key Management Service"
+        "Google Cloud Key Management Service",
+        "Google Cloud Key Management"
       ],
       "category": "key-management",
       "licence": "proprietary service",
@@ -1115,6 +1123,9 @@
       "url": "https://doc.traefik.io/traefik/"
     },
     "veeam-kasten": {
+      "aliases": [
+        "Kasten"
+      ],
       "category": "kubernetes-backup",
       "licence": "proprietary; free edition with limits",
       "name": "Veeam Kasten",
@@ -1354,7 +1365,7 @@
       "label": "ISO/IEC/IEEE 42010",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
-      "year": 2010
+      "year": 2022
     },
     "kubernetes-documentation": {
       "citation": "The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.",
@@ -1616,6 +1627,10 @@
         "data",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "DA": "Reading changes from a database's log and publishing them as events.",
+        "DE": "Reading the changes of a source database as a stream of inserts, updates and deletes."
+      },
       "definition": "The capture of changes from a database's logs so that they can be applied to another system, keeping it current (CDC).",
       "source": "book:CNA:20.3.2",
       "term": "Change data capture"
@@ -1713,6 +1728,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DA": "Encrypting data with a data key and the data key with a key-encryption key.",
+        "DE": "Encrypting data with a data key that is itself encrypted with a key-encryption key.",
         "SEC": "Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service."
       },
       "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
@@ -1726,6 +1743,7 @@
       ],
       "book_definitions": {
         "AIS": "The amount of failure or wrong results that a service level permits within a period.",
+        "DA": "The amount of failure that a service level objective allows in a period.",
         "SA": "The unreliability a service-level objective permits over its window, whether that objective is availability, latency or quality.",
         "SW": "The amount of unreliability that a service-level objective allows over its window, used to balance change against stability."
       },
@@ -1987,6 +2005,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "The largest acceptable loss of data, measured in time.",
         "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
       },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
@@ -1999,6 +2018,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "The longest acceptable time to restore service.",
         "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
       },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
@@ -2155,6 +2175,9 @@
         "cloud-infrastructure",
         "architecture"
       ],
+      "book_definitions": {
+        "DA": "A disaster recovery pattern with a scaled-down but running copy of the system in another site."
+      },
       "definition": "A recovery topology that runs a smaller, working copy of a solution in the recovery region, scaled up at failover.",
       "source": "book:CNA:16.2.3",
       "term": "Warm standby"
@@ -2186,6 +2209,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DE": "An identity given to a running job instead of a stored secret.",
         "SA": "The identity of a service, job or agent, authenticated without a human.",
         "SEC": "An identity issued by a platform to a running workload, used instead of static secrets.",
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."

@@ -9,6 +9,7 @@ chapters:
   - chapters/ch03-cloud-service-models-and-building-blocks.qmd
   - chapters/ch04-reference-architectures-and-well-architected-reviews.qmd
   - chapters/ch05-choosing-compute.qmd
+  - chapters/ch06-kubernetes-platform-architecture.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

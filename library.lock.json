@@ -10,6 +10,14 @@
       "status": "active",
       "url": "https://aws.amazon.com/ecs/"
     },
+    "amazon-eks": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Amazon EKS",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://aws.amazon.com/eks/"
+    },
     "aws-fargate": {
       "category": "container-service",
       "licence": "proprietary service",
@@ -34,6 +42,30 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-instances/"
     },
+    "azure-kubernetes-fleet-manager": {
+      "category": "kubernetes-fleet",
+      "licence": "proprietary service",
+      "name": "Azure Kubernetes Fleet Manager",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/kubernetes-fleet/"
+    },
+    "azure-kubernetes-service": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Azure Kubernetes Service",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/aks/"
+    },
+    "canonical-kubernetes": {
+      "category": "kubernetes-distribution",
+      "licence": "GPL-3.0 and Apache-2.0 components; commercial support",
+      "name": "Canonical Kubernetes",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://ubuntu.com/kubernetes"
+    },
     "cloud-hypervisor": {
       "category": "microvm",
       "licence": "Apache-2.0 or BSD-3-Clause",
@@ -50,6 +82,14 @@
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
     },
+    "gke-fleet-management": {
+      "category": "kubernetes-fleet",
+      "licence": "proprietary service",
+      "name": "GKE fleet management",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/kubernetes-engine/fleet-management/docs"
+    },
     "google-cloud-run": {
       "category": "serverless-containers",
       "licence": "proprietary service",
@@ -58,6 +98,14 @@
       "status": "active",
       "url": "https://cloud.google.com/run"
     },
+    "google-kubernetes-engine": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Google Kubernetes Engine",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://cloud.google.com/kubernetes-engine"
+    },
     "gvisor": {
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
@@ -65,6 +113,20 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://gvisor.dev/"
+    },
+    "k0s": {
+      "category": "lightweight-kubernetes-for-the-edge",
+      "licence": "Apache-2.0",
+      "name": "k0s",
+      "status": "active",
+      "url": "https://k0sproject.io/"
+    },
+    "k3s": {
+      "category": "lightweight-kubernetes-for-the-edge",
+      "licence": "Apache-2.0",
+      "name": "K3s",
+      "status": "active",
+      "url": "https://k3s.io/"
     },
     "kata-containers": {
       "category": "sandboxed-runtime",
@@ -81,6 +143,53 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://knative.dev/"
+    },
+    "microk8s": {
+      "category": "lightweight-kubernetes-for-the-edge",
+      "licence": "Apache-2.0",
+      "name": "MicroK8s",
+      "status": "active",
+      "url": "https://microk8s.io/"
+    },
+    "open-cluster-management": {
+      "category": "kubernetes-fleet",
+      "licence": "Apache-2.0",
+      "name": "Open Cluster Management",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://open-cluster-management.io/"
+    },
+    "oracle-kubernetes-engine": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Oracle Kubernetes Engine",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine/"
+    },
+    "rancher": {
+      "category": "kubernetes-fleet",
+      "licence": "Apache-2.0; commercial support",
+      "name": "Rancher",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.rancher.com/"
+    },
+    "red-hat-openshift": {
+      "category": "kubernetes-distribution",
+      "licence": "commercial subscription",
+      "name": "Red Hat OpenShift",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://www.redhat.com/technologies/cloud-computing/openshift"
+    },
+    "rke2": {
+      "category": "kubernetes-distribution",
+      "licence": "Apache-2.0",
+      "name": "RKE2",
+      "reviewed": "2026-12-29",
+      "status": "active",
+      "url": "https://docs.rke2.io/"
     },
     "spin": {
       "category": "webassembly",
@@ -175,6 +284,12 @@
       "citation": "Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative Questionnaire (CAIQ)*.",
       "kind": "web",
       "title": "Cloud Controls Matrix (CCM)"
+    },
+    "ctad-2023-cncf-platforms-white": {
+      "citation": "CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.",
+      "kind": "web",
+      "title": "CNCF Platforms White Paper",
+      "year": 2023
     },
     "en-50600": {
       "citation": "CENELEC. EN 50600 series, *Information Technology — Data Centre Facilities and Infrastructures* (also ISO/IEC 22237 series).",
@@ -443,6 +558,14 @@
       "title": "Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)",
       "url": "https://www.iso.org/standard/63451.html",
       "year": 2016
+    },
+    "kubernetes-documentation": {
+      "citation": "The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.",
+      "kind": "web",
+      "label": "Kubernetes documentation",
+      "title": "Kubernetes Documentation",
+      "url": "https://kubernetes.io/docs/home/",
+      "year": 2026
     },
     "madr-contributors-markdown-architectural-decision": {
       "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
@@ -943,6 +1066,14 @@
       "definition": "The practice of making technology cost visible, assigning it and steering it together with those who cause it.",
       "source": "book:AIG:4.5",
       "term": "FinOps"
+    },
+    "fleet-management": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Managing many clusters or sites as one estate, with shared configuration, policies and staged upgrades.",
+      "source": "book:CNA:6.2.2",
+      "term": "Fleet management"
     },
     "gdpr-acronym": {
       "areas": [

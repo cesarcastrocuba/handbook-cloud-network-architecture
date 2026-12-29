@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Assess against\nstandards and risks"]; t [class="focal", label="Trial in a sandbox\nwith exit criteria"]; s [label="Standardize:\nmodule, guardrails,\nreference design"]; x [label="Stop and record\nwhy"]; a -> t; t -> s; t -> x;
+}

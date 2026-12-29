@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Invoices: parallel\nrun, then switch"]; f [class="focal", label="File transfer:\nmanaged service,\ncarrier by carrier"]; r [label="Machines read-only,\nstopped, removed"]; x [label="One carrier's\nfirewall allows only\nthe old address"]; g [label="Fix: new addresses\nsent with notice;\npartner checklist"]; i -> r; f -> r; f -> x [style=dashed]; x -> g [style=dashed];
+}

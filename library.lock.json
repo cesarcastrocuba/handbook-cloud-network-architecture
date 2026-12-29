@@ -152,6 +152,13 @@
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/"
     },
+    "aws-customer-carbon-footprint-tool": {
+      "category": "provider-carbon-reporting-tools",
+      "licence": "proprietary service",
+      "name": "AWS Customer Carbon Footprint Tool",
+      "status": "active",
+      "url": "https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/"
+    },
     "aws-database-migration-service": {
       "category": "database-migration-services",
       "licence": "proprietary service",
@@ -395,6 +402,13 @@
       "status": "active",
       "url": "https://www.cisco.com/site/us/en/products/networking/cloud-networking-switches/nx-os/index.html"
     },
+    "cloud-carbon-footprint": {
+      "category": "open-source-estimators",
+      "licence": "Apache-2.0",
+      "name": "Cloud Carbon Footprint",
+      "status": "active",
+      "url": "https://www.cloudcarbonfootprint.org/"
+    },
     "cloud-hypervisor": {
       "category": "microvm",
       "licence": "Apache-2.0 or BSD-3-Clause",
@@ -593,6 +607,13 @@
       "status": "active",
       "url": "https://cloud.google.com/billing/docs/reports"
     },
+    "google-cloud-carbon-footprint": {
+      "category": "provider-carbon-reporting-tools",
+      "licence": "proprietary service",
+      "name": "Google Cloud Carbon Footprint",
+      "status": "active",
+      "url": "https://cloud.google.com/carbon-footprint"
+    },
     "google-cloud-cdn": {
       "category": "cdn",
       "licence": "proprietary service",
@@ -772,6 +793,13 @@
       "status": "active",
       "url": "https://keda.sh/"
     },
+    "kepler": {
+      "category": "open-source-estimators",
+      "licence": "Apache-2.0",
+      "name": "Kepler",
+      "status": "active",
+      "url": "https://sustainable-computing.io/"
+    },
     "knative": {
       "category": "serverless-containers",
       "licence": "Apache-2.0",
@@ -874,6 +902,13 @@
       "reviewed": "2026-12-29",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cost-management-billing/"
+    },
+    "microsoft-emissions-impact-dashboard": {
+      "category": "provider-carbon-reporting-tools",
+      "licence": "proprietary service",
+      "name": "Microsoft Emissions Impact Dashboard",
+      "status": "active",
+      "url": "https://www.microsoft.com/sustainability/emissions-impact-dashboard"
     },
     "microsoft-foundry-agent-service": {
       "category": "agent-runtime",
@@ -2128,6 +2163,14 @@
       "source": "book:ECS:15.5.5",
       "term": "Decision rights"
     },
+    "decommissioning": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The planned removal of infrastructure, including its data, addresses, rules, records and contracts.",
+      "source": "book:CNA:23.2.1",
+      "term": "Decommissioning"
+    },
     "dedicated-interconnect": {
       "areas": [
         "networking",
@@ -3120,6 +3163,15 @@
       "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
       "source": "book:CNA:3.3.1",
       "term": "Shared responsibility model"
+    },
+    "software-carbon-intensity": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The emissions of software expressed per unit of work, such as per order or per request (SCI).",
+      "source": "book:CNA:23.3.2",
+      "term": "Software carbon intensity"
     },
     "solution-infrastructure-design": {
       "areas": [

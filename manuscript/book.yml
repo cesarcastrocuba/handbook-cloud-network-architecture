@@ -26,6 +26,7 @@ chapters:
   - chapters/ch20-migrating-workloads.qmd
   - chapters/ch21-multi-cloud-and-portable.qmd
   - chapters/ch22-documenting-infrastructure.qmd
+  - chapters/ch23-evolving-cloud-solutions.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Design review\nbefore build"]; p [class="focal", label="Periodic review:\nyearly for tier 1"]; t [label="Triggered review:\nincidents, big\nchanges"]; a [label="Decisions and\nactions tracked"]; d -> p; p -> a; t -> a;
+}

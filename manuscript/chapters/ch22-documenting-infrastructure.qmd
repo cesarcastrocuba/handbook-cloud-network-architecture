@@ -42,53 +42,55 @@ concerns and readers.
 **Purpose.** It gives each reader what they need without everything else.
 
 **What it includes.** Readers and their concerns. A notation and level of detail per view.
-Consistent names across views. Links between views. The concepts follow [ISO/IEC/IEEE
+Consistent names across views. Links between views. A viewpoint sets the concerns, readers and
+notation; a view applies it to one system. The concepts follow [ISO/IEC/IEEE
 42010]{source=iso-iec-ieee-42010}.
 
 **Why it is needed.** One diagram for everyone shows too much for executives and too little for
 engineers. Several focused views serve all readers.
 
-### 22.1.2 Context and Deployment Views
+### 22.1.2 Placement and Context Views
 
-**Definition.** Context and deployment views show a solution's place among users, providers and
+**Definition.** Placement and context views show a solution's place among users, providers and
 other systems, and where its parts run.
 
 **Purpose.** They answer the first questions of any reviewer.
 
-**What it includes.** Context: users, external systems, providers. Deployment: accounts, regions,
+**What it includes.** Context: users, external systems, providers. Placement: accounts, regions,
 zones, clusters, managed services. Notation such as the [C4
 model]{source=brown-c4-model-visualising} with deployment diagrams. Labels with technology and tier.
 
 **Why it is needed.** Reviewers start by asking where things run and what they depend on. These
 views answer before the question is asked.
 
-### 22.1.3 Network Views
+### 22.1.3 Network and Traffic Views
 
-**Definition.** Network views show connectivity: networks, segments, routes, entry points and paths
-to other locations.
+**Definition.** Network and traffic views show connectivity and how requests travel: networks,
+segments, routes, entry points and paths to other locations.
 
 **Purpose.** They support security, troubleshooting and change planning.
 
 **What it includes.** Networks and address ranges (Chapter 10). Hubs and attachments. Entry points
 from the internet and partners. Private endpoints. Paths to colocation, sites and other providers.
-Main data flows with volumes (Chapter 18).
+Main data flows with volumes (Chapter 18). Traffic: balancers, gateways and failover paths
+(Chapter 12).
 
 **Why it is needed.** Network problems are path problems. A view that shows paths, not only boxes,
 lets engineers reason about them.
 
-### 22.1.4 Recovery and Security Views
+### 22.1.4 Resilience, Security and Cost Views
 
-**Definition.** Recovery and security views show how a solution survives failures and where its
-controls sit.
+**Definition.** Resilience, security and cost views show how a solution survives failures, where its
+controls sit and what drives its spending.
 
-**Purpose.** They make resilience and protection reviewable.
+**Purpose.** They make resilience, protection and cost reviewable.
 
 **What it includes.** Failure domains and redundancy (Chapter 15). Recovery topology and replication
 (Chapter 16). Trust zones and entry controls. Identities and their permissions (Chapter 19). Keys
-and their locations.
+and their locations. Cost drivers with expected volumes (Chapter 18).
 
-**Why it is needed.** Recovery and security are hard to see in deployment views. Their own views
-show what reviewers and auditors look for.
+**Why it is needed.** Recovery, security and cost are hard to see in placement views. Their own
+views show what reviewers, auditors and finance look for.
 
 ### 22.1.5 Diagram Conventions
 
@@ -105,7 +107,7 @@ approved notations.
 Conventions make the second diagram easier than the first.
 
 **Example.** The order platform's design had six views: placement, network, traffic, resilience,
-security and cost (Chapter 1). Context and deployment views map to the placement view.
+security and cost (Chapter 1). Each of the six views used the conventions of this section.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The diagram for everyone. A team draws one large diagram with every component, address and flow.
@@ -199,7 +201,8 @@ filtered for a question are the ones people use.
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Diagrams as code | [D2]{product=d2-lang}, [Mermaid]{product=mermaid}, [PlantUML]{product=plantuml}, [Structurizr]{product=structurizr} | Notation, model support and rendering differ |
-| Generators from accounts | [Cloudcraft]{product=cloudcraft} | Supported providers, filters and update frequency differ |
+| Generators from infrastructure code | [TerraVision]{product=terravision} | Supported code languages, grouping and output formats differ |
+| Generators from accounts | [Cloudcraft]{product=cloudcraft}, [Lucid Cloud Accelerator]{product=lucid-cloud-accelerator} | Supported providers, filters and update frequency differ |
 | Inventories as sources | [AWS Config]{product=aws-config}, [Azure Resource Graph]{product=azure-resource-graph}, [Google Cloud Asset Inventory]{product=google-cloud-asset-inventory}, [NetBox]{product=netbox} | Coverage, query language and history differ |
 
 Examples, not recommendations; names and offers change, so check the provider's current
@@ -479,7 +482,9 @@ targets and test results. Nothing that duplicates what code or generated views s
 a large set gone stale. The *Solutions Architecture Handbook*, Chapter 5 (Architecture
 Documentation) ({SA:5}), describes documentation for solutions.
 
-**Example.** The retailer's design template listed eight required items for tier 1 solutions.
+**Example.** The retailer's design template listed eight required items for tier 1 solutions. They
+were an overview, the placement, network and resilience views, decision records, runbooks, quality targets
+and test results.
 Pipeline checks warned when a design had not been reviewed for a year.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -501,8 +506,9 @@ Decide what happens when a design document passes its review date.
 
 **Context and constraints.** In month 17, during the zone incident, operators used the network
 diagram to understand payment egress (Chapter 15). The diagram showed a NAT gateway in each zone.
-The design had never required one per zone, and the account had one, in zone A. Three network diagrams existed, drawn by the network, platform and
-security teams, and none matched the accounts.
+The design did not require a NAT gateway per zone; the account had one, in zone A (fixed in Chapter
+15). Three network diagrams existed, drawn by the network, platform and security teams, and none
+matched the accounts.
 
 **Approach.** The architect proposed one model fed by four sources, with views generated from it.
 

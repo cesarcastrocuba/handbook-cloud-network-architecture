@@ -829,6 +829,16 @@
       "status": "active",
       "url": "https://longhorn.io/"
     },
+    "lucid-cloud-accelerator": {
+      "aliases": [
+        "Lucid diagram to code"
+      ],
+      "category": "diagrams-as-code",
+      "licence": "proprietary service",
+      "name": "Lucid Cloud Accelerator",
+      "status": "active",
+      "url": "https://lucid.co/"
+    },
     "mermaid": {
       "category": "diagrams-as-code",
       "licence": "MIT",
@@ -1114,6 +1124,13 @@
       "name": "Terraform",
       "status": "active",
       "url": "https://developer.hashicorp.com/terraform"
+    },
+    "terravision": {
+      "category": "diagrams-as-code",
+      "licence": "AGPL-3.0",
+      "name": "TerraVision",
+      "status": "active",
+      "url": "https://github.com/patrickchugh/terravision"
     },
     "traefik": {
       "category": "gateway-api",

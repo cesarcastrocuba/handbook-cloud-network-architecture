@@ -563,7 +563,7 @@ Nine decisions became automated checks.
 identity service running only in the primary region. A regional failure would have left the second
 region unable to accept logins. The design authority made a second-region identity deployment a
 condition for go-live. The third condition required a load test at the planned Black Friday volume
-before go-live (Chapter 10).
+before go-live (Chapters 10 and 17).
 
 **Outcome.** The order database moved in month 9 of year 1, and the web shop and APIs followed in
 month 10. The old virtual machines were switched off in month 11. The platform's first regional

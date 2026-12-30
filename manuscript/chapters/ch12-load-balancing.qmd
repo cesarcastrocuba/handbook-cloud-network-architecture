@@ -42,8 +42,10 @@ address and distributes it across several backend instances.
 **Purpose.** It spreads load and removes failed instances from service.
 
 **What it includes.** A front-end address and port. A pool of backends. A distribution method, such
-as round robin or least connections. Health checks that remove failed backends. Managed services per
-region or zone, or software on virtual machines.
+as round robin or least connections. Health checks that remove failed backends. Connection draining, which lets
+in-flight requests finish before a backend leaves the pool. Slow start for new backends. Session
+affinity only where state cannot move. Managed services per region or zone, or software on virtual
+machines.
 
 **Why it is needed.** Without a load balancer, clients must know every instance and handle failures
 themselves. With one, instances can be added, replaced and removed without clients noticing.
@@ -72,7 +74,8 @@ names, paths and headers.
 
 **What it includes.** TLS termination with managed certificates. Routing by host and path to
 different pools. Header manipulation. Connection reuse to backends. Integration with web application
-firewalls (Chapter 13). Request logs. HTTP semantics follow [RFC 9110]{source=rfc-9110}.
+firewalls (Chapter 13). Request logs. HTTP semantics follow [RFC 9110]{source=rfc-9110}. Some layer 7 and edge services
+accept HTTP/3 over QUIC, which runs on UDP; check support at every layer of the path.
 
 **Why it is needed.** Most web and API traffic uses layer 7 balancing. It sees requests, so it can
 make smarter decisions and produce better logs, at the cost of terminating TLS.
@@ -87,8 +90,6 @@ whether they can receive traffic.
 **What it includes.** A probe protocol, path and interval. Thresholds for marking a backend
 unhealthy and healthy again. Readiness checks that test what the instance needs to serve. Separate
 liveness checks that only show the process is running. Timeouts shorter than the interval.
-Connection draining, which lets in-flight requests finish before a backend leaves the pool. Slow
-start for new backends. Session affinity only where state cannot move.
 
 **Why it is needed.** A health check that returns success while the instance cannot reach its
 database sends traffic to a broken backend. A check that tests every dependency can remove all
@@ -451,7 +452,8 @@ consumer or source can make in a period.
 **Purpose.** It protects services from overload and abuse and shares capacity fairly.
 
 **What it includes.** Limits per consumer, per address, per API or globally. Algorithms such as
-token buckets or sliding windows. Responses that tell clients when to retry. Limits enforced at the
+token buckets or sliding windows. Responses with status 429 (Too Many Requests) and a Retry-After header
+([RFC 9110]{source=rfc-9110}) that tell clients when to retry. Limits enforced at the
 edge, the API gateway or the service. Shared counters across instances.
 
 **Why it is needed.** Without limits, one client can use all capacity. With limits, a misbehaving
@@ -551,7 +553,8 @@ database, so traffic could move only after the replica in the second region was 
 | Store systems | Follow the order platform's address | Through the global address |
 
 **Decisions.** A global anycast balancer replaced the DNS change. One runbook command moved checkout
-weights. The standby cluster scaled up before the first step. The CDN ended client TLS and applied
+weights. The design expected the standby cluster to scale up before the first step, but the
+runbook had no step for it. The CDN ended client TLS and applied
 web protection. The regional balancer re-encrypted to the gateway. The gateway owned routing and
 timeouts. Only the client library retried.
 
@@ -562,7 +565,8 @@ once. The standby cluster had a third of the primary's nodes. Autoscaling added 
 minutes, and checkout returned errors to about a fifth of customers during that time.
 
 **Outcome.** The runbook gained a step that scaled the standby cluster to full size before traffic
-moved, then shifted weights in three steps. The next drill moved checkout in 15 minutes with no
+moved. Scaling started at the failover decision, in parallel with database promotion. Weights then
+shifted in three steps. The next drill moved checkout in 15 minutes with no
 errors above normal. In the year 3 regional outage, the traffic shift was not the slow part; the
 database promotion and the decision took most of the time (Chapter 16).
 

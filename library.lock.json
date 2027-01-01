@@ -1,5 +1,5 @@
 {
-  "commit": "fd911f1a4bb70dacec256aa273a727f87be564e1",
+  "commit": "4e16f7122ac77c7cc2324edb62ddd1e66e12ae9b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -1248,9 +1248,10 @@
       "year": 2023
     },
     "ebpf-io": {
-      "citation": "eBPF Foundation. *What is eBPF?* Consulted December 2026.",
+      "citation": "eBPF.io authors (eBPF community). *What is eBPF?* Consulted January 2027.",
       "kind": "web",
       "label": "ebpf.io",
+      "reviewed": "2027-01-01",
       "title": "What is eBPF?",
       "url": "https://ebpf.io/what-is-ebpf/",
       "year": 2026
@@ -1410,6 +1411,7 @@
       "citation": "The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.",
       "kind": "web",
       "label": "Kubernetes documentation",
+      "reviewed": "2027-01-01",
       "title": "Kubernetes Documentation",
       "url": "https://kubernetes.io/docs/home/",
       "year": 2026
@@ -1418,6 +1420,7 @@
       "citation": "Kubernetes SIG Network. *Gateway API*. Consulted December 2026.",
       "kind": "web",
       "label": "Kubernetes Gateway API",
+      "reviewed": "2027-01-01",
       "title": "Gateway API",
       "url": "https://gateway-api.sigs.k8s.io/",
       "year": 2026
@@ -1583,6 +1586,7 @@
       "citation": "SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.",
       "kind": "web",
       "label": "SPIFFE",
+      "reviewed": "2027-01-01",
       "title": "Secure Production Identity Framework for Everyone (SPIFFE)",
       "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
       "year": 2026
@@ -1593,6 +1597,7 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Cloud FinOps",
       "year": 2023
     }
@@ -1605,6 +1610,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:8.4.1",
       "term": "Agent sandbox"
     },
@@ -1613,6 +1619,7 @@
         "networking"
       ],
       "definition": "A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:13.2.1",
       "term": "Anycast"
     },
@@ -1621,6 +1628,7 @@
         "architecture"
       ],
       "definition": "A document of one significant decision: its context, the options considered, the choice and its consequences (ADR).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:22.3.1",
       "term": "Architecture decision record"
     },
@@ -1650,6 +1658,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The automatic adjustment of the number or size of instances according to load.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:17.2.1",
       "term": "Autoscaling"
     },
@@ -1658,6 +1667,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A separate data centre or group of data centres within a cloud region, with independent power, cooling and network.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.2.1",
       "term": "Zone"
     },
@@ -1684,6 +1694,7 @@
         "DE": "Reading the changes of a source database as a stream of inserts, updates and deletes."
       },
       "definition": "The capture of changes from a database's logs so that they can be applied to another system, keeping it current (CDC).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:20.3.2",
       "term": "Change data capture"
     },
@@ -1692,6 +1703,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An agreement to spend an amount or use a capacity with a cloud provider in exchange for lower prices.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:2.2.3",
       "term": "Cloud commitment"
     },
@@ -1700,6 +1712,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A geographic area where a cloud provider runs a set of zones, with its own services and control systems.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.2.2",
       "term": "Region"
     },
@@ -1709,6 +1722,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A distributed set of edge caches that serve content to users from locations close to them (CDN).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:13.3.1",
       "term": "Content delivery network"
     },
@@ -1717,6 +1731,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The moment and procedure by which an application switches from its old place to its new one.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.2.4",
       "term": "Cut-over"
     },
@@ -1726,6 +1741,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The tendency of large datasets to attract the applications and services that use them, because moving the data is slow and costly.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:7.4.5",
       "term": "Data gravity"
     },
@@ -1735,6 +1751,7 @@
         "networking"
       ],
       "definition": "A fee for moving data between zones, regions, providers or the internet.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:18.3.1",
       "term": "Data transfer charge"
     },
@@ -1743,6 +1760,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The planned removal of infrastructure, including its data, addresses, rules, records and contracts.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:23.2.1",
       "term": "Decommissioning"
     },
@@ -1762,6 +1780,7 @@
         "networking"
       ],
       "definition": "The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:14.1.1",
       "term": "East-west traffic"
     },
@@ -1771,6 +1790,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:14.3.1",
       "term": "eBPF"
     },
@@ -1825,6 +1845,7 @@
         "architecture"
       ],
       "definition": "A set of components that can fail together because they share a cause, such as power, software or an operator.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:15.1.1",
       "term": "Failure domain"
     },
@@ -1833,6 +1854,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Managing many clusters or sites as one estate, with shared configuration, policies and staged upgrades.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:6.2.2",
       "term": "Fleet management"
     },
@@ -1861,6 +1883,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A Kubernetes API for describing traffic entry and routing, with separate resources for the infrastructure, the gateway and the routes.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:12.3.2",
       "term": "Gateway API"
     },
@@ -1896,6 +1919,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.2.4",
       "term": "Headroom"
     },
@@ -1905,6 +1929,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:10.2.1",
       "term": "Hub and spoke"
     },
@@ -1914,6 +1939,7 @@
         "data"
       ],
       "definition": "A backup that cannot be changed or deleted for a retention period, even by administrators.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.2",
       "term": "Immutable copy"
     },
@@ -1937,6 +1963,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.3",
       "term": "Isolated recovery environment"
     },
@@ -2003,6 +2030,7 @@
         "security"
       ],
       "definition": "A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:5.4.1",
       "term": "MicroVM"
     },
@@ -2011,6 +2039,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The use of more than one cloud provider; in its active form, the same workload runs on several providers at once.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:3.3.4",
       "term": "Multi-cloud"
     },
@@ -2031,6 +2060,7 @@
         "networking"
       ],
       "definition": "Name resolution for workloads, devices and services inside the enterprise's networks.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.3.2",
       "term": "Private DNS"
     },
@@ -2040,6 +2070,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A private address through which workloads reach a provider's platform service, such as a database, storage or AI model.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.3.4",
       "term": "Private endpoint"
     },
@@ -2065,6 +2096,7 @@
         "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
       },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery point objective"
     },
@@ -2078,6 +2110,7 @@
         "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
       },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery time objective"
     },
@@ -2104,6 +2137,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Moving an application to new infrastructure without changing it.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.1.3",
       "term": "Rehost"
     },
@@ -2112,6 +2146,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Moving an application while changing some parts to use cloud services, such as a managed database.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.1.4",
       "term": "Replatform"
     },
@@ -2121,6 +2156,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The delay between a write in the primary and its appearance in a replica.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:16.4.2",
       "term": "Replication lag"
     },
@@ -2129,6 +2165,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The adjustment of the size and type of resources to match their measured use.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:18.4.1",
       "term": "Rightsizing"
     },
@@ -2164,6 +2201,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An adjustable limit that a cloud provider sets per account or region, such as compute cores or accelerators, raised on request.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:3.4.2",
       "term": "Service quota"
     },
@@ -2199,6 +2237,7 @@
         "architecture"
       ],
       "definition": "The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:1.1.1",
       "term": "Solution infrastructure design"
     },
@@ -2207,6 +2246,7 @@
         "networking"
       ],
       "definition": "A network topology in which every leaf switch connects to every spine switch, giving equal paths between any two servers.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:10.4.1",
       "term": "Spine-leaf"
     },
@@ -2216,6 +2256,7 @@
         "architecture"
       ],
       "definition": "The components that collect metrics, logs and traces from sources, process them and send them to stores.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:17.5.1",
       "term": "Telemetry pipeline"
     },
@@ -2225,6 +2266,7 @@
         "governance-compliance"
       ],
       "definition": "Cost divided by a business measure, such as an order, a store or an employee.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:23.2.2",
       "term": "Unit cost"
     },
@@ -2237,6 +2279,7 @@
         "DA": "A disaster recovery pattern with a scaled-down but running copy of the system in another site."
       },
       "definition": "A recovery topology that runs a smaller, working copy of a solution in the recovery region, scaled up at failover.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:16.2.3",
       "term": "Warm standby"
     },
@@ -2246,6 +2289,7 @@
         "security"
       ],
       "definition": "A component that inspects HTTP requests and blocks those that match attack patterns or violate rules (WAF).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:13.4.1",
       "term": "Web application firewall"
     },
@@ -2283,6 +2327,7 @@
         "networking"
       ],
       "definition": "Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.3.4",
       "term": "Zero-touch provisioning"
     },
@@ -2292,6 +2337,7 @@
         "security"
       ],
       "definition": "Access granted to specific applications, not to networks, after the user's identity and device are verified.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.3",
       "term": "Zero trust network access"
     }

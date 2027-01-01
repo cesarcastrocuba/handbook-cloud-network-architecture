@@ -53,7 +53,7 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.
 - Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.
 - Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9111: HTTP Caching*. IETF, June 2022.
-- eBPF Foundation. *What is eBPF?* Consulted December 2026.
+- eBPF.io authors (eBPF community). *What is eBPF?* Consulted January 2027.
 - Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based
   Applications Using Service-Mesh Architecture*. NIST, May 2020.
 - SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December

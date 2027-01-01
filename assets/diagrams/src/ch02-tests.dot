@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Requirement\nwith a number"]; t [class="focal", label="Test: load, failover,\nrestore, policy"]; p [label="Before go-live"]; c [label="Continuously or\non a schedule"]; f [label="Finding: fix\ndesign or target"]; r -> t; t -> p; t -> c; p -> f [style=dashed]; c -> f [style=dashed];
+digraph G {
+ rankdir=LR;
+ t [class="focal titled", label="14 targets, each with a test\ntarget, measurement,\ncondition"];
+ a [class="titled", label="3 before every release\nin the pipeline"];
+ b [class="titled", label="5 monthly\nscheduled tests"];
+ c [class="titled", label="6 monitored continuously\nalerts to the on-call team"];
+ t -> a; t -> b; t -> c;
 }

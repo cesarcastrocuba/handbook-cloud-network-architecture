@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="IaaS: provider runs\nhardware, network,\nhypervisor"]; p [label="PaaS and managed\nservices: provider\nruns the platform"]; s [label="Serverless: provider\nruns capacity\nand scaling"]; a [label="SaaS: provider\nruns the whole\napplication"]; c [class="focal", label="Customer runs\nless at each step"]; i -> p; p -> s; s -> a; a -> c;
-}

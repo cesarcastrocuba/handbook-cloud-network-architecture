@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; l [label="Laws and\nregulations"]; c [label="Contracts and\ncustomer promises"]; p [label="Enterprise\npolicies"]; r [class="focal", label="Design requirements:\nregions, keys,\nlogs, access"]; e [label="Evidence for\nauditors"]; l -> r; c -> r; p -> r; r -> e;
+digraph G {
+ rankdir=LR;
+ l [class="titled", label="Laws and regulations\nGDPR transfers, NIS2,\npayment card rules"];
+ c [class="titled", label="Contracts\nservice levels, provider\nand licence terms"];
+ p [label="Enterprise policies"];
+ r [class="focal titled", label="Design requirements\nregions for each data class,\nkeys, logs, support access"];
+ e [class="titled", label="Evidence\npolicy reports, test results,\ndata location reports"];
+ l -> r; c -> r; p -> r; r -> e;
 }

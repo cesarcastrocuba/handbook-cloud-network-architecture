@@ -1,0 +1,8 @@
+type: cycle
+title: Limits and quotas, found and watched before they bite
+alt: List the limits that matter per service, design within fixed limits, raise adjustable quotas ahead, including the second region, and monitor usage with alerts at 70 % and 90 %; the retailer listed 23 limits, and four second-region quotas below the primary's peak were raised before the first failover test.
+items:
+  - {label: Find limits, text: "23 for the order platform"}
+  - {label: Design within them, text: "partition, batch, cache"}
+  - {label: Raise quotas ahead, text: "4 in the second region", highlight: true}
+  - {label: Monitor, text: "alerts at 70 % and 90 %"}

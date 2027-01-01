@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; v [label="Self-run cluster:\n12 virtual machines"]; s [label="Spike: three\noptions in\nthree weeks"]; m [class="focal", label="Managed search\nservice, two regions"]; q [label="December reindex\nblocked by quota"]; f [label="Fix: quota raised\nsix weeks before\npeaks"]; v -> s; s -> m; m -> q [style=dashed]; q -> f [style=dashed];
+digraph G {
+ rankdir=TB;
+ v [class="titled", label="Self-run search\n12 virtual machines"];
+ m [class="focal titled", label="Managed search service\ntwo zones in each EU region;\nfrom month 20"];
+ q [class="titled", label="December index rebuild\nsecond copy hit the instance quota;\nold index served for two days"];
+ f [class="titled", label="Fix\nquota reviews six weeks\nbefore each seasonal peak"];
+ v -> m; m -> q [style=dashed]; q -> f [style=dashed];
+ {rank=same; m; q}
 }

@@ -1,5 +1,5 @@
 {
-  "commit": "4e16f7122ac77c7cc2324edb62ddd1e66e12ae9b",
+  "commit": "4386990c631587c594bf7e75814a38e8593d0e6e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -714,6 +714,7 @@
       "category": "fabric-manager",
       "licence": "proprietary",
       "name": "Juniper Apstra",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.juniper.net/us/en/products/network-automation/apstra.html"
     },
@@ -782,9 +783,13 @@
       "url": "https://kserve.github.io/website/"
     },
     "kubecost": {
+      "aliases": [
+        "Kubecost"
+      ],
       "category": "cost-management",
       "licence": "proprietary; free tier available",
-      "name": "Kubecost",
+      "name": "IBM Kubecost",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.ibm.com/products/kubecost"
     },
@@ -844,8 +849,9 @@
       "category": "diagrams-as-code",
       "licence": "proprietary service",
       "name": "Lucid Cloud Accelerator",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://lucid.co/"
+      "url": "https://lucid.co/enterprise/cloud-accelerator"
     },
     "mermaid": {
       "category": "diagrams-as-code",

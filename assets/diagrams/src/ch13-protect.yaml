@@ -1,0 +1,8 @@
+type: steps
+title: Edge protection layers
+alt: DDoS attacks are absorbed across many locations, web firewall rules block common attacks, bot and rate controls limit abuse, and the origin accepts only the edge provider's address ranges with a secret header, which the retailer's web shop and APIs used.
+items:
+  - {label: DDoS absorption, text: "across many locations"}
+  - {label: Web firewall rules, text: "managed and custom"}
+  - {label: Bot and rate controls, text: "login, checkout limits"}
+  - {label: Origin locked to the edge, text: "edge ranges and a secret header", highlight: true}

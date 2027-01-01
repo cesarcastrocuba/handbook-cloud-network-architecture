@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Infrastructure\nprovider:\nGatewayClass"]; p [class="focal", label="Platform team:\nGateway, listeners,\ncertificates"]; a1 [label="Team A:\nHTTPRoute"]; a2 [label="Team B:\nHTTPRoute"]; s1 [label="Service A"]; s2 [label="Service B"]; i -> p; p -> a1; p -> a2; a1 -> s1; a2 -> s2;
+digraph G {
+ rankdir=TB; newrank=true;
+ i [class="titled", label="GatewayClass\nselects the implementation"];
+ p [class="focal titled", label="Gateway: platform team\nlisteners, addresses, certificates"];
+ a1 [class="titled", label="HTTPRoute\nservice team A"];
+ a2 [class="titled", label="HTTPRoute\nservice team B"];
+ s1 [label="Service A"]; s2 [label="Service B"];
+ i -> p; a1 -> p [label="attaches to"]; a2 -> p [label="attaches to"]; a1 -> s1; a2 -> s2;
+ {rank=same; a1; a2}
 }

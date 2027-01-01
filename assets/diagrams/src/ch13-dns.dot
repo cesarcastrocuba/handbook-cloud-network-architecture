@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Customers"]; pz [label="Public zone:\nshop names"]; w [label="Workloads, sites,\ncolocation"]; r [class="focal", label="Central resolvers\nand forwarding rules"]; pr [label="Private zones:\nservices, endpoints"]; c -> pz; w -> r; r -> pr; r -> pz [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ c [label="Customers"];
+ pz [class="titled", label="Public zone\nsteered records for\nweb shop and APIs"];
+ w [class="titled", label="Workloads, sites, colocation"];
+ r [class="focal titled", label="Central resolvers in the hubs\nforwarding rules"];
+ pr [class="titled", label="Private zones\none per environment,\nfrom the pipeline"];
+ ep [class="titled", label="Private endpoint zones\nmanaged services"];
+ c -> pz; w -> r; r -> pr; r -> ep;
 }

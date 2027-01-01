@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Shoppers in\nnine countries"]; e [class="focal", label="Edge: resize,\ncache one year"]; s [label="Shield cache"]; o [label="Image storage,\nreplica origin"]; k [label="Tracking tags in\nkey: 61 % hits"]; f [label="Fix: key from path,\nsize, format: 96 %"]; u -> e; e -> s; s -> o; k -> f [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ u [class="titled", label="Shoppers in nine countries"];
+ e [class="focal titled", label="Edge cache\nversioned names, no purges"];
+ o [class="titled", label="Image storage\nsecond-region replica as second origin"];
+ k [class="titled", label="Spring promotion\nemail tracking tags in the\ncache key: 61 % hits"];
+ f [class="titled", label="Fix\nkey from path, size, format:\n96 % hits; a fitness function"];
+ u -> e; e -> o; e -> k [style=dashed]; k -> f [style=dashed];
+ {rank=same; o; k}
 }

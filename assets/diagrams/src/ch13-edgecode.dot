@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="User request"]; f [class="focal", label="Edge function:\nredirects, headers,\nimage sizes"]; c [label="Edge cache"]; r [label="Regional services:\nstate, business rules"]; u -> f; f -> c; f -> r [style=dashed];
+digraph G {
+ rankdir=TB;
+ u [label="User request"];
+ f [class="focal titled", label="Edge functions\ncountry selection, security\nheaders, image resizing"];
+ r [class="titled", label="Order platform in the region\nprices and stock"];
+ u -> f; f -> r [style=dashed, label="state and rules"];
 }

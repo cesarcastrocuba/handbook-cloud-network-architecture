@@ -291,12 +291,12 @@ performance per watt. Right-sized AI models for each task. Batching and caching 
 **Why it is needed.** In year 3, AI added about 6 % to the retailer's technology footprint. Part of
 it came from using the largest model for simple classification. Model size guidance followed.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider carbon reports | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Microsoft Emissions Impact Dashboard]{product=microsoft-emissions-impact-dashboard}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint} | Scope coverage, granularity and methods differ |
 | Open measurement tools | [Cloud Carbon Footprint]{product=cloud-carbon-footprint}, [Kepler]{product=kepler} | Estimation method, level (account or pod) and maintenance differ |
+
+: Market examples of carbon reporting and measurement tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -519,6 +519,8 @@ patching, and the file transfer server had been an exception to the private-by-d
 | Invoice generation | Container service with an open-source document library | Parallel run for one month, then switch |
 | File transfer for carriers | Managed file transfer service | Partners told six weeks before; switch per carrier |
 | Virtual machines | None | Read-only for two weeks, stopped for two, then removed |
+
+: Stages of retiring the web shop's last virtual machines
 
 **Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one.
 

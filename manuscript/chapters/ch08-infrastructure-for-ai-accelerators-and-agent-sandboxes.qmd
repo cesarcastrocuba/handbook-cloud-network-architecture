@@ -105,12 +105,12 @@ and residency.
 **Why it is needed.** Many workloads need no dedicated accelerators at all, because a managed model
 service runs the model. Start by asking whether the enterprise must run the model itself.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | GPUs and AI accelerators from chip vendors | [AMD Instinct]{product=amd-instinct}, [NVIDIA data centre GPUs]{product=nvidia-data-center-gpus} | Memory, interconnect and software ecosystem differ |
 | Provider-designed AI chips | [AWS Trainium]{product=aws-trainium}, [Google Cloud TPU]{product=google-cloud-tpu} | Available only in one provider's cloud; software support differs |
+
+: Market examples of AI accelerators (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -214,12 +214,12 @@ throughput for steady base load plus on-demand for peaks. Quotas that cap scalin
 **Why it is needed.** Model servers scale more slowly than web services, because loading a model
 takes minutes. Keep warm capacity for interactive uses.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Open-source model servers | [KServe]{product=kserve}, [SGLang]{product=sglang}, [vLLM]{product=vllm} | Batching, supported hardware and Kubernetes integration differ |
 | Managed model catalogues | [Amazon Bedrock]{product=amazon-bedrock}, [Gemini Enterprise Agent Platform]{product=gemini-enterprise-agent-platform}, [Microsoft Foundry Models]{product=microsoft-foundry-models} | Models offered, regions, data terms and throughput options differ |
+
+: Market examples of model servers and managed model catalogues (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -419,12 +419,12 @@ the service.
 **Why it is needed.** Managed sandboxes are quick to adopt. Data sent to them leaves the
 enterprise's accounts unless the service runs inside them, which matters for residency.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Managed agent runtimes of cloud providers | [Amazon Bedrock AgentCore Runtime]{product=amazon-bedrock-agentcore}, [Azure Container Apps dynamic sessions]{product=azure-container-apps-dynamic-sessions}, [Microsoft Foundry Agent Service]{product=microsoft-foundry-agent-service} | Session isolation, limits and integration with each provider's tools differ |
 | Sandbox platforms | [Daytona]{product=daytona}, [Docker Sandboxes]{product=docker-sandboxes}, [E2B]{product=e2b}, [Modal Sandboxes]{product=modal-sandboxes} | Hosting model, isolation technology and where data is processed differ |
+
+: Market examples of agent runtimes and sandbox platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -564,6 +564,8 @@ security architect. They compared a managed agent runtime with the enterprise's 
 | Network | Egress only to the model gateway and four internal APIs | Prompt injection containment |
 | Identity | Workload identity for the agent; per-session token for the manager's store | Least privilege per session |
 | Approvals | Orders above the threshold and all tickets confirmed by the manager | Human control of actions with effects |
+
+: The retailer's agent runtime design
 
 **Decisions.** The agent ran on the platform rather than a managed runtime, because its tools were
 internal APIs behind private endpoints. Each session received a token exchanged for the manager's

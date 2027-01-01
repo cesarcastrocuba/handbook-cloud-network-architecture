@@ -388,11 +388,11 @@ rather than prose. Links to dashboards. Updates after each test (Chapter 22).
 **Why it is needed.** Self-healing handles common failures. Rare failures need people, and people
 need runbooks that work under stress.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Failure injection services | [AWS Fault Injection Service]{product=aws-fault-injection-service}, [Azure Chaos Studio]{product=azure-chaos-studio}, [Chaos Mesh]{product=chaos-mesh}, [LitmusChaos]{product=litmuschaos} | Targets supported, safety controls and integration with clusters and cloud services differ |
+
+: Market examples of failure injection services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -526,6 +526,8 @@ and service teams.
 | Database | Standby in another zone | Redundant |
 | Container registry | Regional service | Redundant |
 | DNS resolvers | Resolvers in every zone | Redundant |
+
+: Dependencies found in the retailer's checkout path
 
 **Decisions.** Each zone got its own NAT gateway and route. The cache gained replicas in all three
 zones. The batch scheduler moved to a managed service.

@@ -203,12 +203,12 @@ order that brings components up in dependency order.
 **Why it is needed.** A whole solution in one topology either costs too much or recovers too slowly.
 Per-component choices give most of the speed for much less.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud recovery services | [AWS Elastic Disaster Recovery]{product=aws-elastic-disaster-recovery}, [Azure Site Recovery]{product=azure-site-recovery}, Google Cloud [Backup and DR Service]{product=google-backup-and-dr} | Supported workloads, replication method and recovery orchestration differ |
 | Kubernetes backup and recovery | [Velero]{product=velero}, [Veeam Kasten]{product=veeam-kasten} | Application awareness, storage support and immutability features differ |
+
+: Market examples of recovery and Kubernetes backup services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -535,6 +535,8 @@ Chapter 21 (Cyber Resilience Architecture) ({SEC:21})).
 | Secrets and keys | Vault key store with separate administrators |
 | Identity | Recovery identity tenant with break-glass accounts |
 | Pipelines | Pipeline definitions from the vault, runners in the clean accounts |
+
+: What the retailer's rebuild needed and where it came from
 
 **Decisions.** Nothing could be pulled from production during the rebuild. Bridges kept stores and
 warehouses running.

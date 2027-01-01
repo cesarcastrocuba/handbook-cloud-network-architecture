@@ -296,12 +296,12 @@ programs and maps. Skills in the platform team. Vendor or community support.
 node images, set by the infrastructure standards, reduce surprises (the *Infrastructure Engineering
 Handbook*).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Service meshes | [Consul]{product=consul}, [Istio]{product=istio}, [Linkerd]{product=linkerd} | Sidecar or sidecarless modes, multi-cluster support and operating effort differ |
 | eBPF network plugins | [Calico]{product=calico}, [Cilium]{product=cilium} | Policy model, encryption, mesh features and observability differ |
+
+: Market examples of service meshes and eBPF network plugins (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -524,6 +524,8 @@ data by the end of year 3. Peak season started in month 22, and no release freez
 | 3 | Sidecarless mesh installed; mutual TLS permissive per namespace | 6 weeks |
 | 4 | Mutual TLS strict per namespace, after flow checks | 8 weeks |
 | 5 | Layer 7 routing only for services needing canary releases | Ongoing |
+
+: Stages of the retailer's service mesh rollout
 
 **Decisions.** Teams kept releasing during every stage. Strict mode needed a flow check showing no
 plain-text callers.

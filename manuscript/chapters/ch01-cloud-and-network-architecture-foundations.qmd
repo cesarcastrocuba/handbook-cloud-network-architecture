@@ -551,6 +551,8 @@ review.
 | Views and records | 1 | Six views, 31 decision records | Identity service in one region only |
 | Reviews | 1 | Design authority approval with three conditions | Second-region recovery to be tested within six months of go-live |
 
+: Steps of the retailer's infrastructure design
+
 **Decisions.** The order services ran on a managed Kubernetes service in three zones of the primary
 region (Chapter 6). The order database used a managed relational service with a standby in another
 zone and a replica in the second region (Chapter 7). Traffic entered through the enterprise's

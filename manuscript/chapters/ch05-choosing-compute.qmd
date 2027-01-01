@@ -208,12 +208,12 @@ regions and pricing model. Examples follow.
 **Why it is needed.** Services differ mainly in limits and integration with the provider's other
 services. Check limits against the workload's needs.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Serverless containers | [Azure Container Apps]{product=azure-container-apps}, [Google Cloud Run]{product=google-cloud-run}, [Knative]{product=knative} | Scale to zero, request limits and event sources differ; Knative runs on any Kubernetes cluster |
 | Managed container services | [Amazon ECS]{product=amazon-ecs} with [AWS Fargate]{product=aws-fargate}, [Azure Container Instances]{product=azure-container-instances} | Task model, capacity options and integration with load balancers differ |
+
+: Market examples of serverless and managed container services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -410,13 +410,13 @@ Kubernetes, and maturity. Examples follow.
 **Why it is needed.** Managed services often use these projects underneath. Self-running them needs
 platform skills.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | MicroVM monitors | [Cloud Hypervisor]{product=cloud-hypervisor}, [Firecracker]{product=firecracker} | Device model, start time and supported hosts differ |
 | Sandboxed container runtimes | [gVisor]{product=gvisor}, [Kata Containers]{product=kata-containers} | User-space kernel or virtual machine per pod; overhead and compatibility differ |
 | WebAssembly runtimes and frameworks | [Spin]{product=spin}, [WasmEdge]{product=wasmedge}, [Wasmtime]{product=wasmtime} | Language support, component model support and target environments differ |
+
+: Market examples of microVM, sandbox and WebAssembly runtimes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -553,6 +553,8 @@ expected load and recorded the review trigger.
 | Merchandising database | Core-based licence | Dedicated hosts with own licences | Licence renewal |
 | Nightly analytics jobs | Interruptible, heavy | Spot virtual machines with checkpoints | Spot interruptions above 10 % |
 | Supplier portal plugin runner | Supplier-provided scripts | Sandboxed runtime class on the Kubernetes platform | Any change of supplier access |
+
+: The retailer's compute choice for six workloads
 
 **Decisions.** The six choices used four of the five approved platforms, plus the sandboxed runtime
 class of Kubernetes. The supplier portal plugin runner received the sandboxed runtime because

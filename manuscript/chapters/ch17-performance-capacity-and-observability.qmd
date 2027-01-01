@@ -189,12 +189,12 @@ the autoscaler.
 **Why it is needed.** Autoscaling is only as good as the limits behind it. The retailer's search
 reindex hit an instance quota in December (Chapter 3).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Kubernetes scaling | [Cluster Autoscaler]{product=kubernetes-cluster-autoscaler}, [Karpenter]{product=karpenter}, [KEDA]{product=keda} | Signals supported, node selection and speed differ |
 | Load testing | [Apache JMeter]{product=apache-jmeter}, [Grafana k6]{product=grafana-k6}, [Locust]{product=locust} | Scripting language, protocols and distributed test support differ |
+
+: Market examples of scaling and load testing tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -478,12 +478,12 @@ Handbook*, Chapter 5 (Security Telemetry Architecture) ({DIR:5}), describes secu
 **Why it is needed.** Logs often contain tokens, addresses and customer data. Redaction at the
 pipeline protects every store downstream.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Telemetry collection | [OpenTelemetry Collector]{product=opentelemetry-collector}, [Prometheus]{product=prometheus} | Signals supported, processing features and scale differ |
 | Observability platforms | [Amazon CloudWatch]{product=amazon-cloudwatch}, [Azure Monitor]{product=azure-monitor}, [Datadog]{product=datadog}, [Dynatrace]{product=dynatrace}, [Google Cloud Observability]{product=google-cloud-observability}, [Grafana Cloud]{product=grafana-cloud} | Pricing model, analysis features and multi-cloud support differ |
+
+: Market examples of telemetry collection and observability platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -523,6 +523,8 @@ orders than the year before. Checkout had to stay below 800 ms at the 95th perce
 | Search and quotas | Quotas raised six weeks before (Chapter 3) |
 | Load test | Peak plus headroom, one zone removed; payment provider stubbed |
 | Alerts | Quotas, connections and NAT ports at 70 % and 85 % |
+
+: The retailer's Black Friday load plan
 
 **Decisions.** The load test passed at 1.5 times the planned peak. Capacity went up the evening
 before.

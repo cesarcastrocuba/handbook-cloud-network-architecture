@@ -489,13 +489,13 @@ where the platform allows. Logs and metrics. An inventory of functions and owner
 **Why it is needed.** Edge functions deploy worldwide in seconds. A bug reaches every user at once,
 so staged rollout and fast rollback matter more than elsewhere.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | CDN and edge security | [Akamai]{product=akamai-cdn}, [Amazon CloudFront]{product=amazon-cloudfront}, [Azure Front Door]{product=azure-front-door}, [Cloud CDN]{product=google-cloud-cdn}, [Cloudflare]{product=cloudflare-application-services}, [Fastly]{product=fastly} | Locations, rule languages, bot management and bundled firewall and DDoS features differ |
 | Managed DNS | [Amazon Route 53]{product=amazon-route-53}, [Azure DNS]{product=azure-dns}, [Cloud DNS]{product=google-cloud-dns} | Steering policies, private zones and resolver features differ |
 | Edge compute | [Cloudflare Workers]{product=cloudflare-workers}, [CloudFront Functions]{product=cloudfront-functions}, [Fastly Compute]{product=fastly-compute} | Runtime, limits, state options and pricing differ |
+
+: Market examples of CDN, DNS and edge services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -536,6 +536,8 @@ country (Chapter 2).
 | Cache key | Path, size and format only |
 | Lifetime | One year, with versioned file names on change |
 | Failover | CDN switches to the replica origin if the primary fails |
+
+: The retailer's image delivery design
 
 **Decisions.** Images used versioned names, so no purges were needed. The second region's replica
 became a second origin.

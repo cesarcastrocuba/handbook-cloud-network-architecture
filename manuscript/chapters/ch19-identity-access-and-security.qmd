@@ -422,12 +422,12 @@ to workloads at run time. Access logs. Detection of secrets in repositories.
 **Why it is needed.** Some secrets remain even with workload identities. A secrets store keeps them
 out of code and rotates them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud key services | [AWS Key Management Service]{product=aws-kms}, [Azure Key Vault]{product=azure-key-vault}, [Cloud KMS]{product=google-cloud-kms} | Hardware protection, external key options and integration with services differ |
 | Secrets stores | [AWS Secrets Manager]{product=aws-secrets-manager}, [HashiCorp Vault]{product=hashicorp-vault}, [OpenBao]{product=openbao}, [Secret Manager]{product=google-secret-manager} | Portability, rotation features and licensing differ |
+
+: Market examples of cloud key services and secrets stores (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -564,6 +564,8 @@ human decision.
 | Approval | Automatic in staging; on-call approval in production for anything but single-pod restarts |
 | Guardrails | Deny rules for identity, network policy, keys and landing zone resources |
 | Audit | Every action logged with alert, reasoning summary and result |
+
+: The retailer's layered access design for the agent
 
 **Decisions.** The agent had no direct write permissions in any account. The actions service ran
 with the narrow permissions each action needed.

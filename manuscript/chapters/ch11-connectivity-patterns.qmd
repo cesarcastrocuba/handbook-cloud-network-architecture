@@ -398,11 +398,11 @@ date. Measurement of remaining VPN use.
 **Why it is needed.** Some applications do not fit zero trust access easily, such as those using odd
 protocols. Keep a small, time-boxed VPN for them rather than delaying everyone.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Zero trust access services | [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Prisma SASE]{product=prisma-sase}, [Zscaler Zero Trust Exchange]{product=zscaler-zero-trust-exchange} | Points of presence, device checks, protocol support and bundling with other security services differ |
+
+: Market examples of zero trust access services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -542,6 +542,8 @@ regions.
 | Gateway to external developer's service | Private connectivity offered by the developer through the primary provider; egress allow-list as fallback | Private zone for the developer's domain |
 | Applications to gateway | Shared private endpoint in each hub | Private zone for the gateway name |
 | Agents to gateway | Same shared endpoint, separate policy | Same zone |
+
+: The retailer's private paths to model providers
 
 **Decisions.** Both model sources used private paths. The gateway's fallback route pointed to the
 private endpoint in the second region.

@@ -202,12 +202,12 @@ distribution, upgrade orchestration and licence. Examples follow.
 **Why it is needed.** Provider fleet tools fit clusters on one provider. Neutral tools fit fleets
 that span providers and edge sites.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider fleet services | [Azure Kubernetes Fleet Manager]{product=azure-kubernetes-fleet-manager}, [GKE fleet management]{product=gke-fleet-management} | Integration with one provider's clusters; limited reach beyond it |
 | Neutral fleet managers | [Open Cluster Management]{product=open-cluster-management}, [Rancher]{product=rancher} | Clusters on any provider and at the edge; self-run or commercial support |
+
+: Market examples of Kubernetes fleet managers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -406,13 +406,13 @@ with existing tools. Examples follow.
 **Why it is needed.** Managed services differ in integrations and node options. Distributions differ
 in components, support and price.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Managed services | [Amazon EKS]{product=amazon-eks}, [Azure Kubernetes Service]{product=azure-kubernetes-service}, [Google Kubernetes Engine]{product=google-kubernetes-engine}, [Oracle Kubernetes Engine]{product=oracle-kubernetes-engine} | Node management options, integrations and version policies differ |
 | Distributions | [Canonical Kubernetes]{product=canonical-kubernetes}, [Red Hat OpenShift]{product=red-hat-openshift}, [RKE2]{product=rke2} | Components, tools, support model and licence differ |
 | Lightweight distributions | [K3s]{product=k3s}, [k0s]{product=k0s}, [MicroK8s]{product=microk8s} | Footprint, high-availability options and support differ |
+
+: Market examples of Kubernetes services and distributions (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -544,6 +544,8 @@ It estimated upgrade work, capacity overhead, isolation and cost.
 | Cluster per team, per environment, per region | 56 | About 170 cluster upgrades | High: many small clusters | Strong between teams |
 | Shared per environment and region | 4 | About 12 cluster upgrades | Low | Soft tenancy with controls |
 | Shared, plus dedicated where needed | 6 | About 18 cluster upgrades | Low | Soft tenancy; dedicated for data and AI |
+
+: Options for the retailer's cluster layout
 
 **Decisions.** The platform team chose shared clusters per environment and region, plus dedicated
 clusters for the data and AI platforms. Teams received namespaces with quotas, network policies and

@@ -103,11 +103,11 @@ copies. Restore tests. Chapter 16 covers recovery.
 **Why it is needed.** A snapshot in the same account as the volume can be deleted by the same
 attacker. Copy critical snapshots to a separate account with immutable retention.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Storage for Kubernetes clusters | [Longhorn]{product=longhorn}, [OpenEBS]{product=openebs}, [Portworx]{product=portworx}, [Rook]{product=rook} with Ceph | Replication model, performance, operating effort and support differ |
+
+: Market examples of storage for Kubernetes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -208,11 +208,11 @@ reasons. A review when versions or licences change.
 **Why it is needed.** Mixed choices are normal. The design must show, per database, who runs
 failover and backups.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Database operators for Kubernetes | [CloudNativePG]{product=cloudnativepg}, [Percona Operators]{product=percona-operators}, [Vitess]{product=vitess} | Engines supported, failover model and backup features differ |
+
+: Market examples of database operators for Kubernetes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -542,6 +542,8 @@ and the 40 most used procedures.
 | Commercial engine on dedicated hosts | Unchanged | Low | Licence renewal terms |
 | Commercial engine as a managed service | Higher | Low | Licence included at a premium |
 | Open-source engine as a managed service | None | High: procedures rewritten | Differences in behaviour |
+
+: Options for the retailer's pricing database
 
 **Decisions.** The team chose the managed open-source engine with a standby in another zone and a
 replica in the second region. Procedures moved into a pricing service where possible; 90 stayed as

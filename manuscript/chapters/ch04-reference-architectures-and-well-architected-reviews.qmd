@@ -528,6 +528,8 @@ of incidents since go-live and cost data.
 | Operations | 4 | 1 | Failover runbook steps not automated |
 | Sustainability | 2 | 0 | Batch reports run at peak grid intensity hours |
 
+: Findings of the retailer's architecture review by pillar
+
 **Decisions.** The four high findings were scheduled before the next peak season. Three became
 fitness functions: zone spread of every endpoint, role scope per table and automated failover steps.
 The cost finding led to a standby cluster with a third of the primary's nodes, scaled up on

@@ -382,13 +382,13 @@ event-driven services. Batch clusters created per run. Policies that find idle r
 **Why it is needed.** An environment used 50 hours a week but running 168 hours wastes two thirds of
 its cost.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider cost tools | [AWS Cost Explorer]{product=aws-cost-explorer}, [Microsoft Cost Management]{product=microsoft-cost-management}, [Google Cloud Billing reports]{product=google-cloud-billing} | Allocation, recommendations and export formats differ |
 | Kubernetes cost allocation | [Kubecost]{product=kubecost}, [OpenCost]{product=opencost} | Allocation model, multi-cluster support and editions differ |
 | Cost in pipelines | [Infracost]{product=infracost} | Supported infrastructure code tools and policy features differ |
+
+: Market examples of cost allocation and cost tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -516,6 +516,8 @@ third-largest cost. Nobody could say which flows caused it.
 | Service calls across zones | About EUR 7,000 | Same-zone routing preference, balanced instances per zone |
 | Replication to the second region | About EUR 6,000 | Compression enabled; unchanged otherwise |
 | Other | About EUR 3,000 | No change |
+
+: Network charges of the retailer's main data flows
 
 **Decisions.** The three largest flows changed first. Recovery replication stayed as it was, apart
 from compression.

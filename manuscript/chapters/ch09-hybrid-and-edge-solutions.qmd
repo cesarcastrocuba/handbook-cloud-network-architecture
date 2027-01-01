@@ -391,11 +391,11 @@ results fall outside expected ranges. Resource use on edge hardware.
 **Why it is needed.** Lighting, camera angles and store layouts differ. A model that works in the
 pilot may fail in some stores; site-level monitoring finds them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Edge inference runtimes | [LiteRT]{product=litert}, [NVIDIA TensorRT]{product=nvidia-tensorrt}, [ONNX Runtime]{product=onnx-runtime}, [OpenVINO]{product=openvino} | Supported hardware, model formats and optimization tools differ |
+
+: Market examples of edge inference runtimes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -496,11 +496,11 @@ and state.
 **Why it is needed.** Edge hardware is spread across many sites and easily lost track of. Records
 and wiping rules prevent data leaks from discarded nodes.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | GitOps and fleet delivery for edge clusters | [Argo CD]{product=argo-cd}, [Flux]{product=flux}, [KubeEdge]{product=kubeedge}, Rancher [Fleet]{product=rancher-fleet} | Scale of fleets, offline behaviour and device support differ |
+
+: Market examples of GitOps and fleet delivery for edge clusters (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -541,6 +541,8 @@ weekday mornings. The test checked every function against its offline limit.
 | Label printing | Local service | Working | Working |
 | Handheld scanning | Local stock lookup | Working | Stopped: staff could not sign in |
 | Queue of sales events | Durable local queue | Working | Working; catch-up in 9 minutes after reconnection |
+
+: Results of the retailer's four-hour WAN-off test
 
 **Decisions.** The handheld failure led to local validation of signed tokens and an offline lifetime
 of 12 hours for handheld sessions. Catch-up after reconnection was spread over random delays to

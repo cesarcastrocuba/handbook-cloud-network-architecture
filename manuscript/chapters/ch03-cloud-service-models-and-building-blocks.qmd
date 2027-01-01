@@ -534,6 +534,8 @@ three-week spike.
 | Self-run cluster on Kubernetes | High | 85 plus about 0.7 of an engineer | Upgrades and scaling stay with the team |
 | Current self-run cluster on virtual machines | High | 95 plus about 0.7 of an engineer | Two failures in year 1 |
 
+: Options for the retailer's product search
+
 **Decisions.** The team chose the managed search service in two zones of each EU region. Product
 data stayed in the retailer's accounts. A design record noted the shard limit and set a partition
 plan by country if the index grew past 70 % of it.

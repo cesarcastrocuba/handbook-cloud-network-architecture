@@ -196,14 +196,14 @@ needed.
 **Why it is needed.** A generated diagram of a whole estate has thousands of elements. Views
 filtered for a question are the ones people use.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Diagrams as code | [D2]{product=d2-lang}, [Mermaid]{product=mermaid}, [PlantUML]{product=plantuml}, [Structurizr]{product=structurizr} | Notation, model support and rendering differ |
 | Generators from infrastructure code | [TerraVision]{product=terravision} | Supported code languages, grouping and output formats differ |
 | Generators from accounts | [Cloudcraft]{product=cloudcraft}, [Lucid Cloud Accelerator]{product=lucid-cloud-accelerator} | Supported providers, filters and update frequency differ |
 | Inventories as sources | [AWS Config]{product=aws-config}, [Azure Resource Graph]{product=azure-resource-graph}, [Google Cloud Asset Inventory]{product=google-cloud-asset-inventory}, [NetBox]{product=netbox} | Coverage, query language and history differ |
+
+: Market examples of diagram generators and inventories (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -518,6 +518,8 @@ matched the accounts.
 | Cloud inventories | Actual resources in all accounts, including manual ones |
 | Site and device inventory | Colocation fabrics, links and store network templates |
 | Flow logs | Main flows and volumes for data path views |
+
+: Sources of the retailer's one infrastructure model
 
 **Decisions.** Views were generated per solution, region and concern. Differences between code and
 inventories went to owners weekly.

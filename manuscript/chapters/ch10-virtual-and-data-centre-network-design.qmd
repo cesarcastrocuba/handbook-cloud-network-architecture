@@ -416,12 +416,12 @@ switch configuration. Validation before deployment. Fabric managers or networks-
 **Why it is needed.** Manual fabric configuration does not survive staff changes. Intent-based
 automation lets small teams run fabrics reliably.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Fabric switch operating systems | [Arista EOS]{product=arista-eos}, [Cisco NX-OS]{product=cisco-nx-os}, [Nokia SR Linux]{product=nokia-sr-linux}, [SONiC]{product=sonic} | EVPN features, automation interfaces and hardware choices differ |
 | Fabric managers | [Arista CloudVision]{product=arista-cloudvision}, [Juniper Apstra]{product=juniper-apstra}, [Nokia Event-Driven Automation]{product=nokia-eda} | Intent model, multi-vendor support and licensing differ |
+
+: Market examples of data-centre fabric software (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -564,6 +564,8 @@ and zone. The first design used routable addresses for pods, from the same /20.
 | Data | /26 | Private endpoints to database and cache; search cluster virtual machines |
 | Pods (first design) | /23 shared with nodes | Routable pod addresses |
 | Pods (final design) | Non-routed /16 per cluster | Pod addresses not advertised |
+
+: The retailer's regional subnet plan
 
 **Decisions.** Entry traffic came through the enterprise's delivery and protection service to the
 regional load balancers. Data subnets accepted traffic only from the application subnets. Routes to

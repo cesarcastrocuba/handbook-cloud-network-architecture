@@ -291,12 +291,12 @@ for very large volumes. Incremental sync before cutover. Archives moved last or 
 **Why it is needed.** Network bandwidth sets the time for bulk transfer. At 1 Gbit/s, 100 TB takes
 more than nine days of full use.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Server migration services | [AWS Application Migration Service]{product=aws-application-migration-service}, [Azure Migrate]{product=azure-migrate}, [Google Cloud Migration Center]{product=google-cloud-migration-center} | Source platforms supported, replication method and assessment features differ |
 | Database migration services | [AWS Database Migration Service]{product=aws-database-migration-service}, [Azure Database Migration Service]{product=azure-database-migration-service}, [Google Cloud Database Migration Service]{product=google-cloud-database-migration-service} | Engines supported, change capture and heterogeneous conversion differ |
+
+: Market examples of server and database migration services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -520,6 +520,8 @@ Handbook*, Chapter 19 (Infrastructure Resilience Strategy)). The nightly calcula
 | Callers | 23 known callers from documents, checked against flow logs |
 | Cutover | Freeze, final sync, checks, name switch, test calculation |
 | Rollback | Reverse replication for seven days |
+
+: The retailer's night cutover of replenishment
 
 **Decisions.** The flow check found three callers missing from the documents. All 26 were updated to
 use the database name.

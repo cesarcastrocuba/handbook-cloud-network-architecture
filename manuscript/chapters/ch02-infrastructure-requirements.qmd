@@ -536,6 +536,8 @@ platform team. Each requirement named its source and its test.
 | Node replacement | Next business day, store keeps selling meanwhile | Platform team | Node failure drill |
 | Store data at rest | Encrypted; keys not stored on the node | Security architecture | Configuration check |
 
+: The retailer's store requirements with their sources and tests
+
 **Decisions.** Till, stock and price services ran locally and synchronized with the cloud.
 Requirements covered degraded paths: the 5G backup link and a failed node. Two of the eleven
 requirements needed design changes after the first tests.

@@ -405,8 +405,6 @@ covers these patterns.
 **Why it is needed.** Retries at four layers multiply. One failed call becomes 81 calls, which turns
 a slowdown into an outage.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Managed load balancers | [Elastic Load Balancing]{product=aws-elastic-load-balancing}, [Azure Load Balancer]{product=azure-load-balancer}, [Azure Application Gateway]{product=azure-application-gateway}, [Cloud Load Balancing]{product=google-cloud-load-balancing} | Layers supported, global or regional scope and integration with web protection differ |
@@ -414,6 +412,8 @@ a slowdown into an outage.
 | DNS steering | [Amazon Route 53]{product=amazon-route-53} routing policies, [Cloud DNS]{product=google-cloud-dns} routing policies | Policy types, health checks and record limits differ |
 | Gateway API implementations | [Envoy Gateway]{product=envoy-gateway}, [Istio]{product=istio}, [NGINX Gateway Fabric]{product=nginx-gateway-fabric}, [Traefik Proxy]{product=traefik} | Supported route types, policies and operating model differ |
 | API gateways | [Amazon API Gateway]{product=amazon-api-gateway}, [Apigee]{product=apigee}, [Azure API Management]{product=azure-api-management}, [Kong Gateway]{product=kong-gateway} | Hosting model, portal, policy language and pricing differ |
+
+: Market examples of load balancing and API entry services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -551,6 +551,8 @@ database, so traffic could move only after the replica in the second region was 
 | Checkout and account writes | Operator command after database promotion | 10 %, 50 %, 100 %, with checks between steps |
 | Partner and mobile APIs | Operator command, same as checkout | Same steps |
 | Store systems | Follow the order platform's address | Through the global address |
+
+: The retailer's traffic failover between regions
 
 **Decisions.** A global anycast balancer replaced the DNS change. One runbook command moved checkout
 weights. The design expected the standby cluster to scale up before the first step, but the

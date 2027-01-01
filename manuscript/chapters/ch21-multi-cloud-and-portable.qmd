@@ -202,12 +202,12 @@ parts. Decisions recorded per solution.
 engine and open table formats. Other services used managed services freely (the *Enterprise Cloud
 Strategy Handbook*, Chapter 18 (Concentration, Exit and Provider Risk)).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure code | [Crossplane]{product=crossplane}, [OpenTofu]{product=opentofu}, [Pulumi]{product=pulumi}, [Terraform]{product=terraform} | Language, state handling, licence and provider coverage differ |
 | Open table formats | [Apache Iceberg]{product=apache-iceberg}, [Delta Lake]{product=delta-lake} | Engine support, governance features and ecosystem differ |
+
+: Market examples of portable infrastructure code and open table formats (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -518,6 +518,8 @@ quarter.
 | Identity | Federation from the enterprise directory; workload identity on the cluster |
 | Network | Private link through the exchange from the colocation hubs (Chapter 11) |
 | Results | Forecasts written back to the primary data platform |
+
+: The forecasting job's design on the second provider
 
 **Decisions.** The job's containers and manifests stayed the same. Storage and identity integrations
 came from provider modules.

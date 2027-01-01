@@ -452,8 +452,8 @@ consumer or source can make in a period.
 **Purpose.** It protects services from overload and abuse and shares capacity fairly.
 
 **What it includes.** Limits per consumer, per address, per API or globally. Algorithms such as
-token buckets or sliding windows. Responses with status 429 (Too Many Requests) and a Retry-After header
-([RFC 9110]{source=rfc-9110}) that tell clients when to retry. Limits enforced at the
+token buckets or sliding windows. Responses with status 429 (Too Many Requests, [RFC 6585]{source=rfc-6585}) and a Retry-After
+header ([RFC 9110]{source=rfc-9110}) that tell clients when to retry. Limits enforced at the
 edge, the API gateway or the service. Shared counters across instances.
 
 **Why it is needed.** Without limits, one client can use all capacity. With limits, a misbehaving
@@ -548,22 +548,23 @@ database, so traffic could move only after the replica in the second region was 
 | :--- | :--- | :--- |
 | Static pages and images | Automatic at the CDN | Immediate |
 | Catalogue reads | Automatic at the global balancer on regional health | Immediate |
-| Checkout and account writes | Operator command after database promotion | 10 %, 50 %, 100 %, with checks between steps |
+| Checkout and account writes | Operator command after database promotion | 10 %, 50 %, 100 %, with checks between steps (added after the first drill) |
 | Partner and mobile APIs | Operator command, same as checkout | Same steps |
 | Store systems | Follow the order platform's address | Through the global address |
 
-: The retailer's traffic failover between regions
+: The retailer's traffic failover between regions, as run after the first drill
 
 **Decisions.** A global anycast balancer replaced the DNS change. One runbook command moved checkout
-weights. The design expected the standby cluster to scale up before the first step, but the
-runbook had no step for it. The CDN ended client TLS and applied
-web protection. The regional balancer re-encrypted to the gateway. The gateway owned routing and
-timeouts. Only the client library retried. Figure 12.6 follows checkout moving between regions and the first drill without scaling.
+weights; the first version moved them all at once. The design expected the standby cluster to scale up before the first step, but the
+runbook had no step for it. The CDN ended client TLS, applied
+web protection and opened new TLS connections to the origin. The global and regional balancers
+worked at layer 4 and passed that TLS through to the gateway, so the gateway was the only layer 7
+component in the region (Section 12.3.4). The gateway owned routing and timeouts. Only the client library retried. Figure 12.6 follows checkout moving between regions and the first drill without scaling.
 
 ![Figure 12.6 — Shifting checkout between regions. Dashed arrows: the first drill without scaling and the fix](../../assets/diagrams/rendered/ch12-shift.png){#fig-12-6 width="100%"}
 
-**Failure scenario.** In the first drill, in month 20, operators moved 100 % of checkout traffic at
-once. The standby cluster had a third of the primary's nodes. Autoscaling added nodes over 12
+**Failure scenario.** In the first drill, in month 20, the runbook command moved 100 % of checkout
+traffic at once. The standby cluster had a third of the primary's nodes. Autoscaling added nodes over 12
 minutes, and checkout returned errors to about a fifth of customers during that time.
 
 **Outcome.** The runbook gained a step that scaled the standby cluster to full size before traffic

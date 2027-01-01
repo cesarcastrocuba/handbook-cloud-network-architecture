@@ -483,9 +483,9 @@ targets and test results. Nothing that duplicates what code or generated views s
 a large set gone stale. The *Solutions Architecture Handbook*, {SA:5} (Architecture
 Documentation), describes documentation for solutions.
 
-**Example.** The retailer's design template listed eight required items for tier 1 solutions. They
-were an overview, the placement, network and resilience views, decision records, runbooks, quality targets
-and test results.
+**Example.** The retailer's design template listed the required items for tier 1 solutions: an
+overview, all six infrastructure views of Chapter 1 (placement, network, traffic, resilience,
+security and cost), decision records, runbooks, quality targets and test results.
 Pipeline checks warned when a design had not been reviewed for a year.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}

@@ -1,5 +1,5 @@
 {
-  "commit": "46a00dfae4696c404a6a942410744494a52d113d",
+  "commit": "41ebdb2eca72f9a63be5d43b811a403d15803b49",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -1520,6 +1520,15 @@
       "title": "RFC 4786: Operation of Anycast Services",
       "url": "https://www.rfc-editor.org/rfc/rfc4786",
       "year": 2006
+    },
+    "rfc-6585": {
+      "citation": "Nottingham, M. and Fielding, R. *RFC 6585: Additional HTTP Status Codes*. IETF, April 2012.",
+      "kind": "standard",
+      "label": "RFC 6585",
+      "reviewed": "2027-01-01",
+      "title": "RFC 6585: Additional HTTP Status Codes",
+      "url": "https://www.rfc-editor.org/rfc/rfc6585",
+      "year": 2012
     },
     "rfc-6598": {
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",

@@ -1,10 +1,10 @@
 type: bands
 title: Isolation and start time between containers and virtual machines
-alt: Containers share a kernel and start fast; sandboxed container runtimes intercept system calls; microVMs give each workload its own kernel with sub-second starts; virtual machines give full isolation with slower starts; WebAssembly starts in milliseconds with capability-based access; the retailer used a sandboxed runtime for an agent that ran generated code.
+alt: Containers share a kernel and start fast; sandboxed container runtimes intercept system calls; microVMs give each workload its own kernel with sub-second starts; WebAssembly, between microVMs and sandboxed containers, starts in milliseconds in a module sandbox with capability-based access; virtual machines give full isolation with slower starts; the retailer used a sandboxed runtime for an agent that ran generated code.
 across: "Untrusted code: agents, plugins, tenants"
 items:
   - {label: Virtual machines, text: "own kernel, slower start"}
   - {label: MicroVMs, text: "own kernel, well under a second"}
+  - {label: WebAssembly, text: "module sandbox, capabilities, milliseconds"}
   - {label: Sandboxed containers, text: "system calls intercepted; agent code", highlight: true}
   - {label: Containers, text: "shared kernel, fast start"}
-  - {label: WebAssembly, text: "capabilities, milliseconds"}

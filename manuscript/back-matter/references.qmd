@@ -51,6 +51,7 @@ Books of the companion series are cited in the text by title, chapter and sectio
   Publication 800-207. National Institute of Standards and Technology, 2020.
 - Kubernetes SIG Network. *Gateway API*. Consulted December 2026.
 - Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.
+- Nottingham, M. and Fielding, R. *RFC 6585: Additional HTTP Status Codes*. IETF, April 2012.
 - Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.
 - Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9111: HTTP Caching*. IETF, June 2022.
 - eBPF.io authors (eBPF community). *What is eBPF?* Consulted January 2027.

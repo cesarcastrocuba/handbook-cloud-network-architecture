@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [class="focal", label="Emissions per\nunit of work"]; u [label="Use less: rightsize,\nscale to zero"]; e [label="Efficient platforms\nand models"]; w [label="Where and when:\nregion, time"]; d [label="Data: fewer copies,\nlifecycle"]; s -> u; s -> e; s -> w; s -> d;
+digraph G {
+ rankdir=LR;
+ u [class="titled", label="Use less\nrightsizing, scale to zero"];
+ d [class="titled", label="Data\nfewer copies, lifecycle rules"];
+ w [class="titled", label="Where and when\ncleaner regions, batch timing"];
+ e [class="titled", label="Efficient platforms\ninstance families, right-sized models"];
+ s [class="focal titled", label="Carbon per order\nreported beside cost per order\nfrom year 2"];
+ u -> s; d -> s; w -> s; e -> s;
 }

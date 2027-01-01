@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; v [class="focal", label="Six infrastructure\nviews"]; p [label="Placement: zones,\nregions, clusters"]; n [label="Network: paths,\nsegments, entries"]; t [label="Traffic: entry,\nbalancing, routing"]; r [label="Resilience:\nfailure, recovery"]; s [label="Security: identity,\nexposure, keys"]; c [label="Cost: drivers,\ncharges"]; v -> p; v -> n; v -> t; v -> r; v -> s; v -> c;
+digraph G {
+ rankdir=LR;
+ v [class="focal titled", label="Order platform design\nsix views, one legend each,\nnames as in code"];
+ p [class="titled", label="Placement\nzones, regions"];
+ n [class="titled", label="Network\npaths, entries"];
+ t [class="titled", label="Traffic\nbalancing, routing"];
+ r [class="titled", label="Resilience\nfailure, recovery"];
+ s [class="titled", label="Security\nidentity, keys"];
+ c [class="titled", label="Cost\ndrivers, volumes"];
+ v -> p; v -> n; v -> t; v -> r; v -> s; v -> c;
 }

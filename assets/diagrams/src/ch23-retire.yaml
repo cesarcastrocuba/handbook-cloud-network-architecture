@@ -1,0 +1,9 @@
+type: steps
+title: Retirement in stages
+alt: Find dependents from flows over at least a month, tell users and partners, make the system read-only or scale it to zero, stop it while keeping backups, then remove resources, records, rules and roles; after the data centre exit about 1,300 items were removed, about 30 % resold and 10 % kept as spares.
+items:
+  - {label: Find dependents, text: "flows over a month or more"}
+  - {label: Tell users, text: "weeks in advance"}
+  - {label: Read-only, text: "or scaled to zero", highlight: true}
+  - {label: Stop, text: "backups kept"}
+  - {label: Remove, text: "records, rules, roles, tags"}

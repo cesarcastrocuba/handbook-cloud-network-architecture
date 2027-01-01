@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Context and\nconstraints"]; o [label="Options\nconsidered"]; d [class="focal", label="Decision"]; q [label="Consequences\nand review date"]; c -> o; o -> d; d -> q;
+digraph G {
+ rankdir=LR;
+ r [class="titled", label="Repository of the design\nrecords beside the code,\nreviewed with each change"];
+ a [class="focal titled", label="Order platform records\n31 at the start,\n58 by year 3"];
+ s [class="titled", label="9 superseded\nold infrastructure checked\nfor pending migrations"];
+ e [class="titled", label="Exceptions\nowner and end date,\nreview at expiry"];
+ r -> a; a -> s; a -> e;
 }

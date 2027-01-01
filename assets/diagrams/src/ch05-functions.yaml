@@ -1,0 +1,8 @@
+type: steps
+title: Serverless functions
+alt: Events such as requests, messages, uploads and schedules trigger short, stateless functions that the provider scales and bills per use, with limits on duration, memory and concurrency; the retailer's order notifications handled about 120,000 messages a day for a few euros a day.
+items:
+  - {label: Event, text: "order event, upload, schedule"}
+  - {label: Function, text: "short, stateless; scales to zero", highlight: true}
+  - {label: State, text: "in managed stores and queues"}
+  - {label: Cost per use, text: "120,000 messages a day, a few euros"}

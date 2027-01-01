@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Provider reference\narchitectures"]; i [label="Industry and\ncommunity patterns"]; e [class="focal", label="Enterprise reference\ndesigns"]; s [label="Solution designs\nwith recorded\ndifferences"]; p -> e; i -> e; e -> s;
+digraph G {
+ rankdir=TB;
+ p [label="Provider reference\narchitectures"];
+ i [label="Industry and\ncommunity patterns"];
+ e [class="focal titled", label="Enterprise reference designs\nweb service, event-driven integration,\nbatch data pipeline, store edge"];
+ s [class="titled", label="Solution designs\ndifferences recorded;\n70 % start from one by year 3"];
+ p -> e; i -> e; e -> s; s -> e [style=dashed, label="feedback"];
 }

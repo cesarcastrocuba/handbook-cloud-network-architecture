@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Container image\nfrom a pipeline"]; s [label="Serverless\ncontainers:\nscale to zero"]; m [class="focal", label="Managed container\nservice: tasks\nand services"]; k [label="Managed Kubernetes:\nfull orchestration\n(Chapter 6)"]; i -> s; i -> m; i -> k;
+digraph G {
+ rankdir=LR;
+ i [class="titled", label="Container image\nstandard base images,\nscanned in a registry"];
+ s [class="titled", label="Serverless containers\nscale to zero; 9 small web\nservices, about a third the cost"];
+ m [class="titled", label="Managed container service\ntasks and services;\nfewer extension points"];
+ k [class="focal titled", label="Managed Kubernetes\nfull orchestration;\n12 components in wave 3"];
+ i -> s; i -> m; i -> k;
 }

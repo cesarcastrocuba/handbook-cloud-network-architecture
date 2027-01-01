@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Containers:\nshared kernel,\nfast start"]; s [label="Sandboxed\ncontainers:\nuser-space kernel"]; m [class="focal", label="MicroVMs:\nown kernel,\nfast start"]; v [label="Virtual machines:\nown kernel,\nslower start"]; w [label="WebAssembly:\nlanguage sandbox,\nfastest start"]; c -> s; s -> m; m -> v; w -> c [style=dashed];
-}

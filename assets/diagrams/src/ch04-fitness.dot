@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Design rule from\na decision or review"]; m [label="Measure from\naccounts, code,\nmonitoring"]; t [class="focal", label="Fitness function:\nthreshold and owner"]; p [label="Pipeline check\n(block)"]; d [label="Daily report\n(warn)"]; r -> m; m -> t; t -> p; t -> d;
+digraph G {
+ rankdir=LR;
+ r [class="titled", label="Design rule\nfrom a decision\nor a review finding"];
+ t [class="focal titled", label="Fitness function\nmeasurement, threshold,\nowner; 41 by year 2"];
+ b [class="titled", label="Block: 8\nchange cannot proceed"];
+ w [class="titled", label="Warn: 19\nowner notified"];
+ p [class="titled", label="Report: 14\nweekly report"];
+ r -> t; t -> b; t -> w; t -> p;
 }

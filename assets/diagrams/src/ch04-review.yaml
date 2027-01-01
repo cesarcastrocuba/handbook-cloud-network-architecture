@@ -1,0 +1,8 @@
+type: steps
+title: A well-architected review from scope to owned findings
+alt: Scope and quality targets, evidence from views, records, costs and tests, a facilitated workshop with questions by pillar, and findings rated by risk with owners and due dates; the retailer reviewed its 23 important-service applications yearly, each in a half-day workshop with about four hours of preparation.
+items:
+  - {label: Scope and targets, text: "components, places, quality targets"}
+  - {label: Evidence, text: "views, records, costs, tests"}
+  - {label: Workshop, text: "half a day, outside facilitator", highlight: true}
+  - {label: Rated findings, text: "owners and due dates"}

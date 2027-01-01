@@ -181,8 +181,7 @@ tills, scanners, printers and cameras.
 
 **Purpose.** They connect the edge platform to the work done in the site.
 
-**What it includes.** Local network segments for devices (the *Security Architecture Handbook*,
-Chapter 18 (Operational Technology, Stores and IoT) ({SEC:18})). Protocols the devices use. Drivers
+**What it includes.** Local network segments for devices (the *Security Architecture Handbook*, {SEC:18} (Operational Technology, Stores and IoT)). Protocols the devices use. Drivers
 or gateways for older devices. Addressing by name rather than fixed addresses. Device identity and
 certificates.
 
@@ -591,9 +590,9 @@ longer than the design limit by rule.
 
 ## 9.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   edge in solution infrastructure.
-- *Security Architecture Handbook*, Chapter 18 (Operational Technology, Stores and IoT) ({SEC:18}):
+- *Security Architecture Handbook*, {SEC:18} (Operational Technology, Stores and IoT):
   securing stores and devices.
-- *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}): synchronization and
+- *Data Architecture Handbook*, {DA:10} (Distributed Data Systems): synchronization and
   conflicts.

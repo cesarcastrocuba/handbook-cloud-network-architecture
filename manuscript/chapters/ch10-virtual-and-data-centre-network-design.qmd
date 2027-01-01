@@ -71,8 +71,7 @@ resources and subnets inside a virtual network.
 
 **What it includes.** Rules by subnet, by resource group or by tag. Default deny for inbound
 traffic. Rules referencing groups rather than addresses. Logs of allowed and denied flows. Rules
-managed as code. The *Security Architecture Handbook*, Chapter 11 (Network Security Architecture)
-({SEC:11}), covers network security design.
+managed as code. The *Security Architecture Handbook*, {SEC:11} (Network Security Architecture), covers network security design.
 
 **Why it is needed.** Rules written with addresses break when resources move. Rules written with
 groups or tags follow the resources.
@@ -616,7 +615,7 @@ ranges became the default for all IPv4 clusters.
 
 ## 10.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): zones,
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): zones,
   segmentation and network controls.
 - [RFC 1918]{source=rfc-1918}: address allocation for private internets.
 - [RFC 7348]{source=rfc-7348}: VXLAN.

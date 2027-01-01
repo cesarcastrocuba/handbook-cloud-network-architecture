@@ -596,9 +596,9 @@ upgrades a year. The shared model needed about a tenth of the upgrade work of a 
 
 ## 6.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 17 (Platform Architecture) ({SA:17}): platforms as
+- *Solutions Architecture Handbook*, {SA:17} (Platform Architecture): platforms as
   products for delivery teams.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}): securing
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security): securing
   clusters and workloads.
 - [Kubernetes documentation]{source=kubernetes-documentation}: components, tenancy and policies.
 - [CNCF Platforms White Paper]{source=ctad-2023-cncf-platforms-white}: internal platforms and their

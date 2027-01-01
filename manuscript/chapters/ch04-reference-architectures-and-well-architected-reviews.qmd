@@ -511,7 +511,7 @@ Decide how to handle high-risk findings that compete with feature work.
 
 **Context and constraints.** In month 19 the retailer reviewed its checkout platform, part of the
 order platform built in year 1 (Chapter 1). Checkout handled about 38,000 orders a day and 190,000
-on Black Friday (the *Data Architecture Handbook*, Chapter 3 (Choosing Data Stores) ({DA:3})). It
+on Black Friday (the *Data Architecture Handbook*, {DA:3} (Choosing Data Stores)). It
 supported online ordering, with a 4-hour impact tolerance.
 
 **Approach.** A peer architect from the data platform facilitated. The review used the primary
@@ -579,7 +579,7 @@ standby cluster cut checkout's recovery capacity cost by about half. The review 
 
 ## 4.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 6 (Architecture Evaluation) ({SA:6}): methods for
+- *Solutions Architecture Handbook*, {SA:6} (Architecture Evaluation): methods for
   evaluating designs.
 - [AWS Well-Architected Framework]{source=aws-well-architected-framework}: pillars, questions and
   lenses.

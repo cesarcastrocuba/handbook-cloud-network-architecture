@@ -487,8 +487,7 @@ in a period, used to balance reliability and change.
 **What it includes.** Budget derived from the target. Tracking of spent budget from incidents and
 degradations. Rules when the budget is spent, such as slowing releases. Reviews of large spends.
 
-**Why it is needed.** Error budgets connect availability targets to daily decisions. The *Solutions
-Architecture Handbook*, Chapter 14 (Observability, Reliability and SRE) ({SA:14}), describes them in
+**Why it is needed.** Error budgets connect availability targets to daily decisions. The *Solutions Architecture Handbook*, {SA:14} (Observability, Reliability and SRE), describes them in
 operations.
 
 **Example.** The checkout path's serial estimate was about 99.83 %, below its 99.9 % target. A
@@ -576,9 +575,9 @@ fixed. In the year 3 zone incident, the order platform carried on without custom
 
 ## 15.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 14 (Observability, Reliability and SRE) ({SA:14}):
+- *Solutions Architecture Handbook*, {SA:14} (Observability, Reliability and SRE):
   reliability targets and error budgets.
-- *Security Architecture Handbook*, Chapter 21 (Cyber Resilience Architecture) ({SEC:21}):
+- *Security Architecture Handbook*, {SEC:21} (Cyber Resilience Architecture):
   resilience against attacks.
 - [Release It!]{source=nygard-2018-release-it-design}: stability patterns.
 - [Chaos Engineering]{source=rosenthal-2020-chaos-engineering-system}: failure testing in practice.

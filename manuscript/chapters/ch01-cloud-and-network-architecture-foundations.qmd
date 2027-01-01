@@ -104,7 +104,7 @@ architect and the solution, security and data architects.
 **What it includes.** The solution architect owns the application structure and integration. The
 security architect owns threat models and control choices. The data architect owns data models,
 stores and data flows. The cloud and network architect owns where and how they run and connect. The
-*Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}),
+*Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture),
 shows the solution architect's view.
 
 **Why it is needed.** In small teams one person holds several of these roles. The split still helps,
@@ -536,8 +536,8 @@ Decide how much prototyping a solution design should include.
 **Context and constraints.** In year 1 the retailer replaced its online order service with a new
 order platform. The old service ran on virtual machines in the primary cloud. Online ordering was an
 important business service with an impact tolerance of 4 hours. The order database needed a recovery
-point of 5 minutes and a recovery time of 1 hour. The *Data Architecture Handbook*, Chapter 18
-(Backup, Restore and Disaster Recovery) ({DA:18}), sets these targets. The strategy set two EU
+point of 5 minutes and a recovery time of 1 hour. The *Data Architecture Handbook*, {DA:18}
+(Backup, Restore and Disaster Recovery), sets these targets. The strategy set two EU
 regions of the primary provider, a landing zone and an enterprise network with hubs in colocation.
 
 **Approach.** A cloud and network architect owned the infrastructure design. The design followed the
@@ -607,9 +607,9 @@ became the model for the other three solution designs.
 
 ## 1.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   infrastructure in the solution architect's view.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): the
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): the
   enterprise choices that solution designs apply.
 - [Michael Nygard]{source=nygard-2011-documenting-architecture-decisions}, "Documenting Architecture
   Decisions": the short decision record.

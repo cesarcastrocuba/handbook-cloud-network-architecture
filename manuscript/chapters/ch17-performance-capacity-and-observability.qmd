@@ -474,8 +474,7 @@ teams.
 **Purpose.** Telemetry contains sensitive data and is evidence in incidents.
 
 **What it includes.** Redaction of personal data and secrets. Access controls per data type.
-Integrity of audit logs. Forwarding to security monitoring. The *Detection and Incident Response
-Handbook*, Chapter 5 (Security Telemetry Architecture) ({DIR:5}), describes security telemetry.
+Integrity of audit logs. Forwarding to security monitoring. The *Detection and Incident Response Handbook*, {DIR:5} (Security Telemetry Architecture), describes security telemetry.
 
 **Why it is needed.** Logs often contain tokens, addresses and customer data. Redaction at the
 pipeline protects every store downstream.
@@ -577,11 +576,11 @@ test.
 
 ## 17.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 14 (Observability, Reliability and SRE) ({SA:14}):
+- *Solutions Architecture Handbook*, {SA:14} (Observability, Reliability and SRE):
   observability and reliability in solution designs.
-- *Software Architecture Handbook*, Chapter 19 (Performance and Concurrency by Design) ({SW:19}):
+- *Software Architecture Handbook*, {SW:19} (Performance and Concurrency by Design):
   performance inside the code.
-- *Detection and Incident Response Handbook*, Chapter 5 (Security Telemetry Architecture) ({DIR:5}):
+- *Detection and Incident Response Handbook*, {DIR:5} (Security Telemetry Architecture):
   security telemetry.
 - [OpenTelemetry]{source=opentelemetry-specification} specification: instrumentation and collection
   standards.

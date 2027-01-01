@@ -189,7 +189,7 @@ reach and do.
 
 **What it includes.** Non-root users and read-only file systems. Minimal base images, rebuilt often.
 Limits on system calls and capabilities. Network policies. Workload identities instead of stored
-keys. The *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}),
+keys. The *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security),
 covers controls.
 
 **Why it is needed.** Default container settings are permissive. Hardened defaults belong in the
@@ -605,9 +605,9 @@ dates.
 
 ## 5.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   compute choices in solution design.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}): security
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security): security
   of compute platforms.
-- *Solutions Architecture Handbook*, Chapter 17 (Platform Architecture) ({SA:17}): platforms that
+- *Solutions Architecture Handbook*, {SA:17} (Platform Architecture): platforms that
   offer compute to teams.

@@ -574,10 +574,10 @@ strict mode by month 24, without a release freeze. Two exceptions remained and c
 
 ## 14.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}):
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture):
   segmentation and east-west controls.
-- *Security Architecture Handbook*, Chapter 10 (Zero Trust Architecture in Depth) ({SEC:10}):
+- *Security Architecture Handbook*, {SEC:10} (Zero Trust Architecture in Depth):
   identity-based trust.
-- *Software Architecture Handbook*, Chapter 15 (Distributed Workflows and Resilience) ({SW:15}):
+- *Software Architecture Handbook*, {SW:15} (Distributed Workflows and Resilience):
   resilient calls between services.
 - [NIST SP 800-204A]{source=nist-sp-800-204a}: secure microservices with a service mesh.

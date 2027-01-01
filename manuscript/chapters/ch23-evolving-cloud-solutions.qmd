@@ -577,9 +577,9 @@ tested and corrected in year 2, and proved under load and failure in year 3.
 
 ## 23.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 18 (Architecture Evolution and Economics) ({SA:18}):
+- *Solutions Architecture Handbook*, {SA:18} (Architecture Evolution and Economics):
   evolving solutions over time.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): the
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): the
   enterprise view of the cloud estate.
 - [ISO/IEC 21031:2024]{source=iso-iec-21031}: software carbon intensity.
 - [GHG Protocol]{source=ghg-protocol-corporate-standard}: greenhouse gas accounting.

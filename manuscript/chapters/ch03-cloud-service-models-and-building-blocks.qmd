@@ -584,9 +584,9 @@ seasons.
 
 ## 3.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   service models in solution design.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): enterprise
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): enterprise
   choices on providers and platforms.
 - [NIST SP 800-145]{source=nist-sp-800-145}: the service and deployment models.
 - [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1}: cloud computing vocabulary.

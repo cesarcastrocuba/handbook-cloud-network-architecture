@@ -308,8 +308,8 @@ systems are rebuilt.
 taking. Priority lists for which services return first. Decisions approved by the board.
 
 **Why it is needed.** Recovery from attack takes about a day even with good preparation. Bridges
-decide whether the business survives that day. The *Security Architecture Handbook*, Chapter 21
-(Cyber Resilience Architecture) ({SEC:21}), describes vaults and clean rooms.
+decide whether the business survives that day. The *Security Architecture Handbook*, {SEC:21}
+(Cyber Resilience Architecture), describes vaults and clean rooms.
 
 **Example.** The retailer's recovery vault ran in a separate cloud organization with immutable
 copies kept for 35 days. Production credentials had no rights in the vault.
@@ -522,8 +522,7 @@ Decide how often a tier 1 solution tests regional failover.
 **Context and constraints.** In year 3 the security team ran a rebuild exercise for the order
 platform. The scenario assumed that an attacker held administrator rights in the production
 organization. Replicas and production backups could not be trusted. The objective was a working
-order platform within 24 hours, built only from the vault (the *Security Architecture Handbook*,
-Chapter 21 (Cyber Resilience Architecture) ({SEC:21})).
+order platform within 24 hours, built only from the vault (the *Security Architecture Handbook*, {SEC:21} (Cyber Resilience Architecture)).
 
 **Approach.** The architect listed what the rebuild needed and where each item came from.
 
@@ -585,11 +584,11 @@ the rebuild time and two tolerances: the stores' two hours offline and online or
 
 ## 16.8 Further Reading
 
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}): data
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery): data
   recovery in depth.
-- *Security Architecture Handbook*, Chapter 21 (Cyber Resilience Architecture) ({SEC:21}): vaults,
+- *Security Architecture Handbook*, {SEC:21} (Cyber Resilience Architecture): vaults,
   clean rooms and recovery from attack.
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   recovery in solution designs.
 - [ISO 22301]{source=iso-22301}: business continuity management systems.
 - [NIST SP 800-34 Rev. 1]{source=nist-sp-800-34r1}: contingency planning for information systems.

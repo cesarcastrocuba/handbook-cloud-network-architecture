@@ -379,8 +379,7 @@ Interconnect capacity for replication and split traffic. Firewall rules for both
 between components that are temporarily apart.
 
 **Why it is needed.** During a migration, chatty components may sit in different places. Latency
-between them can break batch windows, as the retailer's first wave showed (the *Enterprise
-Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14})).
+between them can break batch windows, as the retailer's first wave showed (the *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy)).
 
 ### 20.4.5 Retiring the Old Location
 
@@ -571,9 +570,9 @@ attempt, a week later, finished in 2 hours 40 minutes. The calculation ran at 03
 
 ## 20.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): migration
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): migration
   waves at enterprise level.
-- *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}): replication and
+- *Data Architecture Handbook*, {DA:10} (Distributed Data Systems): replication and
   data movement.
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   migration in solution designs.

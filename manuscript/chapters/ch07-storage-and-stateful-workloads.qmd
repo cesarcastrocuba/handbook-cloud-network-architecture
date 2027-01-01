@@ -148,8 +148,8 @@ including patching, backups, replication and failover.
 
 **What it includes.** Relational, key-value, document, search and other engines. Automated backups
 and point-in-time restore. Standby replicas in another zone. Read replicas and cross-region
-replicas. Limits on versions, extensions and settings. The *Data Architecture Handbook*, Chapter 3
-(Choosing Data Stores) ({DA:3}), covers engine choice.
+replicas. Limits on versions, extensions and settings. The *Data Architecture Handbook*, {DA:3}
+(Choosing Data Stores), covers engine choice.
 
 **Why it is needed.** Managed databases are the default for new solutions. Their limits on
 extensions and tuning are the main reasons to look elsewhere.
@@ -594,10 +594,10 @@ updates continued within 15 minutes throughout.
 
 ## 7.8 Further Reading
 
-- *Data Architecture Handbook*, Chapter 4 (Storage Architecture) ({DA:4}): storage types and tiers.
-- *Data Architecture Handbook*, Chapter 3 (Choosing Data Stores) ({DA:3}): choosing engines by
+- *Data Architecture Handbook*, {DA:4} (Storage Architecture): storage types and tiers.
+- *Data Architecture Handbook*, {DA:3} (Choosing Data Stores): choosing engines by
   access pattern.
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}): backup
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery): backup
   and recovery of data stores.
-- *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}): replication and
+- *Data Architecture Handbook*, {DA:10} (Distributed Data Systems): replication and
   consistency.

@@ -90,8 +90,7 @@ who may reach it.
 
 **What it includes.** Data classification of the solution's stores. Which endpoints may be public.
 Encryption in transit and at rest, and who holds the keys. Identity requirements for people and
-workloads. Logging and retention needs. Requirements from the security architecture (the *Security
-Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12})).
+workloads. Logging and retention needs. Requirements from the security architecture (the *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture)).
 
 **Why it is needed.** Security requirements stated as "secure" lead to arguments at review. Stated
 as "no public endpoints except the web entry point" they become design rules and tests.
@@ -584,10 +583,10 @@ rollout wave. The monthly WAN-off test in pilot stores became part of operations
 
 ## 2.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 1 (Architecture Requirements) ({SA:1}): quality
+- *Solutions Architecture Handbook*, {SA:1} (Architecture Requirements): quality
   attributes and requirements for whole solutions.
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}):
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery):
   recovery objectives for data stores.
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): security
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture): security
   requirements for cloud designs.
 - [ISO/IEC 25010:2023]{source=iso-iec-25010}: the product quality model and its characteristics.

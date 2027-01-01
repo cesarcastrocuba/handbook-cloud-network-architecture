@@ -565,9 +565,9 @@ view, and a fitness function warned on new storage traffic through NAT.
 
 ## 18.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): cloud
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): cloud
   economics at enterprise level.
-- *Solutions Architecture Handbook*, Chapter 18 (Architecture Evolution and Economics) ({SA:18}):
+- *Solutions Architecture Handbook*, {SA:18} (Architecture Evolution and Economics):
   economics in solution decisions.
 - [Cloud FinOps]{source=storment-2023-cloud-finops}: cloud financial management practice.
 - [FinOps Framework]{source=finops-framework}: capabilities and practices of FinOps.

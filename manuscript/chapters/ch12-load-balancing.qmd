@@ -399,7 +399,7 @@ waits and whether it tries again.
 
 **What it includes.** Timeouts that decrease from the outside in. Retries only at one layer and only
 for safe operations. Budgets for total retries. Idempotency keys for operations that write. The
-*Software Architecture Handbook*, Chapter 15 (Distributed Workflows and Resilience) ({SW:15}),
+*Software Architecture Handbook*, {SW:15} (Distributed Workflows and Resilience),
 covers these patterns.
 
 **Why it is needed.** Retries at four layers multiply. One failed call becomes 81 calls, which turns
@@ -509,8 +509,8 @@ credentials, hoard stock or overload services.
 
 **What it includes.** Bot management at the edge. Limits on login and checkout attempts. Challenges
 for suspicious clients. Separate limits for known good bots and partners. Monitoring of traffic
-patterns. Controls are described in the *Security Architecture Handbook*, Chapter 11 (Network
-Security Architecture) ({SEC:11}).
+patterns. Controls are described in the *Security Architecture Handbook*, {SEC:11} (Network
+Security Architecture).
 
 **Why it is needed.** During promotions, bots can be a large share of traffic. Capacity bought for
 customers ends up serving scripts.
@@ -605,11 +605,11 @@ database promotion and the decision took most of the time (Chapter 16).
 
 ## 12.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   traffic management in solution designs.
-- *Software Architecture Handbook*, Chapter 15 (Distributed Workflows and Resilience) ({SW:15}):
+- *Software Architecture Handbook*, {SW:15} (Distributed Workflows and Resilience):
   timeouts, retries and idempotency.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): edge
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): edge
   protection and bot controls.
 - [Kubernetes Gateway API]{source=kubernetes-gateway-api}: the specification and its
   implementations.

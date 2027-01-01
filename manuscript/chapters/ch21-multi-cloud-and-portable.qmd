@@ -365,8 +365,7 @@ can read.
 **What it includes.** Open file formats for analytics. Open table formats with schemas and history.
 Standard exports for databases. Catalogues that describe data across providers.
 
-**Why it is needed.** Data in open formats can be copied and read anywhere. The *Data Architecture
-Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}), describes the formats.
+**Why it is needed.** Data in open formats can be copied and read anywhere. The *Data Architecture Handbook*, {DA:10} (Distributed Data Systems), describes the formats.
 
 ### 21.4.4 Data Exit Evidence
 
@@ -569,10 +568,10 @@ became the exit plan's evidence for analytics, repeated every year.
 
 ## 21.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}):
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy):
   multi-cloud at enterprise level.
-- *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}): data across
+- *Data Architecture Handbook*, {DA:10} (Distributed Data Systems): data across
   locations and formats.
-- *Solutions Architecture Handbook*, Chapter 18 (Architecture Evolution and Economics) ({SA:18}):
+- *Solutions Architecture Handbook*, {SA:18} (Architecture Evolution and Economics):
   economics of architecture choices.
 - [ISO/IEC 19941-1:2026]{source=iso-iec-19941-1}: cloud interoperability and portability.

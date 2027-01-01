@@ -43,8 +43,7 @@ and tools.
 
 **What it includes.** Federation from the enterprise directory. Strong authentication with
 phishing-resistant methods. No local users in cloud accounts. Groups per role and solution. Joiner,
-mover and leaver processes. The *Security Architecture Handbook*, Chapter 6 (Identity Architecture)
-({SEC:6}), describes the enterprise design.
+mover and leaver processes. The *Security Architecture Handbook*, {SEC:6} (Identity Architecture), describes the enterprise design.
 
 **Why it is needed.** Local cloud users outlive the people who created them. Federation removes
 access when someone leaves the enterprise.
@@ -184,8 +183,8 @@ request and approval.
 production. Time limits of hours. Logs and session recording. Automatic removal.
 
 **Why it is needed.** Standing administrator rights are the main prize for attackers. Elevation on
-request leaves nothing to steal most of the time. The *Security Architecture Handbook*, Chapter 7
-(Authorization and Access Governance) ({SEC:7}), describes the controls.
+request leaves nothing to steal most of the time. The *Security Architecture Handbook*, {SEC:7}
+(Authorization and Access Governance), describes the controls.
 
 ### 19.2.5 Reviewing Permissions
 
@@ -309,8 +308,8 @@ sensitive subnets. Kubernetes audit events. Posture findings for misconfigured r
 to a separate security account, with retention set by policy.
 
 **Why it is needed.** Logs kept in the account they describe can be deleted by an attacker who
-controls it. The *Detection and Incident Response Handbook*, Chapter 5 (Security Telemetry
-Architecture) ({DIR:5}), describes how detection uses them.
+controls it. The *Detection and Incident Response Handbook*, {DIR:5} (Security Telemetry
+Architecture), describes how detection uses them.
 
 **Example.** The order platform's accounts sent audit logs, hub flow logs and cluster audit events
 to the security account. The detection team kept them for one year.
@@ -327,7 +326,7 @@ Admission policies that check registry and signature. Scans of base images. Exce
 dates.
 
 **Why it is needed.** A cluster that runs any image trusts every registry on the internet. The
-*Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}), covers the
+*Security Architecture Handbook*, {SEC:13} (Platform and Workload Security), covers the
 controls in depth.
 
 **Example.** From year 2, production clusters admitted only signed images. After the month 27
@@ -523,8 +522,7 @@ reasoning summary and its result.
 
 **What it includes.** Logs that link actions to agent identity and triggering alert or request.
 Summaries of the agent's reasoning. Results and rollbacks. Regular reviews of agent actions. Alerts
-on denied actions. The *AI Systems Architecture Handbook*, Chapter 10 (Agent Architecture Patterns)
-({AIS:10}), describes agent designs.
+on denied actions. The *AI Systems Architecture Handbook*, {AIS:10} (Agent Architecture Patterns), describes agent designs.
 
 **Why it is needed.** When an agent's action causes a problem, the log is the only way to understand
 why. Denied actions are signals of a mandate that is too wide or a prompt that went wrong.
@@ -614,10 +612,10 @@ approved about one action per night.
 
 ## 19.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 6 (Identity Architecture) ({SEC:6}): enterprise identity
+- *Security Architecture Handbook*, {SEC:6} (Identity Architecture): enterprise identity
   design.
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): cloud
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture): cloud
   security controls.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}): platform
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security): platform
   and workload protection.
 - [NIST SP 800-57 Part 1]{source=nist-sp-800-57p1}: key management recommendations.

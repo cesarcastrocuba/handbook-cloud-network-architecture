@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [class="focal", label="Cost: engineering,\nfeatures given up,\noperations"]; r [label="Risk reduced:\nexit, concentration,\nsovereignty"]; d [label="Decision per\nsolution and layer"]; c -> d; r -> d;
+digraph G {
+ rankdir=TB; newrank=true;
+ c [class="titled", label="Cost of portability\nengineering, features given up,\nsecond landing zone"];
+ r [class="titled", label="Risk reduced\nexit, provider failure,\nregulation"];
+ d [class="focal titled", label="Decision per service\napplied to the critical paths of\nsix important business services"];
+ c -> d; r -> d;
+ {rank=same; c; r}
 }

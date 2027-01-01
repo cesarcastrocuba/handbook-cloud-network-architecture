@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- rankdir=TB; k [class="focal", label="Kubernetes API:\nworkloads, services,\nroutes, policies"]; p [label="Portable: manifests,\npipelines, skills"]; n [label="Provider-specific:\nstorage, balancers,\nidentity, networks"]; k -> p; k -> n;
+digraph G {
+ rankdir=TB;
+ k [class="focal titled", label="Kubernetes API\none GitOps repository and one set\nof policies for both providers"];
+ p [class="titled", label="Portable\nmanifests, pipelines, routes,\nnetwork policies, skills"];
+ n [class="titled", label="Provider-specific\nstorage, balancers, identity,\nnetwork plugins, managed services"];
+ k -> p; k -> n;
 }

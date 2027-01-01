@@ -1,0 +1,9 @@
+type: bands
+title: Migration patterns from least to most change
+alt: Rehost moves the same system to new infrastructure, replatform adopts managed services with small changes, refactor changes the architecture, and replace moves to SaaS or retires; combinations are common, such as the replenishment group, whose database was replatformed while its calculation servers were rehosted in wave 3.
+across: "Patterns combine within one group"
+items:
+  - {label: Replace or retire, text: "SaaS; data migrated or archived"}
+  - {label: Refactor, text: "new architecture, incremental"}
+  - {label: Replatform, text: "managed engines, containers", highlight: true}
+  - {label: Rehost, text: "same operating system and middleware"}

@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Change data\ncapture"]; c [class="focal", label="Night cutover:\nname switch,\ntest calculation"]; x [label="First attempt: two\nwarehouse jobs write\nto old database"]; f [label="Fix: old database\nread-only at switch;\nsecond attempt"]; r -> c; c -> x [style=dashed]; x -> f [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ r [class="titled", label="Change data capture\n23 documented callers + 3 from flows;\ntwo rehearsals"];
+ c [class="focal titled", label="Night cutover\nname switch, test calculation"];
+ x [class="titled", label="01:20 missing stock movements\ntwo warehouse jobs used the old\naddress and wrote to the old database"];
+ b [class="titled", label="Rollback at 01:50\nbefore the point of no return"];
+ f [class="titled", label="Fix\nold database read-only at the switch;\ncallers split by host"];
+ s [class="titled", label="A week later\n2 hours 40 minutes;\ncalculation at 03:30"];
+ r -> c; c -> x [style=dashed]; x -> b [style=dashed]; b -> f [style=dashed]; f -> s;
+ {rank=same; c; x}
 }

@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Daily exports in\nopen table format"]; j [class="focal", label="Forecast job on\nsecond provider"]; f [label="Forecasts back to\nprimary platform"]; x [label="First run read\n6 TB of extra\nevents from primary"]; g [label="Fix: features\nbuilt in primary,\nabout 200 GB"]; e -> j; j -> f; x -> g [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ e [class="titled", label="Daily exports\nopen table format"];
+ j [class="focal titled", label="Forecast job, second provider\nsame containers and manifests;\nprivate link through the exchange"];
+ f [class="titled", label="Forecasts\nback to the primary platform"];
+ x [class="titled", label="First run: 14 hours\nread 6 TB of clickstream\nfrom the primary provider"];
+ g [class="titled", label="Fix\nfeatures built in the primary,\nabout 200 GB a week;\nfour and a half hours"];
+ e -> j; j -> f; j -> x [style=dashed]; x -> g [style=dashed];
+ {rank=same; f; x}
 }

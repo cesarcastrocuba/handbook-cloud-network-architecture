@@ -30,7 +30,7 @@ narrower permissions than people, through designed actions, with approvals for c
 ## 19.1 Identities of People and Workloads {#sec-identities}
 
 Every action in a cloud account is taken by an identity. This section describes the kinds of
-identity a solution design must cover. Figure 19.1 illustrates this section.
+identity a solution design must cover. Figure 19.1 shows people, workloads and agents, each from a trusted source.
 
 ![Figure 19.1 — Identities in a solution: people, workloads and agents, each from a trusted source](../../assets/diagrams/rendered/ch19-identities.png){#fig-19-1 width="100%"}
 
@@ -126,8 +126,7 @@ Decide how a cluster workload accesses a managed database.
 
 ## 19.2 Roles and Least Privilege in Solutions {#sec-least-privilege}
 
-Identities need permissions. This section describes how to grant only what is needed. Figure 19.2
-illustrates this section.
+Identities need permissions. This section describes how to grant only what is needed. Figure 19.2 shows roles per task, boundaries above them and elevation when needed.
 
 ![Figure 19.2 — Least privilege: roles per task, boundaries above, elevation when needed](../../assets/diagrams/rendered/ch19-roles.png){#fig-19-2 width="100%"}
 
@@ -224,7 +223,7 @@ Decide how engineers get production write access.
 ## 19.3 Private by Default {#sec-private-by-default}
 
 Exposure is a choice. This section describes how designs keep services private unless they must be
-public. Figure 19.3 illustrates this section.
+public. Figure 19.3 shows one designed entry and everything else private.
 
 ![Figure 19.3 — Private by default: one designed entry, everything else private](../../assets/diagrams/rendered/ch19-private.png){#fig-19-3 width="100%"}
 
@@ -352,7 +351,7 @@ Decide how an administrative interface is reached.
 ## 19.4 Encryption and Keys in Infrastructure {#sec-encryption-and-keys}
 
 Encryption is standard in the cloud; key management is where designs differ. This section describes
-the choices. Figure 19.4 illustrates this section.
+the choices. Figure 19.4 shows data keys encrypted by master keys held in a key service.
 
 ![Figure 19.4 — Envelope encryption: data keys encrypted by master keys in a key service](../../assets/diagrams/rendered/ch19-keys.png){#fig-19-4 width="100%"}
 
@@ -455,7 +454,7 @@ Decide who holds the master keys for tier 1 data.
 ## 19.5 Permissions of Agents that Touch Cloud Accounts {#sec-agent-permissions}
 
 AI agents increasingly diagnose and change infrastructure. This section describes how to give them
-permissions safely. Figure 19.5 illustrates this section.
+permissions safely. Figure 19.5 lets agents read widely, act through designed actions and ask approval for what matters.
 
 ![Figure 19.5 — Agent permissions: read widely, act through designed actions, approve what matters](../../assets/diagrams/rendered/ch19-agentperm.png){#fig-19-5 width="100%"}
 
@@ -569,7 +568,7 @@ human decision.
 : The retailer's layered access design for the agent
 
 **Decisions.** The agent had no direct write permissions in any account. The actions service ran
-with the narrow permissions each action needed. Figure 19.6 illustrates the example.
+with the narrow permissions each action needed. Figure 19.6 shows the platform agents' permissions and the inherited one found in staging.
 
 ![Figure 19.6 — Least privilege for platform agents. Dashed arrows: the inherited permission found in staging and its fix](../../assets/diagrams/rendered/ch19-agentcase.png){#fig-19-6 width="100%"}
 

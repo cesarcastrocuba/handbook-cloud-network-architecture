@@ -30,7 +30,7 @@ Rate limits protect each layer from the one in front of it.
 ## 12.1 Layer 4 and Layer 7 Load Balancing {#sec-layer-4-and-layer-7}
 
 Load balancers work at different layers of the network stack. This section describes what each layer
-can see and decide. Figure 12.1 illustrates this section.
+can see and decide. Figure 12.1 contrasts balancing connections at layer 4 with balancing requests at layer 7.
 
 ![Figure 12.1 — Layer 4 and layer 7 load balancing: connections versus requests](../../assets/diagrams/rendered/ch12-layers.png){#fig-12-1 width="100%"}
 
@@ -133,7 +133,7 @@ Decide where TLS ends for a web service.
 ## 12.2 Global Load Balancing and Failover {#sec-global-load-balancing}
 
 Solutions in several regions need a way to choose a region for each user. This section describes the
-options and their failure behaviour. Figure 12.2 illustrates this section.
+options and their failure behaviour. Figure 12.2 shows one entry point choosing a region by health, location and weight.
 
 ![Figure 12.2 — Global load balancing: one entry point that chooses a region by health, location and weight](../../assets/diagrams/rendered/ch12-global.png){#fig-12-2 width="100%"}
 
@@ -230,7 +230,7 @@ Decide how users reach a solution running in two regions.
 ## 12.3 Ingress and the Gateway API {#sec-ingress-and-gateway-api}
 
 Kubernetes clusters need a standard way to receive traffic from outside. This section describes
-ingress controllers and the Gateway API. Figure 12.3 illustrates this section.
+ingress controllers and the Gateway API. Figure 12.3 gives the gateway to the platform team and the routes to application teams.
 
 ![Figure 12.3 — Gateway API roles: platform team owns the gateway, application teams own their routes](../../assets/diagrams/rendered/ch12-gateway.png){#fig-12-3 width="100%"}
 
@@ -328,7 +328,7 @@ Decide how a cluster receives external HTTP traffic.
 ## 12.4 API Gateways in the Traffic Path {#sec-api-gateways}
 
 API gateways manage APIs for consumers. This section describes where they sit relative to load
-balancers and cluster gateways. Figure 12.4 illustrates this section.
+balancers and cluster gateways. Figure 12.4 places consumer-facing API management in front of service routing.
 
 ![Figure 12.4 — API gateway placement: consumer-facing management in front of service routing](../../assets/diagrams/rendered/ch12-apigw.png){#fig-12-4 width="100%"}
 
@@ -440,7 +440,7 @@ Decide which component handles authentication of external API consumers.
 ## 12.5 Traffic Shaping and Rate Limits {#sec-traffic-shaping}
 
 Traffic does not arrive evenly. This section describes how to shape it and protect services from too
-much of it. Figure 12.5 illustrates this section.
+much of it. Figure 12.5 places limits at the edge, per consumer and per service.
 
 ![Figure 12.5 — Traffic shaping layers: limits at the edge, per consumer and per service](../../assets/diagrams/rendered/ch12-shaping.png){#fig-12-5 width="100%"}
 
@@ -558,7 +558,7 @@ database, so traffic could move only after the replica in the second region was 
 weights. The design expected the standby cluster to scale up before the first step, but the
 runbook had no step for it. The CDN ended client TLS and applied
 web protection. The regional balancer re-encrypted to the gateway. The gateway owned routing and
-timeouts. Only the client library retried. Figure 12.6 illustrates the example.
+timeouts. Only the client library retried. Figure 12.6 follows checkout moving between regions and the first drill without scaling.
 
 ![Figure 12.6 — Shifting checkout between regions. Dashed arrows: the first drill without scaling and the fix](../../assets/diagrams/rendered/ch12-shift.png){#fig-12-6 width="100%"}
 

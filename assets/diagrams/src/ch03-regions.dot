@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; r [class="focal", label="Region: a metro\nor country area"]; z1 [label="Zone 1:\nseparate power\nand network"]; z2 [label="Zone 2"]; z3 [label="Zone 3"]; e [label="Edge locations:\ncontent, DNS,\nprotection"]; r -> z1; r -> z2; r -> z3; e -> r [style=dashed];
 }

@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=LR; d [class="focal", label="Design choices"]; c [label="Compute: size,\nhours, model"]; s [label="Storage: volume,\ntier, copies"]; n [label="Network: transfer,\nprocessing"]; m [label="Managed services:\nrequests, tiers"]; o [label="Operations:\ntelemetry, backups"]; d -> c; d -> s; d -> n; d -> m; d -> o;
 }

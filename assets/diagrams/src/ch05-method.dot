@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; q1 [label="Needs full OS,\nlicences or hardware?"]; v [label="Virtual machines\nor dedicated hosts"]; q2 [label="Untrusted code?"]; m [label="Sandbox or\nmicroVM"]; q3 [label="Event-driven\nand short?"]; f [label="Functions"]; q4 [label="Needs Kubernetes\nfeatures?"]; k [class="focal", label="Kubernetes\nplatform"]; s [label="Serverless or\nmanaged containers"]; q1 -> v [label="yes"]; q1 -> q2 [label="no"]; q2 -> m [label="yes"]; q2 -> q3 [label="no"]; q3 -> f [label="yes"]; q3 -> q4 [label="no"]; q4 -> k [label="yes"]; q4 -> s [label="no"];
 }

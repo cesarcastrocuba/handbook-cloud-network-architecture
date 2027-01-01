@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; s [label="Store operations\nand payments"]; r [class="focal", label="12 requirements\nwith tests"]; t [label="Pilot tests in\n12 stores"]; h [label="Handheld stock\nlookup on backup:\n2 to 3 s"]; f [label="Fix: local stock\nlookup under\n500 ms at p95"]; s -> r; r -> t; t -> h [style=dashed]; h -> f [style=dashed];
 }

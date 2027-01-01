@@ -32,7 +32,7 @@ models and shared platforms where they suffice.
 ## 8.1 Accelerators and Instance Families {#sec-accelerators}
 
 Accelerators run the matrix arithmetic of AI far faster than general processors. This section
-describes their kinds and how to obtain them in the cloud. Figure 8.1 illustrates this section.
+describes their kinds and how to obtain them in the cloud. Figure 8.1 shows the kinds of accelerator, instance families and ways to obtain capacity.
 
 ![Figure 8.1 — Accelerators in the cloud: kinds, instance families and ways to obtain capacity](../../assets/diagrams/rendered/ch08-accel.png){#fig-8-1 width="100%"}
 
@@ -138,7 +138,7 @@ Decide how to secure accelerator capacity for a seasonal peak.
 ## 8.2 Serving Models: Placement and Scaling {#sec-serving-models}
 
 Serving runs a model so that applications can call it. This section describes whether to buy or
-build serving, where to place it and how it scales. Figure 8.2 illustrates this section.
+build serving, where to place it and how it scales. Figure 8.2 compares managed model services with self-served models behind a gateway.
 
 ![Figure 8.2 — Serving models: managed model services or self-served models behind a gateway](../../assets/diagrams/rendered/ch08-serving.png){#fig-8-2 width="100%"}
 
@@ -247,7 +247,7 @@ Decide whether to self-serve a model.
 ## 8.3 Agent Runtimes in the Cloud {#sec-agent-runtimes}
 
 Agents plan, call tools and sometimes write code. Their runtime is where they execute and keep
-session state. This section describes the options. Figure 8.3 illustrates this section.
+session state. This section describes the options. Figure 8.3 shows the sessions, tools, identity and state of an agent runtime.
 
 ![Figure 8.3 — An agent runtime: sessions, tools, identity and state, in a managed service or on the platform](../../assets/diagrams/rendered/ch08-runtime.png){#fig-8-3 width="100%"}
 
@@ -345,7 +345,7 @@ Decide where the enterprise's agents run.
 ## 8.4 Sandboxes for Agents: Containers, MicroVMs and Managed Services {#sec-agent-sandboxes}
 
 Agents that run code need sandboxes. This section describes the levels of isolation and how to
-choose among them. Figure 8.4 illustrates this section.
+choose among them. Figure 8.4 orders the sandbox levels for generated code from weakest to strongest.
 
 ![Figure 8.4 — Sandbox levels for agent-generated code, from weakest to strongest isolation](../../assets/diagrams/rendered/ch08-sandbox.png){#fig-8-4 width="100%"}
 
@@ -451,7 +451,7 @@ Decide the isolation level for an agent that runs generated code.
 ## 8.5 Cost and Capacity of AI Infrastructure {#sec-ai-cost-and-capacity}
 
 AI infrastructure is expensive and its demand is hard to forecast. This section describes how to
-manage its cost and capacity. Figure 8.5 illustrates this section.
+manage its cost and capacity. Figure 8.5 shows model size, routing and capacity plans driving the cost of each use case.
 
 ![Figure 8.5 — Cost and capacity of AI: per use case, with model size, routing and capacity plans](../../assets/diagrams/rendered/ch08-aicost.png){#fig-8-5 width="100%"}
 
@@ -569,7 +569,7 @@ security architect. They compared a managed agent runtime with the enterprise's 
 
 **Decisions.** The agent ran on the platform rather than a managed runtime, because its tools were
 internal APIs behind private endpoints. Each session received a token exchanged for the manager's
-store only. Figure 8.6 illustrates the example.
+store only. Figure 8.6 shows the agent's runtime and the shared token found in the pilot.
 
 ![Figure 8.6 — The store operations agent's runtime. Dashed arrows: the shared token found in the pilot and its fix](../../assets/diagrams/rendered/ch08-agent.png){#fig-8-6 width="100%"}
 

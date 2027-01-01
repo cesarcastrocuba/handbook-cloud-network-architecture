@@ -30,7 +30,7 @@ before they reach the region, and the origin accepts traffic only from the edge.
 ## 13.1 DNS Architecture for Solutions {#sec-dns-architecture}
 
 DNS turns names into addresses for users, applications and services. This section describes how
-solutions design and depend on it. Figure 13.1 illustrates this section.
+solutions design and depend on it. Figure 13.1 separates public zones for customers from private zones and resolvers.
 
 ![Figure 13.1 — DNS for a solution: public zones for customers, private zones and resolvers for internal names](../../assets/diagrams/rendered/ch13-dns.png){#fig-13-1 width="100%"}
 
@@ -129,7 +129,7 @@ Decide where internal name resolution for a hybrid estate is anchored.
 ## 13.2 Anycast and Global Delivery {#sec-anycast-global-delivery}
 
 Global services reach users from many locations at once. This section describes anycast and how it
-shapes delivery. Figure 13.2 illustrates this section.
+shapes delivery. Figure 13.2 shows one address announced from many locations, each user reaching the nearest.
 
 ![Figure 13.2 — Anycast: one address announced from many locations, each user routed to the nearest healthy one](../../assets/diagrams/rendered/ch13-anycast.png){#fig-13-2 width="100%"}
 
@@ -225,7 +225,7 @@ Decide how a multi-country web shop is addressed.
 ## 13.3 Content Delivery Networks {#sec-content-delivery-networks}
 
 Content delivery networks cache and serve content from the edge. This section describes how
-solutions use them. Figure 13.3 illustrates this section.
+solutions use them. Figure 13.3 follows a request through the edge cache and shield cache to the origin.
 
 ![Figure 13.3 — CDN request path: edge cache, shield cache, then origin](../../assets/diagrams/rendered/ch13-cdn.png){#fig-13-3 width="100%"}
 
@@ -320,7 +320,7 @@ Decide how long catalogue pages are cached at the edge.
 ## 13.4 WAF and DDoS Protection at the Edge {#sec-waf-and-ddos}
 
 Internet-facing solutions are attacked continuously. This section describes the protection placed at
-the edge. Figure 13.4 illustrates this section.
+the edge. Figure 13.4 stacks the edge protections in front of an origin locked to the edge.
 
 ![Figure 13.4 — Edge protection layers: DDoS absorption, web firewall rules, bot controls, origin locked to the edge](../../assets/diagrams/rendered/ch13-protect.png){#fig-13-4 width="100%"}
 
@@ -418,8 +418,7 @@ Decide where the web application firewall runs.
 
 ## 13.5 Compute at the Edge {#sec-compute-at-the-edge}
 
-Edge platforms can run code in their locations. This section describes what fits there. Figure 13.5
-illustrates this section.
+Edge platforms can run code in their locations. This section describes what fits there. Figure 13.5 keeps light logic at the edge and state and business rules in the region.
 
 ![Figure 13.5 — Compute at the edge: light logic near users, state and business rules in the region](../../assets/diagrams/rendered/ch13-edgecode.png){#fig-13-5 width="100%"}
 
@@ -541,7 +540,7 @@ country (Chapter 2).
 : The retailer's image delivery design
 
 **Decisions.** Images used versioned names, so no purges were needed. The second region's replica
-became a second origin. Figure 13.6 illustrates the example.
+became a second origin. Figure 13.6 shows product image delivery and the cache key problem found at a promotion.
 
 ![Figure 13.6 — Product image delivery. Dashed arrows: the cache key problem found at a promotion and its fix](../../assets/diagrams/rendered/ch13-images.png){#fig-13-6 width="100%"}
 

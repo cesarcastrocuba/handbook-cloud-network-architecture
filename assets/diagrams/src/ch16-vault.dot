@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; p [label="Production\naccounts"]; v [class="focal", label="Vault in a separate\norganization:\nimmutable copies"]; c [label="Clean recovery\naccounts"]; r [label="Rebuild from code,\nsigned images,\nrestored data"]; p -> v [label="one way"]; v -> c; c -> r;
 }

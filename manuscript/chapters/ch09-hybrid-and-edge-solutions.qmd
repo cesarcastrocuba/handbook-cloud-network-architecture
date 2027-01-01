@@ -31,7 +31,7 @@ inference uses small models updated through the same fleet pipeline.
 ## 9.1 Edge Patterns {#sec-edge-patterns}
 
 Edge solutions follow a few recurring patterns. This section describes them and when each fits.
-Figure 9.1 illustrates this section.
+Figure 9.1 separates what runs at the site from what stays central.
 
 ![Figure 9.1 — Edge patterns: what runs at the site and what stays central](../../assets/diagrams/rendered/ch09-patterns.png){#fig-9-1 width="100%"}
 
@@ -129,7 +129,7 @@ Decide how a site function should behave during network loss.
 ## 9.2 Kubernetes and Containers at the Edge {#sec-kubernetes-at-the-edge}
 
 Containers bring the same packaging and deployment to edge sites as to the cloud. This section
-describes edge runtimes and their design. Figure 9.2 illustrates this section.
+describes edge runtimes and their design. Figure 9.2 shows small clusters per site under one fleet configuration.
 
 ![Figure 9.2 — Kubernetes at the edge: small clusters per site, one fleet configuration](../../assets/diagrams/rendered/ch09-edgek8s.png){#fig-9-2 width="100%"}
 
@@ -225,7 +225,7 @@ Decide how many edge nodes a site needs.
 ## 9.3 Disconnected Operation {#sec-disconnected-operation}
 
 Edge solutions earn their place when the network fails. This section describes how to design and
-test operation without the network. Figure 9.3 illustrates this section.
+test operation without the network. Figure 9.3 shows what works offline, its limits, the queues and the recovery after reconnection.
 
 ![Figure 9.3 — Disconnected operation: functions, limits, queues and recovery after reconnection](../../assets/diagrams/rendered/ch09-offline.png){#fig-9-3 width="100%"}
 
@@ -322,8 +322,7 @@ Decide how long a site function should work offline.
 
 ## 9.4 Inference at the Edge {#sec-inference-at-the-edge}
 
-Some models must run at the site. This section describes when and how. Figure 9.4 illustrates this
-section.
+Some models must run at the site. This section describes when and how. Figure 9.4 shows models running at the site, results sent central and updates through the fleet.
 
 ![Figure 9.4 — Edge inference: small models at the site, results sent central, models updated through the fleet](../../assets/diagrams/rendered/ch09-inference.png){#fig-9-4 width="100%"}
 
@@ -425,7 +424,7 @@ Decide where a vision model for sites should run.
 ## 9.5 Managing Edge Fleets {#sec-managing-edge-fleets}
 
 Hundreds of sites need the discipline of a fleet. This section describes how to deploy, update and
-monitor them. Figure 9.5 illustrates this section.
+monitor them. Figure 9.5 shows desired state in code, rollout rings, monitoring and replacement.
 
 ![Figure 9.5 — Managing an edge fleet: desired state in code, rings, monitoring and replacement](../../assets/diagrams/rendered/ch09-fleetops.png){#fig-9-5 width="100%"}
 
@@ -548,7 +547,7 @@ weekday mornings. The test checked every function against its offline limit.
 
 **Decisions.** The handheld failure led to local validation of signed tokens and an offline lifetime
 of 12 hours for handheld sessions. Catch-up after reconnection was spread over random delays to
-avoid many stores returning at once. Figure 9.6 illustrates the example.
+avoid many stores returning at once. Figure 9.6 follows the store with the WAN down and the identity dependency found at 1 hour 10 minutes.
 
 ![Figure 9.6 — Store platform with the WAN down. Dashed arrows: the identity dependency found at 1 hour 10 minutes and its fix](../../assets/diagrams/rendered/ch09-wan.png){#fig-9-6 width="100%"}
 

@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; w [label="WAN lost"]; s [class="focal", label="Store platform:\ntills, prices,\nlabels, scanning"]; q [label="Local queue"]; h [label="Handhelds need\ncentral sign-in\nafter 1 hour"]; f [label="Fix: local token\nvalidation, 12 h\noffline lifetime"]; w -> s; s -> q; s -> h [style=dashed]; h -> f [style=dashed];
 }

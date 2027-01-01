@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="User and device"]; p [class="focal", label="Access service:\nidentity, device,\npolicy"]; a1 [label="Application A"]; a2 [label="Application B"]; n [label="No network-level\naccess"]; u -> p; p -> a1; p -> a2; p -> n [style=dashed];
+digraph G {
+ rankdir=TB;
+ u [class="titled", label="User and device\nabout 2,100 remote users"];
+ p [class="focal titled", label="Zero trust access service\nidentity, device health,\npolicy per application"];
+ c [class="titled", label="Connectors near applications\noutbound connections only"];
+ v [class="titled", label="Administrator VPN\n40 users"];
+ u -> p; p -> c; m [class="titled", label="Privileged access management\njust-in-time elevation"];
+ v -> m [style=dashed, label="replaced in month 28"];
 }

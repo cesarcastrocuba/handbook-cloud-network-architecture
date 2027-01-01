@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; v [class="focal", label="Virtual network:\none range"]; e [label="Entry subnets:\nload balancers"]; a [label="Application subnets:\nnodes per zone"]; d [label="Data subnets:\nprivate endpoints"]; r [label="Route tables and\nsecurity rules"]; v -> e; v -> a; v -> d; r -> v [style=dashed];
+digraph G {
+ rankdir=LR; newrank=true;
+ v [class="focal titled", label="Virtual network per region\none range from the plan;\nrules as code, by group"];
+ e [class="titled", label="Entry subnets\nload balancers, gateways;\none per zone"];
+ a [class="titled", label="Application subnets\ncompute nodes;\none per zone"];
+ d [class="titled", label="Data subnets\ndatabases, private endpoints;\none per zone"];
+ v -> e; v -> a; v -> d;
+ {rank=same; e; a; d}
 }

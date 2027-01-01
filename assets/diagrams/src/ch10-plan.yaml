@@ -1,0 +1,7 @@
+type: steps
+title: Address plans from the enterprise block to pod ranges
+alt: Private ranges are divided into blocks per cloud region, colocation hub and site group and recorded in IP address management; each account gets a solution range, a /20 for large and a /23 for small, split into subnets by tier and zone; pods use reused non-routed ranges or IPv6, which new clusters used from year 2.
+items:
+  - {label: Cloud block per region, text: "RFC 1918, recorded in IPAM"}
+  - {label: Solution range, text: "/20 large, /23 small", highlight: true}
+  - {label: Subnets and pods, text: "tier and zone; IPv6 pods from year 2"}

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Enterprise address\nplan and IPAM"]; c [label="Cloud block\nper region"]; s [class="focal", label="Solution range\nper account"]; n [label="Subnets by\ntier and zone"]; p [label="Pod ranges:\nnon-routed or IPv6"]; e -> c; c -> s; s -> n; s -> p;
-}

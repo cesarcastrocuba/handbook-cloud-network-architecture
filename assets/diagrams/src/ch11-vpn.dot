@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Partner or small\nsite network"]; t [class="focal", label="Site-to-site\nIPsec tunnels"]; h [label="Regional hub"]; u [label="Administrators"]; v [label="User VPN:\nlimited, time-boxed"]; s -> t; t -> h; u -> v; v -> h;
+digraph G {
+ rankdir=TB; newrank=true;
+ k [class="titled", label="14 partner links"];
+ a [class="titled", label="APIs through gateways\n5 partners"];
+ x [class="focal titled", label="Exchange links\n9 partners"];
+ t [class="titled", label="Temporary IPsec tunnel\npayment processor until\nits exchange link was ready"];
+ k -> a; k -> x; t -> x [style=dashed, label="replaced by"];
+ {rank=same; a; x}
 }

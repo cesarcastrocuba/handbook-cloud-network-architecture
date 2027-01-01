@@ -114,7 +114,8 @@ documentation.
 
 **Example.** The retailer's shared clusters offered three storage classes: zonal standard, zonal
 fast and regional replicated. Snapshots of every persistent volume went daily to the backup account,
-with 35 days of immutable retention.
+with 35 days of immutable retention. Until month 25, copies to the second region left out the zonal
+fast class.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The single-zone database. A team runs a self-managed database on a zonal volume in a three-zone

@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="Workload"]; z [class="focal", label="Zonal block\nvolume"]; r [label="Regional volume:\nreplicated across\nzones"]; l [label="Local disk:\nfast, lost with\nthe machine"]; s [label="Snapshots to\nanother account\nor region"]; w -> z; w -> r; w -> l; z -> s; r -> s;
+digraph G {
+ rankdir=TB;
+ z [class="titled", label="Zonal standard\none zone"];
+ f [class="titled", label="Zonal fast\nhigher throughput"];
+ r [class="titled", label="Regional replicated\nsynchronous across zones"];
+ s [class="focal titled", label="Daily snapshots\nto the backup account;\n35 days immutable"];
+ z -> s; f -> s; r -> s;
 }

@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; n [label="Team needs"]; k [class="focal", label="Kubernetes: many\nservices, operators,\nportability"]; s [label="Serverless or\nmanaged containers"]; o [label="Other orchestrators"]; v [label="Virtual machines\nin scaling groups"]; n -> k; n -> s; n -> o; n -> v;
+digraph G {
+ rankdir=LR;
+ n [class="titled", label="Compute decision method\n14 delivery teams, year 2"];
+ k [class="focal titled", label="Shared Kubernetes platform\nmany services, operators;\n9 teams"];
+ s [class="titled", label="Serverless containers\nand functions\n4 teams"];
+ v [class="titled", label="Virtual machines\nin scaling groups\n1 team, packaged software"];
+ n -> k; n -> s; n -> v;
 }

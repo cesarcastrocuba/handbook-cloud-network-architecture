@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Primary fails"]; d [class="focal", label="Declare failover:\none new writer"]; f [label="Fence the old\nprimary"]; l [label="Accept loss up\nto the RPO"]; v [label="Verify data and\nreconcile"]; p -> d; d -> f; d -> l; l -> v;
-}

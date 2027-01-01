@@ -1,0 +1,9 @@
+type: bands
+title: File and object storage in a solution
+alt: Object storage in buckets with versioning, immutable retention and lifecycle rules that move objects from hot to cool and archive tiers, and managed file shares mounted by machines and containers; the retailer's rarely read image archive of about 380 TB moved to object storage at a European provider in year 2.
+across: "Block public access; separate backup accounts"
+items:
+  - {label: Hot tier, text: "frequent access"}
+  - {label: Cool and archive tiers, text: "380 TB image archive, rarely read", highlight: true}
+  - {label: Lifecycle and immutability, text: "rules by age; retention from governance"}
+  - {label: Managed file shares, text: "NFS and SMB, snapshots"}

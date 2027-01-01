@@ -1,0 +1,8 @@
+type: cycle
+title: Cost and capacity of AI per use case
+alt: Usage records from the gateway attribute cost to use cases, models are matched to the task, capacity is planned as a reserved base with on-demand peaks and fallbacks, and quotas are requested before peaks; moving summarization to a smaller model cut cost per contact by about a third, and quotas were requested six weeks before December.
+items:
+  - {label: Cost per use case, text: "gateway records"}
+  - {label: Model matched to task, text: "smaller model: about a third less per contact", highlight: true}
+  - {label: Capacity plan, text: "base, peak, fallback"}
+  - {label: Quotas before peaks, text: "six weeks before December"}

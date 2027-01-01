@@ -1,0 +1,8 @@
+type: steps
+title: Managing an edge fleet
+alt: Desired state lives in code, nodes enrol zero-touch on first boot, changes roll out in rings of a lab, 12 pilot stores and the other stores by country, fleet monitoring compares versions with desired state, and failed nodes are replaced by courier; a till update reached all stores in 2 days instead of 3 weeks.
+items:
+  - {label: Desired state in code, text: "site template per size"}
+  - {label: Zero-touch enrolment, text: "minimal image, secure first boot"}
+  - {label: Rollout rings, text: "lab, 12 pilots, countries; 2 days", highlight: true}
+  - {label: Monitor and replace, text: "versions, queues; courier"}

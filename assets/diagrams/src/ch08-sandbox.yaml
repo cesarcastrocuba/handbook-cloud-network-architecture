@@ -1,0 +1,8 @@
+type: pyramid
+title: Sandbox levels for agent-generated code
+alt: From weakest to strongest isolation, standard containers share a kernel, sandboxed container runtimes add a user-space kernel or lightweight virtual machine per pod, microVMs give each session its own kernel, and separate accounts and networks isolate at the cloud level; the retailer's analysis agent ran each session in a sandboxed container runtime with no internet access and a token that could read one data product.
+items:
+  - {label: Separate accounts and networks, text: "strongest"}
+  - {label: MicroVM per session, text: "own kernel"}
+  - {label: Sandboxed container runtime, text: "analysis agent: no internet, one data product", highlight: true}
+  - {label: Standard container, text: "shared kernel, weakest"}

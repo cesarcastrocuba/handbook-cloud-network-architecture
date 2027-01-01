@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Cameras and\nsensors"]; m [class="focal", label="Small model on\nedge accelerator"]; r [label="Results: counts,\nalerts"]; h [label="Central services"]; u [label="Model updates\nthrough fleet rings"]; c -> m; m -> r; r -> h; u -> m;
-}

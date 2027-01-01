@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; g [label="Fleet repository"]; r [label="Rings: lab, pilot,\nregions"]; n [class="focal", label="Site cluster:\none or two nodes"]; w [label="Edge workloads"]; d [label="Device connections"]; g -> r; r -> n; n -> w; w -> d;
+digraph G {
+ rankdir=TB;
+ g [class="titled", label="Desired state in code\nsite template, rings"];
+ n1 [class="focal titled", label="Store cluster\none small node per store;\nlightweight Kubernetes"];
+ n2 [class="titled", label="Large store cluster\ntwo nodes in the 12 largest;\nwitness in the cloud"];
+ k [class="titled", label="Encrypted disks\nkeys released by a\ncentral service at boot"];
+ d [class="titled", label="Device segments\ntills, handhelds, cameras"];
+ g -> n1; g -> n2; n1 -> d; n2 -> d; k -> n1 [style=dashed]; k -> n2 [style=dashed];
 }

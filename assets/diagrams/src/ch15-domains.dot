@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Provider"]; r [label="Region"]; z [class="focal", label="Zone"]; h [label="Host or rack"]; i [label="Instance"]; p -> r; r -> z; z -> h; h -> i;
-}

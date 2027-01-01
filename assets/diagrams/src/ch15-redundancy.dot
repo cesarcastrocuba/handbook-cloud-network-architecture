@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- rankdir=TB; aa [class="focal", label="Active-active:\nall zones serve"]; as [label="Active-standby:\nstandby takes over"]; n [label="N+1 capacity:\nsurvivors carry\nthe load"]; aa -> n; as -> n;
+digraph G {
+ rankdir=TB;
+ aa [class="focal titled", label="Active-active services\nthree zones behind a\nregional balancer"];
+ as [class="titled", label="Active-standby database\nsynchronous replica;\nfailover in 2 to 4 minutes"];
+ n [class="titled", label="Spare capacity\ntwo zones carry\nthe December peak"];
+ aa -> n; as -> n;
 }

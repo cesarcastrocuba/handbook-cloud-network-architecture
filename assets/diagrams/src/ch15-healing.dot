@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Detect: health\nand readiness"]; r [class="focal", label="Remove from\ntraffic"]; p [label="Replace instance\nor node"]; b [label="Return when\nready"]; d -> r; r -> p; p -> b; b -> d [style=dashed];
-}

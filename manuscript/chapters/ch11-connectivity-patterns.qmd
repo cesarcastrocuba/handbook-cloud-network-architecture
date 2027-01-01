@@ -31,9 +31,9 @@ a failure behaviour and a DNS design, tested in each region the solution uses.
 ## 11.1 Peering and Transit {#sec-peering-and-transit}
 
 Networks inside clouds connect by peering or through transit hubs. This section describes the
-options and when each fits. Figure 11.1 compares direct peering pairs with a hub that routes between many networks.
+options and when each fits. Figure 11.1 shows the regional hub routing between spokes through three route tables, with no route between production and non-production.
 
-![Figure 11.1 — Peering and transit: direct pairs versus a hub that routes between many networks](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="100%"}
+![Figure 11.1 — Transit through a regional hub: three route tables, and no route between production and non-production](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="100%"}
 
 ### 11.1.1 Network Peering
 
@@ -226,9 +226,9 @@ Decide where to place private endpoints for a widely used managed service.
 ## 11.3 Site-to-Site and User VPNs {#sec-vpns}
 
 VPNs carry private traffic over public networks. This section describes their roles in solution
-designs. Figure 11.3 compares site-to-site and user VPNs and their limits.
+designs. Figure 11.3 shows how the 14 partner links split between gateway APIs and exchange links, and the temporary tunnel they replaced.
 
-![Figure 11.3 — VPN roles: site-to-site tunnels for networks, user VPNs for people, each with limits](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="100%"}
+![Figure 11.3 — Partner connectivity: APIs through gateways, exchange links, and a temporary site-to-site IPsec tunnel](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Site-to-Site VPNs
 

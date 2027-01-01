@@ -328,9 +328,9 @@ Decide what provides encryption and identity between services in a cluster.
 ## 14.4 Service Discovery {#sec-service-discovery}
 
 Services need to find each other. This section describes discovery inside and across clusters.
-Figure 14.4 shows names inside the cluster and names shared across clusters and regions.
+Figure 14.4 shows order services finding each other through cluster DNS and reaching other platforms through events, not direct calls.
 
-![Figure 14.4 — Service discovery: names inside the cluster, shared names across clusters and regions](../../assets/diagrams/rendered/ch14-discovery.png){#fig-14-4 width="100%"}
+![Figure 14.4 — Service discovery at the retailer: cluster DNS inside the cluster, events across platforms, no direct calls between clusters](../../assets/diagrams/rendered/ch14-discovery.png){#fig-14-4 width="100%"}
 
 ### 14.4.1 Service Discovery
 

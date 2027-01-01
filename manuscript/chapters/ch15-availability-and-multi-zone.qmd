@@ -419,9 +419,9 @@ Decide where zone failure tests run.
 ## 15.5 Availability Calculations {#sec-availability-calculations}
 
 Availability targets need numbers behind them. This section describes how to estimate what a design
-can achieve. Figure 15.5 shows how components in series multiply and redundant ones add resilience.
+can achieve. Figure 15.5 multiplies the availability of the checkout components in series.
 
-![Figure 15.5 — Availability of a request path: components in series multiply, redundant components add resilience](../../assets/diagrams/rendered/ch15-calc.png){#fig-15-5 width="100%"}
+![Figure 15.5 — Availability of a request path: components in series multiply, so checkout reaches only about 99.83 %](../../assets/diagrams/rendered/ch15-calc.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Availability Targets
 

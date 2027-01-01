@@ -230,9 +230,9 @@ Decide the source for the network view of a solution.
 ## 22.3 Decision Records {#sec-decision-records}
 
 Diagrams show what; decision records show why. This section describes how infrastructure decisions
-are recorded. Figure 22.3 shows the parts of a decision record kept with the code.
+are recorded. Figure 22.3 shows the order platform's decision records kept beside the code, with the superseded ones and the exceptions.
 
-![Figure 22.3 — Decision records: context, options, decision, consequences, kept with the code](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
+![Figure 22.3 — The order platform's decision records beside the code: counts, superseded records and exceptions](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Architecture Decision Records
 

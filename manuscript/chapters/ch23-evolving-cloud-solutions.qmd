@@ -417,9 +417,9 @@ Decide when a new provider service may be used in production.
 ## 23.5 Architecture Reviews over Time {#sec-reviews-over-time}
 
 Solutions need periodic reviews after their first design review. This section describes how to run
-them. Figure 23.5 shows design, periodic and triggered reviews over a solution's life.
+them. Figure 23.5 shows the periodic and triggered reviews and how many of their findings were closed.
 
-![Figure 23.5 — Reviews over a solution's life: design, periodic, triggered](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="100%"}
+![Figure 23.5 — Periodic and triggered reviews over a solution's life, and the findings they tracked](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="100%"}
 
 ### 23.5.1 Periodic Reviews
 

@@ -521,9 +521,9 @@ third-largest cost. Nobody could say which flows caused it.
 : Network charges of the retailer's main data flows
 
 **Decisions.** The three largest flows changed first. Recovery replication stayed as it was, apart
-from compression. Figure 18.6 breaks transfer charges down by flow and shows the zone routing overload.
+from compression. Figure 18.6 ranks the transfer charges by flow and names the change made to each.
 
-![Figure 18.6 — Transfer charges by flow. Dashed arrows: the zone routing overload and its fix](../../assets/diagrams/rendered/ch18-transfercase.png){#fig-18-6 width="100%"}
+![Figure 18.6 — Transfer and processing charges by flow before the redesign, in thousands of euros a month, with the change made to each flow](../../assets/diagrams/rendered/ch18-transfercase.png){#fig-18-6 width="100%"}
 
 **Failure scenario.** Two weeks after same-zone routing was enabled, one zone had fewer pods of the
 inventory service after a node replacement. Same-zone preference (PreferClose) kept sending that

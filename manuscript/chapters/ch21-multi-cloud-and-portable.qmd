@@ -128,9 +128,9 @@ Decide where a solution runs when the enterprise has a primary and a second prov
 ## 21.2 Abstraction Layers {#sec-abstraction-layers}
 
 Abstraction layers hide provider differences behind common interfaces. This section describes where
-they help and where they hurt. Figure 21.2 stacks the abstraction layers from infrastructure code to application interfaces.
+they help and where they hurt. Figure 21.2 separates what the retailer keeps portable by decision from the provider services it accepts.
 
-![Figure 21.2 — Abstraction layers from infrastructure code to application interfaces](../../assets/diagrams/rendered/ch21-layers.png){#fig-21-2 width="100%"}
+![Figure 21.2 — What the retailer keeps portable by decision, what provider services it accepts, and the per-provider code modules beneath both](../../assets/diagrams/rendered/ch21-layers.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 Abstraction Layers
 

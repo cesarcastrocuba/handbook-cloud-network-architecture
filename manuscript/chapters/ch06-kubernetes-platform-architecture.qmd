@@ -31,7 +31,7 @@ made to carry it.
 ## 6.1 Cluster Design {#sec-cluster-design}
 
 A cluster is the unit of failure, upgrade and security boundary in Kubernetes. This section
-describes the main design choices inside one cluster.
+describes the main design choices inside one cluster. Figure 6.1 illustrates this section.
 
 ![Figure 6.1 — A cluster: control plane, node pools across zones and platform services](../../assets/diagrams/rendered/ch06-cluster.png){#fig-6-1 width="100%"}
 
@@ -129,7 +129,7 @@ Decide how the control plane of cloud clusters should be run.
 ## 6.2 Multi-Cluster and Fleet Management {#sec-multi-cluster-and-fleets}
 
 Enterprises run many clusters across regions, environments and sites. This section describes why,
-and how fleets are managed.
+and how fleets are managed. Figure 6.2 illustrates this section.
 
 ![Figure 6.2 — A fleet: clusters in regions and sites managed from one source of configuration](../../assets/diagrams/rendered/ch06-fleet.png){#fig-6-2 width="100%"}
 
@@ -235,7 +235,7 @@ Decide how often to upgrade production clusters.
 ## 6.3 Tenancy on Kubernetes {#sec-tenancy}
 
 Most clusters host workloads from several teams. This section describes how to share clusters safely
-and fairly.
+and fairly. Figure 6.3 illustrates this section.
 
 ![Figure 6.3 — Tenancy controls: namespaces with quotas, policies, network rules and roles](../../assets/diagrams/rendered/ch06-tenancy.png){#fig-6-3 width="100%"}
 
@@ -333,7 +333,7 @@ Decide how to separate workloads that handle sensitive data.
 ## 6.4 Managed, Self-Managed and Distributions {#sec-managed-self-managed-distributions}
 
 Kubernetes comes as provider services, distributions and upstream releases. This section describes
-the options and when each fits.
+the options and when each fits. Figure 6.4 illustrates this section.
 
 ![Figure 6.4 — Ways to get Kubernetes, from provider-managed to self-built](../../assets/diagrams/rendered/ch06-options.png){#fig-6-4 width="100%"}
 
@@ -439,7 +439,8 @@ Decide the Kubernetes option for cloud clusters.
 
 ## 6.5 Alternatives to Kubernetes {#sec-alternatives-to-kubernetes}
 
-Kubernetes is powerful and demanding. This section describes when other options serve better.
+Kubernetes is powerful and demanding. This section describes when other options serve better. Figure
+6.5 illustrates this section.
 
 ![Figure 6.5 — When Kubernetes is not needed: simpler runtimes for simpler needs](../../assets/diagrams/rendered/ch06-alt.png){#fig-6-5 width="100%"}
 
@@ -551,7 +552,7 @@ It estimated upgrade work, capacity overhead, isolation and cost.
 clusters for the data and AI platforms. Teams received namespaces with quotas, network policies and
 roles. From year 2, upgrades ran three times a year in rings: non-production, then production one
 region at a time (the *Infrastructure Engineering Handbook*, Chapter 13 (Extending and Operating
-Clusters)).
+Clusters)). Figure 6.6 illustrates the example.
 
 ![Figure 6.6 — Shared clusters per environment and region. Dashed arrows: the noisy neighbour incident and its fix](../../assets/diagrams/rendered/ch06-clusters.png){#fig-6-6 width="100%"}
 

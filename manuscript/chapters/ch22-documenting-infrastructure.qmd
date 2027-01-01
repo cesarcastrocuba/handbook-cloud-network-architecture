@@ -30,7 +30,7 @@ owners.
 ## 22.1 Views and Diagrams for Infrastructure {#sec-views-and-diagrams}
 
 Different readers need different pictures. This section describes the views that infrastructure
-architecture needs.
+architecture needs. Figure 22.1 illustrates this section.
 
 ![Figure 22.1 — Infrastructure views for different readers](../../assets/diagrams/rendered/ch22-views.png){#fig-22-1 width="100%"}
 
@@ -127,6 +127,7 @@ Decide which notation the enterprise uses for infrastructure views.
 ## 22.2 Diagrams Generated from Code and Accounts {#sec-generated-diagrams}
 
 Hand-drawn diagrams drift. This section describes diagrams generated from sources that stay current.
+Figure 22.2 illustrates this section.
 
 ![Figure 22.2 — Generated diagrams: sources of truth feed views of what exists](../../assets/diagrams/rendered/ch22-generated.png){#fig-22-2 width="100%"}
 
@@ -229,7 +230,7 @@ Decide the source for the network view of a solution.
 ## 22.3 Decision Records {#sec-decision-records}
 
 Diagrams show what; decision records show why. This section describes how infrastructure decisions
-are recorded.
+are recorded. Figure 22.3 illustrates this section.
 
 ![Figure 22.3 — Decision records: context, options, decision, consequences, kept with the code](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
 
@@ -321,7 +322,7 @@ Decide where infrastructure decision records are kept.
 ## 22.4 Runbooks as Architecture Artefacts {#sec-runbooks}
 
 Runbooks turn designs into actions during failures. This section describes them as part of the
-architecture.
+architecture. Figure 22.4 illustrates this section.
 
 ![Figure 22.4 — Runbooks linked to design, tested and updated after each use](../../assets/diagrams/rendered/ch22-runbook.png){#fig-22-4 width="100%"}
 
@@ -408,7 +409,8 @@ Decide how runbooks are maintained.
 
 ## 22.5 Keeping Documents True {#sec-keeping-documents-true}
 
-Documents are useful only while they are true. This section describes how to keep them so.
+Documents are useful only while they are true. This section describes how to keep them so. Figure
+22.5 illustrates this section.
 
 ![Figure 22.5 — Keeping documents true: same repository, same review, dated and checked](../../assets/diagrams/rendered/ch22-true.png){#fig-22-5 width="100%"}
 
@@ -522,7 +524,7 @@ matched the accounts.
 : Sources of the retailer's one infrastructure model
 
 **Decisions.** Views were generated per solution, region and concern. Differences between code and
-inventories went to owners weekly.
+inventories went to owners weekly. Figure 22.6 illustrates the example.
 
 ![Figure 22.6 — One source for the network diagram. Dashed arrows: the unreadable first version and its fix](../../assets/diagrams/rendered/ch22-onediagram.png){#fig-22-6 width="100%"}
 

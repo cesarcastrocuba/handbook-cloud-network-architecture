@@ -30,7 +30,7 @@ calculation and the tests agree with each other.
 ## 15.1 Failure Domains {#sec-failure-domains}
 
 Every component fails eventually. This section describes the boundaries within which failures
-spread.
+spread. Figure 15.1 illustrates this section.
 
 ![Figure 15.1 — Failure domains nested from instance to provider](../../assets/diagrams/rendered/ch15-domains.png){#fig-15-1 width="100%"}
 
@@ -127,7 +127,7 @@ Decide which failure domains a tier 2 solution must survive.
 ## 15.2 Redundancy Patterns {#sec-redundancy-patterns}
 
 Redundancy keeps a solution running when parts fail. This section describes the main patterns and
-their costs.
+their costs. Figure 15.2 illustrates this section.
 
 ![Figure 15.2 — Redundancy patterns: active-active across zones, active-standby, and spare capacity per zone](../../assets/diagrams/rendered/ch15-redundancy.png){#fig-15-2 width="100%"}
 
@@ -218,7 +218,8 @@ Decide how much spare capacity a tier 1 service keeps for the loss of a zone.
 
 ## 15.3 Hidden Dependencies {#sec-hidden-dependencies}
 
-Diagrams show the components teams think about. This section describes the ones they forget.
+Diagrams show the components teams think about. This section describes the ones they forget. Figure
+15.3 illustrates this section.
 
 ![Figure 15.3 — Hidden dependencies behind a multi-zone service](../../assets/diagrams/rendered/ch15-hidden.png){#fig-15-3 width="100%"}
 
@@ -314,7 +315,7 @@ Decide how a solution handles a shared platform service being unavailable.
 ## 15.4 Health Checks and Self-Healing {#sec-health-and-self-healing}
 
 Platforms replace failed parts automatically when they can see the failures. This section describes
-how solutions use that.
+how solutions use that. Figure 15.4 illustrates this section.
 
 ![Figure 15.4 — Self-healing loop: detect, remove from traffic, replace, return](../../assets/diagrams/rendered/ch15-healing.png){#fig-15-4 width="100%"}
 
@@ -419,7 +420,7 @@ Decide where zone failure tests run.
 ## 15.5 Availability Calculations {#sec-availability-calculations}
 
 Availability targets need numbers behind them. This section describes how to estimate what a design
-can achieve.
+can achieve. Figure 15.5 illustrates this section.
 
 ![Figure 15.5 — Availability of a request path: components in series multiply, redundant components add resilience](../../assets/diagrams/rendered/ch15-calc.png){#fig-15-5 width="100%"}
 
@@ -530,7 +531,7 @@ and service teams.
 : Dependencies found in the retailer's checkout path
 
 **Decisions.** Each zone got its own NAT gateway and route. The cache gained replicas in all three
-zones. The batch scheduler moved to a managed service.
+zones. The batch scheduler moved to a managed service. Figure 15.6 illustrates the example.
 
 ![Figure 15.6 — Single zone in a multi-zone design. Dashed arrows: the payment egress path and its fix](../../assets/diagrams/rendered/ch15-single.png){#fig-15-6 width="100%"}
 

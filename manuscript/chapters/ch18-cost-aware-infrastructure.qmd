@@ -30,6 +30,7 @@ other fitness functions, and teams see the cost of their own solutions.
 ## 18.1 Cost Drivers in Cloud Designs {#sec-cost-drivers}
 
 Cloud costs follow from a small number of design choices. This section describes the main drivers.
+Figure 18.1 illustrates this section.
 
 ![Figure 18.1 — Main cost drivers in a solution design](../../assets/diagrams/rendered/ch18-drivers.png){#fig-18-1 width="100%"}
 
@@ -123,7 +124,7 @@ Decide how non-production environments are run.
 ## 18.2 Unit Costs per Request and per Order {#sec-unit-costs}
 
 Total costs grow with business; unit costs show whether the design is efficient. This section
-describes how to define and use them.
+describes how to define and use them. Figure 18.2 illustrates this section.
 
 ![Figure 18.2 — Unit cost: infrastructure cost divided by a business volume](../../assets/diagrams/rendered/ch18-unitcost.png){#fig-18-2 width="100%"}
 
@@ -214,7 +215,7 @@ Decide how shared cluster costs are allocated to solutions.
 ## 18.3 Data Transfer and Network Charges {#sec-transfer-and-network-charges}
 
 Data movement is often the least understood part of a cloud bill. This section describes where it
-comes from and how design reduces it.
+comes from and how design reduces it. Figure 18.3 illustrates this section.
 
 ![Figure 18.3 — Where transfer charges arise in a solution](../../assets/diagrams/rendered/ch18-transfer.png){#fig-18-3 width="100%"}
 
@@ -309,7 +310,7 @@ Decide how services prefer zones for internal calls.
 ## 18.4 Rightsizing and Commitments in Design {#sec-rightsizing-and-commitments}
 
 Resources are often larger than needed, and steady use is often paid at full price. This section
-describes how design addresses both.
+describes how design addresses both. Figure 18.4 illustrates this section.
 
 ![Figure 18.4 — Rightsizing first, then commitments for the stable base](../../assets/diagrams/rendered/ch18-commit.png){#fig-18-4 width="100%"}
 
@@ -413,7 +414,8 @@ Decide how much of a solution's baseline is covered by commitments.
 
 ## 18.5 Cost as a Fitness Function {#sec-cost-fitness-function}
 
-Cost can be checked automatically like other quality attributes. This section describes how.
+Cost can be checked automatically like other quality attributes. This section describes how. Figure
+18.5 illustrates this section.
 
 ![Figure 18.5 — Cost checks in the delivery path: estimate, guardrail, review](../../assets/diagrams/rendered/ch18-costcheck.png){#fig-18-5 width="100%"}
 
@@ -520,7 +522,7 @@ third-largest cost. Nobody could say which flows caused it.
 : Network charges of the retailer's main data flows
 
 **Decisions.** The three largest flows changed first. Recovery replication stayed as it was, apart
-from compression.
+from compression. Figure 18.6 illustrates the example.
 
 ![Figure 18.6 — Transfer charges by flow. Dashed arrows: the zone routing overload and its fix](../../assets/diagrams/rendered/ch18-transfercase.png){#fig-18-6 width="100%"}
 

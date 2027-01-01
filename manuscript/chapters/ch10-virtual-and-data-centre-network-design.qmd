@@ -30,7 +30,7 @@ fabrics use spine-leaf with EVPN and VXLAN so that they scale and can be managed
 ## 10.1 Virtual Networks and Subnets {#sec-virtual-networks-and-subnets}
 
 A virtual network is a private network inside a cloud account. This section describes how to
-structure it.
+structure it. Figure 10.1 illustrates this section.
 
 ![Figure 10.1 — A virtual network split into subnets by tier and zone, with routes and controls](../../assets/diagrams/rendered/ch10-vnet.png){#fig-10-1 width="100%"}
 
@@ -128,7 +128,7 @@ Decide how Kubernetes pods get addresses in a cloud network.
 ## 10.2 Hub and Spoke and Shared Network Services {#sec-hub-and-spoke}
 
 Many accounts need common connectivity and controls. This section describes the hub-and-spoke model
-and the services that belong in hubs.
+and the services that belong in hubs. Figure 10.2 illustrates this section.
 
 ![Figure 10.2 — Hub and spoke: spokes per account connect to a regional hub with shared services](../../assets/diagrams/rendered/ch10-hub.png){#fig-10-2 width="100%"}
 
@@ -245,7 +245,7 @@ Decide where traffic between spokes is inspected.
 ## 10.3 Using the Landing Zone Network {#sec-landing-zone-network}
 
 Solutions in a landing zone receive a network rather than design one from scratch. This section
-describes what solutions receive and what they decide.
+describes what solutions receive and what they decide. Figure 10.3 illustrates this section.
 
 ![Figure 10.3 — The landing zone network: what a spoke receives and what the solution decides](../../assets/diagrams/rendered/ch10-lznet.png){#fig-10-3 width="100%"}
 
@@ -341,7 +341,7 @@ Decide how a solution gets a public entry point.
 ## 10.4 Data Centre Fabrics: Spine-Leaf, EVPN and VXLAN {#sec-data-centre-fabrics}
 
 Networks in data centres and colocation use fabrics that scale out and can be automated. This
-section describes their design.
+section describes their design. Figure 10.4 illustrates this section.
 
 ![Figure 10.4 — A spine-leaf fabric with an EVPN control plane and VXLAN overlays](../../assets/diagrams/rendered/ch10-fabric.png){#fig-10-4 width="100%"}
 
@@ -449,7 +449,7 @@ Decide the network design for a small colocation footprint.
 ## 10.5 Address Plans for Solutions {#sec-address-plans}
 
 Addresses must be unique wherever networks connect. This section describes how solutions get and use
-their ranges.
+their ranges. Figure 10.5 illustrates this section.
 
 ![Figure 10.5 — Address plans: from the enterprise block to solution ranges, subnets and pod ranges](../../assets/diagrams/rendered/ch10-plan.png){#fig-10-5 width="100%"}
 
@@ -569,7 +569,7 @@ and zone. The first design used routable addresses for pods, from the same /20.
 
 **Decisions.** Entry traffic came through the enterprise's delivery and protection service to the
 regional load balancers. Data subnets accepted traffic only from the application subnets. Routes to
-colocation and stores went through the hub's firewalls.
+colocation and stores went through the hub's firewalls. Figure 10.6 illustrates the example.
 
 ![Figure 10.6 — The order platform network in one region. Dashed arrows: address exhaustion found in the load test and its fix](../../assets/diagrams/rendered/ch10-ordernet.png){#fig-10-6 width="100%"}
 

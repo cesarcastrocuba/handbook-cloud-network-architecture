@@ -30,7 +30,7 @@ pipeline with clear retention and cost.
 ## 17.1 Sizing and Load Models {#sec-sizing-and-load-models}
 
 Capacity planning starts with how much work a solution must do. This section describes load models
-and how to size from them.
+and how to size from them. Figure 17.1 illustrates this section.
 
 ![Figure 17.1 — From business volumes to infrastructure capacity](../../assets/diagrams/rendered/ch17-loadmodel.png){#fig-17-1 width="100%"}
 
@@ -122,6 +122,7 @@ Decide how capacity for a known yearly peak is planned.
 ## 17.2 Autoscaling {#sec-autoscaling}
 
 Autoscaling adds and removes capacity as load changes. This section describes its layers and limits.
+Figure 17.2 illustrates this section.
 
 ![Figure 17.2 — Autoscaling layers: pods, nodes, and capacity behind them](../../assets/diagrams/rendered/ch17-scaling.png){#fig-17-2 width="100%"}
 
@@ -221,7 +222,7 @@ Decide how a web service scales during a promotion.
 ## 17.3 Network Latency and Throughput {#sec-network-latency-throughput}
 
 Networks have limits that appear only under load. This section describes the ones that most often
-affect solutions.
+affect solutions. Figure 17.3 illustrates this section.
 
 ![Figure 17.3 — Network limits that appear under load](../../assets/diagrams/rendered/ch17-netlimits.png){#fig-17-3 width="100%"}
 
@@ -315,6 +316,7 @@ Decide how a solution's high-volume calls to an external provider leave the netw
 ## 17.4 What to Measure in Infrastructure {#sec-what-to-measure}
 
 Infrastructure produces many signals. This section describes which ones matter for solution design.
+Figure 17.4 illustrates this section.
 
 ![Figure 17.4 — What to measure: users' experience first, then saturation and errors per layer](../../assets/diagrams/rendered/ch17-measure.png){#fig-17-4 width="100%"}
 
@@ -406,7 +408,7 @@ Decide what alerts wake an on-call engineer.
 ## 17.5 Where Telemetry Goes {#sec-where-telemetry-goes}
 
 Telemetry must be collected, processed, stored and paid for. This section describes the pipeline
-that carries it.
+that carries it. Figure 17.5 illustrates this section.
 
 ![Figure 17.5 — Telemetry pipeline: collect once, process, route to stores by purpose](../../assets/diagrams/rendered/ch17-pipeline.png){#fig-17-5 width="100%"}
 
@@ -527,7 +529,7 @@ orders than the year before. Checkout had to stay below 800 ms at the 95th perce
 : The retailer's Black Friday load plan
 
 **Decisions.** The load test passed at 1.5 times the planned peak. Capacity went up the evening
-before.
+before. Figure 17.6 illustrates the example.
 
 ![Figure 17.6 — Peak week capacity. Dashed arrows: the egress limit missed by the load test and its fix](../../assets/diagrams/rendered/ch17-peak.png){#fig-17-6 width="100%"}
 

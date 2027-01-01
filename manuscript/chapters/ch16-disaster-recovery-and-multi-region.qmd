@@ -32,7 +32,7 @@ to full rebuild.
 ## 16.1 Recovery Objectives in Design {#sec-recovery-objectives}
 
 Recovery objectives set how fast a service must return and how much data it may lose. This section
-describes how they shape designs.
+describes how they shape designs. Figure 16.1 illustrates this section.
 
 ![Figure 16.1 — Recovery objectives: from business tolerance to design and test](../../assets/diagrams/rendered/ch16-objectives.png){#fig-16-1 width="100%"}
 
@@ -133,7 +133,7 @@ Decide the recovery objective for a tier 1 solution in a regional failure.
 ## 16.2 Recovery Topologies {#sec-recovery-topologies}
 
 Recovery topologies describe how much of a solution runs in the recovery region before a disaster.
-This section compares them.
+This section compares them. Figure 16.2 illustrates this section.
 
 ![Figure 16.2 — Recovery topologies from cheapest to fastest](../../assets/diagrams/rendered/ch16-topologies.png){#fig-16-2 width="100%"}
 
@@ -236,7 +236,7 @@ Decide the topology for a tier 1 checkout service.
 ## 16.3 Immutable Backups and Rebuilding after Ransomware {#sec-immutable-backups}
 
 Attacks that reach production accounts can also reach their backups and replicas. This section
-describes how to recover from them.
+describes how to recover from them. Figure 16.3 illustrates this section.
 
 ![Figure 16.3 — Recovery from attack: immutable copies in a separate domain, rebuild from code in a clean environment](../../assets/diagrams/rendered/ch16-vault.png){#fig-16-3 width="100%"}
 
@@ -333,7 +333,7 @@ Decide where immutable copies of a tier 1 solution are kept.
 ## 16.4 Data Replication across Regions {#sec-data-replication}
 
 Data is the hardest part of multi-region design. This section describes replication options and
-their consequences.
+their consequences. Figure 16.4 illustrates this section.
 
 ![Figure 16.4 — Replication across regions: synchronous within the region, asynchronous between regions](../../assets/diagrams/rendered/ch16-replication.png){#fig-16-4 width="100%"}
 
@@ -427,7 +427,8 @@ Decide how a tier 1 database replicates to its recovery region.
 
 ## 16.5 Testing Recovery {#sec-testing-recovery}
 
-Recovery plans are hypotheses until tested. This section describes how to test them.
+Recovery plans are hypotheses until tested. This section describes how to test them. Figure 16.5
+illustrates this section.
 
 ![Figure 16.5 — Recovery tests from restore checks to full rebuild](../../assets/diagrams/rendered/ch16-tests.png){#fig-16-5 width="100%"}
 
@@ -539,7 +540,7 @@ Chapter 21 (Cyber Resilience Architecture) ({SEC:21})).
 : What the retailer's rebuild needed and where it came from
 
 **Decisions.** Nothing could be pulled from production during the rebuild. Bridges kept stores and
-warehouses running.
+warehouses running. Figure 16.6 illustrates the example.
 
 ![Figure 16.6 — Rebuild from the vault. Dashed arrows: the registry dependency found in the first exercise and its fix](../../assets/diagrams/rendered/ch16-rebuild.png){#fig-16-6 width="100%"}
 

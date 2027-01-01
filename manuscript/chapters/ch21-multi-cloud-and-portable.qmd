@@ -32,7 +32,7 @@ the evidence.
 ## 21.1 Reasons for More Than One Provider {#sec-reasons-for-multi-cloud}
 
 Enterprises use several providers for different reasons. This section describes them and what each
-requires of solutions.
+requires of solutions. Figure 21.1 illustrates this section.
 
 ![Figure 21.1 — Reasons for more than one provider and what each asks of solutions](../../assets/diagrams/rendered/ch21-reasons.png){#fig-21-1 width="100%"}
 
@@ -128,7 +128,7 @@ Decide where a solution runs when the enterprise has a primary and a second prov
 ## 21.2 Abstraction Layers {#sec-abstraction-layers}
 
 Abstraction layers hide provider differences behind common interfaces. This section describes where
-they help and where they hurt.
+they help and where they hurt. Figure 21.2 illustrates this section.
 
 ![Figure 21.2 — Abstraction layers from infrastructure code to application interfaces](../../assets/diagrams/rendered/ch21-layers.png){#fig-21-2 width="100%"}
 
@@ -234,7 +234,7 @@ Decide how a tier 1 solution's database is made portable.
 ## 21.3 Kubernetes as a Portability Layer {#sec-kubernetes-portability}
 
 Kubernetes is the most common portability layer for compute. This section describes what it makes
-portable and what it does not.
+portable and what it does not. Figure 21.3 illustrates this section.
 
 ![Figure 21.3 — What Kubernetes makes portable and what stays provider-specific](../../assets/diagrams/rendered/ch21-k8sport.png){#fig-21-3 width="100%"}
 
@@ -325,7 +325,8 @@ Decide how much of a solution's Kubernetes configuration is provider-neutral.
 
 ## 21.4 Data Gravity and Portability {#sec-data-gravity-portability}
 
-Data is heavy. This section describes how data shapes multi-cloud designs.
+Data is heavy. This section describes how data shapes multi-cloud designs. Figure 21.4 illustrates
+this section.
 
 ![Figure 21.4 — Data gravity: move work to data, move results rather than raw data](../../assets/diagrams/rendered/ch21-gravity.png){#fig-21-4 width="100%"}
 
@@ -415,7 +416,8 @@ Decide how a workload in a second provider gets its data.
 
 ## 21.5 The Cost of Portability {#sec-cost-of-portability}
 
-Portability has a price. This section describes how to account for it.
+Portability has a price. This section describes how to account for it. Figure 21.5 illustrates this
+section.
 
 ![Figure 21.5 — The cost of portability against the risk it reduces](../../assets/diagrams/rendered/ch21-portcost.png){#fig-21-5 width="100%"}
 
@@ -522,7 +524,7 @@ quarter.
 : The forecasting job's design on the second provider
 
 **Decisions.** The job's containers and manifests stayed the same. Storage and identity integrations
-came from provider modules.
+came from provider modules. Figure 21.6 illustrates the example.
 
 ![Figure 21.6 — Analytics in a second cloud. Dashed arrows: the raw data transfer and its fix](../../assets/diagrams/rendered/ch21-secondcloud.png){#fig-21-6 width="100%"}
 

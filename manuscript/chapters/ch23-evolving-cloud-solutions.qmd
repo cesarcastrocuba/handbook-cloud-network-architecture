@@ -30,6 +30,7 @@ followed.
 ## 23.1 Modernizing in Place {#sec-modernizing-in-place}
 
 Most solutions improve while they run. This section describes how to modernize without stopping.
+Figure 23.1 illustrates this section.
 
 ![Figure 23.1 — Modernizing in place: small steps on a running solution](../../assets/diagrams/rendered/ch23-modern.png){#fig-23-1 width="100%"}
 
@@ -125,6 +126,7 @@ Decide how a solution keeps its cluster versions current.
 ## 23.2 Retiring Infrastructure {#sec-retiring-infrastructure}
 
 Retirement removes cost, risk and work. This section describes how to retire infrastructure safely.
+Figure 23.2 illustrates this section.
 
 ![Figure 23.2 — Retirement in stages: find users, tell them, make read-only, stop, remove](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-2 width="100%"}
 
@@ -219,7 +221,7 @@ Decide how long a retired system's backups are kept after removal.
 ## 23.3 Sustainability in the Design {#sec-sustainability-in-design}
 
 Infrastructure uses energy and materials. This section describes how solution designs reduce their
-footprint.
+footprint. Figure 23.3 illustrates this section.
 
 ![Figure 23.3 — Sustainability levers in a solution design](../../assets/diagrams/rendered/ch23-sustain.png){#fig-23-3 width="100%"}
 
@@ -322,7 +324,7 @@ Decide how a flexible batch workload chooses where to run.
 ## 23.4 Adopting New Services Safely {#sec-adopting-new-services}
 
 Providers release new services constantly. This section describes how solutions adopt them without
-unmanaged risk.
+unmanaged risk. Figure 23.4 illustrates this section.
 
 ![Figure 23.4 — Adopting a new service: assess, trial with exit criteria, standardize or stop](../../assets/diagrams/rendered/ch23-adopt.png){#fig-23-4 width="100%"}
 
@@ -415,7 +417,7 @@ Decide when a new provider service may be used in production.
 ## 23.5 Architecture Reviews over Time {#sec-reviews-over-time}
 
 Solutions need periodic reviews after their first design review. This section describes how to run
-them.
+them. Figure 23.5 illustrates this section.
 
 ![Figure 23.5 — Reviews over a solution's life: design, periodic, triggered](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="100%"}
 
@@ -522,7 +524,8 @@ patching, and the file transfer server had been an exception to the private-by-d
 
 : Stages of retiring the web shop's last virtual machines
 
-**Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one.
+**Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one. Figure
+23.6 illustrates the example.
 
 ![Figure 23.6 — Retiring the last virtual machines. Dashed arrows: the address allow-list problem and its fix](../../assets/diagrams/rendered/ch23-lastvms.png){#fig-23-6 width="100%"}
 

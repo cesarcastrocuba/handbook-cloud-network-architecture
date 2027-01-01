@@ -30,7 +30,7 @@ of platforms small.
 ## 5.1 Virtual Machines and Bare Metal {#sec-virtual-machines-and-bare-metal}
 
 Virtual machines remain the most general compute option. This section describes when to use them,
-how to size them and when bare metal is needed.
+how to size them and when bare metal is needed. Figure 5.1 illustrates this section.
 
 ![Figure 5.1 — Virtual machines and bare metal: full control with full operational work](../../assets/diagrams/rendered/ch05-vms.png){#fig-5-1 width="100%"}
 
@@ -131,7 +131,8 @@ Decide when a component should run on virtual machines.
 ## 5.2 Containers and Managed Container Services {#sec-containers-and-managed-services}
 
 Containers package code with its dependencies and run it consistently anywhere. This section
-describes container runtimes and the managed services that run them.
+describes container runtimes and the managed services that run them. Figure 5.2 illustrates this
+section.
 
 ![Figure 5.2 — Ways to run containers, from serverless containers to full Kubernetes](../../assets/diagrams/rendered/ch05-containers.png){#fig-5-2 width="100%"}
 
@@ -241,7 +242,7 @@ Decide where a new containerized service should run.
 ## 5.3 Serverless Functions {#sec-serverless-functions}
 
 Functions run small pieces of code in response to events, with no servers to manage. This section
-describes where they fit and their limits.
+describes where they fit and their limits. Figure 5.3 illustrates this section.
 
 ![Figure 5.3 — Serverless functions: events trigger code; the provider scales and bills per use](../../assets/diagrams/rendered/ch05-functions.png){#fig-5-3 width="100%"}
 
@@ -337,7 +338,7 @@ Decide whether a task should run as a function.
 ## 5.4 MicroVMs and WebAssembly {#sec-microvms-and-webassembly}
 
 Some workloads need stronger isolation than containers or faster starts than virtual machines. This
-section describes microVMs and WebAssembly runtimes.
+section describes microVMs and WebAssembly runtimes. Figure 5.4 illustrates this section.
 
 ![Figure 5.4 — Isolation and start time: microVMs and WebAssembly between containers and virtual machines](../../assets/diagrams/rendered/ch05-isolation.png){#fig-5-4 width="100%"}
 
@@ -444,7 +445,7 @@ Decide how to isolate code that the enterprise did not write or review.
 ## 5.5 A Compute Decision Method {#sec-compute-decision-method}
 
 A short method helps teams choose compute consistently. This section describes the questions and the
-rules that keep platforms few.
+rules that keep platforms few. Figure 5.5 illustrates this section.
 
 ![Figure 5.5 — Compute decision method: questions in order, defaults at each answer](../../assets/diagrams/rendered/ch05-method.png){#fig-5-5 width="100%"}
 
@@ -558,7 +559,7 @@ expected load and recorded the review trigger.
 
 **Decisions.** The six choices used four of the five approved platforms, plus the sandboxed runtime
 class of Kubernetes. The supplier portal plugin runner received the sandboxed runtime because
-suppliers uploaded their own scripts.
+suppliers uploaded their own scripts. Figure 5.6 illustrates the example.
 
 ![Figure 5.6 — Six workloads through the decision method. Dashed arrows: the spot choice that failed in December and its fix](../../assets/diagrams/rendered/ch05-six.png){#fig-5-6 width="100%"}
 

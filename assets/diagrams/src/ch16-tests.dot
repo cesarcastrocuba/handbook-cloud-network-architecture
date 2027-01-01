@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Restore tests:\nmonthly"]; f [class="focal", label="Regional failover:\ntwice a year"]; b [label="Rebuild from vault\nin clean room:\nyearly"]; m [label="Measured times\nback into design"]; r -> f; f -> b; b -> m;
-}

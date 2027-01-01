@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Impact tolerance\nof the business\nservice"]; o [class="focal", label="RTO and RPO\nper solution"]; d [label="Topology and\nreplication design"]; v [label="Tests that measure\nreal times"]; t -> o; o -> d; d -> v; v -> o [style=dashed];
+digraph G {
+ rankdir=LR; newrank=true;
+ t [class="titled", label="Impact tolerance\nonline ordering: 4 hours"];
+ z [class="titled", label="Zone failure\nno data loss;\nminutes of interruption"];
+ c [class="titled", label="Corruption or failed\ndatabase failover\nRPO 5 min, RTO 1 h"];
+ r [class="focal titled", label="Regional failure\nRPO 5 min,\nRTO 4 h"];
+ a [class="titled", label="Destructive attack\nrecovery in 24 h\nfrom immutable copies"];
+ t -> z; t -> c; t -> r; t -> a;
+ {rank=same; z; c; r; a}
 }

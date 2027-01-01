@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [class="focal", label="Service under\npeak load"]; c [label="Connection limits:\nbalancers, databases"]; p [label="Port limits on\nshared egress"]; b [label="Bandwidth per\ninstance and link"]; l [label="Latency across\nzones and regions"]; s -> c; s -> p; s -> b; s -> l;
+digraph G {
+ rankdir=LR;
+ s [class="focal titled", label="Service under\npeak load"];
+ c [class="titled", label="Connection limits\nbalancers, databases;\nproxies pool connections"];
+ p [class="titled", label="Source ports\non NAT gateways"];
+ b [class="titled", label="Bandwidth\nper instance, link, volume"];
+ l [class="titled", label="Latency\nacross zones and regions"];
+ s -> c; s -> p; s -> b; s -> l;
 }

@@ -1,0 +1,9 @@
+type: bands
+title: Recovery topologies from cheapest to fastest
+alt: Backup and restore recovers in hours to a day, pilot light keeps data replicated with compute off, warm standby runs a smaller copy, and active-active serves from both regions; the order platform used warm standby for checkout with a standby cluster a third of the primary's size, and active-active for static content and catalogue reads.
+across: "Recovery order follows dependencies"
+items:
+  - {label: Active-active, text: "static content, catalogue reads"}
+  - {label: Warm standby, text: "checkout: a third of the primary's size", highlight: true}
+  - {label: Pilot light, text: "reporting"}
+  - {label: Backup and restore, text: "batch tools"}

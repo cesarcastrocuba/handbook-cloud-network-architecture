@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Load model from\nyear 2 telemetry"]; t [label="Load test: peak\nplus headroom"]; s [class="focal", label="Scaled in advance"]; x [label="Black Friday: NAT\nports exhausted,\n2 % payment errors"]; f [label="Fix: pooled\nconnections, more\nNAT addresses"]; m -> t; t -> s; s -> x [style=dashed]; x -> f [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ m [class="titled", label="Load model\nabout 210,000 orders;\nyear 2 telemetry"];
+ t [class="titled", label="Load test\n1.5 times the planned peak;\npayment provider stubbed"];
+ s [class="focal titled", label="Scaled in advance\ncheckout 620 ms at the\n95th percentile"];
+ x [class="titled", label="Black Friday, 09:40\nNAT ports at 85 %;\n2 % of payments fail, 25 min"];
+ f [class="titled", label="Fix\ntwo NAT addresses per zone;\npooled connections"];
+ m -> t; t -> s; s -> x [style=dashed]; x -> f [style=dashed];
+ {rank=same; s; x}
 }

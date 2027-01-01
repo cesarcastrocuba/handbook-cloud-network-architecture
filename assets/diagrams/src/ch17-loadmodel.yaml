@@ -1,0 +1,8 @@
+type: steps
+title: From business volumes to infrastructure capacity
+alt: Business volumes and calls and writes per event form the load model; peak and growth factors and headroom for the loss of a zone give capacity per component, checked by load tests; the order platform assumed about 9 calls and 4 writes per order and, in year 2, 190,000 Black Friday orders against about 38,000 on a normal day.
+items:
+  - {label: Business volumes, text: "190,000 orders vs 38,000"}
+  - {label: Load model, text: "9 calls, 4 writes per order", highlight: true}
+  - {label: Headroom, text: "lose a zone at peak"}
+  - {label: Capacity, text: "checked by load tests"}

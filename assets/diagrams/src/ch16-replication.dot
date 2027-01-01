@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Primary database,\nzone 1"]; s [label="Standby, zone 2:\nsynchronous"]; r [class="focal", label="Replica, second\nregion: asynchronous,\nlag in seconds"]; b [label="Backups to vault"]; p -> s; p -> r; p -> b [style=dashed];
+digraph G {
+ rankdir=TB;
+ p [class="titled", label="Order database\nprimary, zone 1"];
+ s [class="titled", label="Standby, zone 2\nsynchronous"];
+ r [class="focal titled", label="Replica, second EU region\nasynchronous; lag under 20 s"];
+ x [class="titled", label="Search index\nrebuilt from the catalogue\nin the recovery region"];
+ p -> s; p -> r; r -> x [style=dashed];
 }

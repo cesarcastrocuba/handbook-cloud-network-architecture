@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; v [label="Vault: code,\ndata, keys"]; c [class="focal", label="Clean accounts:\nlanding zone,\nclusters"]; s [label="Service running:\n22 h"]; x [label="Exercise 1: images\nonly in production\nregistry: 34 h"]; f [label="Fix: signed images\nin vault registry"]; v -> c; c -> s; x -> f [style=dashed]; f -> v [style=dashed];
+digraph G {
+ rankdir=TB;
+ v [class="titled", label="Vault\ncode, immutable data copies,\nkeys, signed images"];
+ c [class="focal titled", label="Clean accounts\nlanding zone, networks,\nclusters rebuilt from code"];
+ s [class="titled", label="Service running\nmonth 33: 22 hours"];
+ x [class="titled", label="Month 27: 34 hours\nmanifests pointed to the\nproduction registry"];
+ f [class="titled", label="Fix\nsigned images copied weekly\nto the vault registry"];
+ b [class="titled", label="Store and warehouse bridges\ncover the gap to the 2 h\nand 4 h tolerances"];
+ v -> c; c -> s; x -> f [style=dashed]; f -> v [style=dashed]; b -> s [style=dashed];
+ 
 }

@@ -1,0 +1,8 @@
+type: pyramid
+title: What to measure
+alt: Measurement starts with the users' experience, then service signals at gateways and mesh, then resources by utilization, saturation and errors, then limits and quotas; the order platform's dashboards started with checkout success and latency by country, and quotas, connections and NAT ports alerted at 70 % and 85 %.
+items:
+  - {label: User experience, text: "checkout success, latency by country", highlight: true}
+  - {label: Services, text: "rate, errors, duration"}
+  - {label: Resources, text: "utilization, saturation, errors"}
+  - {label: Limits and quotas, text: "alerts at 70 % and 85 %"}

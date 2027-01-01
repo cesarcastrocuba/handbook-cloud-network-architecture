@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Services and\ninfrastructure"]; c [class="focal", label="Collectors:\none standard,\nfilter and enrich"]; m [label="Metrics store"]; l [label="Logs store"]; t [label="Traces store"]; s -> c; c -> m; c -> l; c -> t;
+digraph G {
+ rankdir=LR;
+ s [class="titled", label="Services and\ninfrastructure"];
+ c [class="focal titled", label="Collectors\none standard per cluster;\nfilter, sample, redact"];
+ m [class="titled", label="Metrics\nlong retention of aggregates"];
+ t [class="titled", label="Traces\ncheckout sampled at 10 %,\nall errors kept"];
+ l [class="titled", label="Logs\naudit logs kept longer"];
+ s -> c; c -> m; c -> t; c -> l;
 }

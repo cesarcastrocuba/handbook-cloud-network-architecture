@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [class="focal", label="Solution traffic"]; z [label="Between zones"]; r [label="Between regions"]; i [label="To the internet"]; g [label="Through NAT and\nfirewalls per GB"]; p [label="To other\nproviders"]; s -> z; s -> r; s -> i; s -> g; s -> p;
+digraph G {
+ rankdir=LR;
+ s [class="focal titled", label="Solution traffic\nabout EUR 41,000 a month\nin year 2"];
+ z [class="titled", label="Between zones\nservice calls, replication"];
+ r [class="titled", label="Between regions\nrecovery replication"];
+ i [class="titled", label="To the internet\nideally through a CDN"];
+ g [class="titled", label="Processing per GB\nNAT, firewalls, hubs"];
+ s -> z; s -> r; s -> i; s -> g;
 }

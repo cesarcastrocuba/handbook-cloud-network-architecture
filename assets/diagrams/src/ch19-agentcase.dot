@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Agent identity"]; s [class="focal", label="Actions service:\nsix actions,\nlimits, approval"]; c [label="Clusters"]; x [label="Staging: agent in\nplatform group\ndeletes a policy"]; f [label="Fix: own role,\ndeny rules, pipeline\ncheck"]; a -> s; s -> c; x -> f [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ a [class="titled", label="Agent identity\nown role only"];
+ s [class="focal titled", label="Actions service\nnarrow permissions per action;\nabout one approval a night"];
+ c [class="titled", label="Clusters\nabout 30 % of night alerts"];
+ x [class="titled", label="Staging trial\nagent in the engineers' group\ndeletes a network policy"];
+ f [class="titled", label="Fix\ndeny rules on every agent;\npipeline rejects agents in groups"];
+ a -> s; s -> c; a -> x [style=dashed]; x -> f [style=dashed];
+ {rank=same; s; x}
 }

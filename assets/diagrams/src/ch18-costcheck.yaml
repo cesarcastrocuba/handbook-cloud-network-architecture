@@ -1,0 +1,8 @@
+type: steps
+title: Cost checks in the delivery path
+alt: A code change gets a cost estimate in the pull request, with approval above a threshold, then guardrails on tags, sizes and regions, daily anomaly detection and monthly reviews of unit cost; from year 2 changes to the order platform adding more than EUR 2,000 a month needed the solution architect's approval.
+items:
+  - {label: Estimate in the pull request, text: "monthly cost change"}
+  - {label: Approval threshold, text: "over EUR 2,000 a month", highlight: true}
+  - {label: Guardrails, text: "tags, sizes, regions"}
+  - {label: Anomalies and reviews, text: "daily alerts, unit cost trends"}

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Internet"]; e [class="focal", label="Designed entry:\nedge, gateway"]; s [label="Services on\nprivate addresses"]; m [label="Managed services:\nprivate endpoints,\npublic access off"]; i -> e; e -> s; s -> m;
+digraph G {
+ rankdir=TB;
+ i [label="Internet"];
+ e [class="focal titled", label="Designed entry\nedge provider, API gateway"];
+ s [class="titled", label="Services\nprivate subnets"];
+ m [class="titled", label="Managed services\nprivate endpoints"];
+ g [class="titled", label="Guardrails\nno public storage, databases\nor instance addresses"];
+ i -> e; e -> s; s -> m; g -> s [style=dashed]; g -> m [style=dashed];
 }

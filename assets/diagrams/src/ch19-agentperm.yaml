@@ -1,0 +1,8 @@
+type: steps
+title: Agent permissions
+alt: Agents read telemetry and configuration widely, act only through an actions service with checked parameters, need human approval for production actions above a threshold, and every action is logged with its trigger; the retailer's diagnostic agent from year 2 was read-only.
+items:
+  - {label: Read, text: "telemetry, configuration; year 2 agent"}
+  - {label: Act through actions, text: "restart, scale, roll back", highlight: true}
+  - {label: Approve, text: "production above a threshold"}
+  - {label: Log and review, text: "action, agent, trigger"}

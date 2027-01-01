@@ -1,0 +1,10 @@
+type: bars
+title: Transfer and processing charges by flow before the redesign
+alt: In year 2 the order platform and data platform paid about EUR 41,000 a month; the three largest flows changed first, with a gateway endpoint for object storage, zone-local consumers and same-zone routing, and charges fell to about EUR 19,000 a month.
+unit: k€ a month
+bars:
+  - {label: Archives via NAT, text: "storage gateway endpoint", value: 14, highlight: true}
+  - {label: Broker across zones, text: "same-zone consumers", value: 11}
+  - {label: Calls across zones, text: "same-zone routing", value: 7}
+  - {label: Second-region copy, text: "compression only", value: 6}
+  - {label: Other, text: "no change", value: 3}

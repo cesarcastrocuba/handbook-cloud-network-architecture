@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Solution cost\nfrom tagged accounts"]; v [label="Business volume:\norders, requests"]; u [class="focal", label="Unit cost:\ncost per order"]; t [label="Target and trend"]; c -> u; v -> u; u -> t;
+digraph G {
+ rankdir=LR;
+ c [class="titled", label="Solution cost\naccounts and tags allocate\nabout 95 %; hub by traffic"];
+ v [class="titled", label="Business volume\norders"];
+ u [class="focal titled", label="Unit cost\ncost per order"];
+ t [class="titled", label="Target and trend\nreviewed monthly"];
+ c -> u; v -> u; u -> t;
 }

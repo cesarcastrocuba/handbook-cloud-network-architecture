@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; k [class="focal", label="Key service:\nmaster keys,\nowners, policies"]; d [label="Data keys per\nresource"]; s [label="Encrypted data:\nstorage, databases"]; l [label="Logs of key use"]; k -> d; d -> s; k -> l [style=dashed];
+digraph G {
+ rankdir=LR;
+ k [class="focal titled", label="Key service\ncustomer-managed keys\nfor tier 1 data"];
+ d [class="titled", label="Data keys\nper resource"];
+ s [class="titled", label="Encrypted data\nstorage, databases"];
+ r [class="titled", label="Second EU region\nkeys replicated"];
+ k -> d; d -> s; k -> r;
 }

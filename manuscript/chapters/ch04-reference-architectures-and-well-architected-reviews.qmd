@@ -337,7 +337,7 @@ automated check that measures how well a system meets a chosen architectural cha
 **What it includes.** The rule it checks, such as three zones for production clusters. The
 measurement, from code, accounts or monitoring. A threshold. An owner. A mode: block a change, warn,
 or report. The idea comes from
-[*Building Evolutionary Architectures*]{source=ford-2022-building-evolutionary-architectures}.
+*[Building Evolutionary Architectures]{source=ford-2022-building-evolutionary-architectures}*.
 
 **Why it is needed.** Infrastructure suits fitness functions well, because its configuration can be
 read by machines. Most design rules on placement, exposure and redundancy can be checked
@@ -587,5 +587,5 @@ standby cluster cut checkout's recovery capacity cost by about half. The review 
   guidance.
 - [Google Cloud Well-Architected Framework]{source=google-cloud-well-architected}: pillars and
   perspectives.
-- [*Building Evolutionary Architectures*]{source=ford-2022-building-evolutionary-architectures}:
+- *[Building Evolutionary Architectures]{source=ford-2022-building-evolutionary-architectures}*:
   fitness functions.

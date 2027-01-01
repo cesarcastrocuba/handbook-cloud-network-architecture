@@ -1,0 +1,131 @@
+# Patterns of Appendix E (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Foundation Patterns:
+- name: Six views, recorded decisions
+  problem: Designs that reviewers cannot check
+  solution: A small set of views for named readers and a decision record for each significant choice
+  section: 1.4, 22.7
+  match: decision record
+- name: Measurable infrastructure requirements
+  problem: Targets such as "highly available" that no test can fail
+  solution: Targets with numbers, conditions and tests, derived from business impact
+  section: '2.1'
+  match: quality targets
+- name: Latency budget per hop
+  problem: Response times that nobody owns
+  solution: The page or call budget divided between edge, network, services and data
+  section: '2.3'
+  match: latency budget
+- name: Responsibility matrix per service
+  problem: Tasks that fall between provider and team
+  solution: Service by task table with an owner for every cell, restore tests included
+  section: '3.3'
+  match: responsibility matrix
+- name: Reference design plus fitness functions
+  problem: Each team reinvents the same infrastructure
+  solution: Enterprise reference designs with automated checks that block, warn or report
+  section: '4.4'
+  match: fitness function
+Compute and Storage Patterns:
+- name: Short list of compute platforms
+  problem: Every team chooses its own runtime
+  solution: A few approved platforms with a calibration of typical workloads
+  section: '5.5'
+  match: short list of platforms
+- name: Few shared clusters in rings
+  problem: Dozens of clusters to upgrade
+  solution: Shared clusters per environment and region, upgraded in rings, with requests and quotas enforced
+  section: '6.2'
+  match: rings
+- name: Storage classes by failure domain
+  problem: Volumes that fail with their zone
+  solution: Zonal and regional classes, snapshots to a separate account, immutable for a set period
+  section: '7.1'
+  match: storage classes
+- name: Sandbox per agent session
+  problem: Agent-generated code with broad reach
+  solution: A microVM or sandbox per session, egress through a gateway, per-session tokens
+  section: 8.3, 8.4
+  match: session
+- name: Store that works offline
+  problem: Stores stopped by a wide-area outage
+  solution: Local services, local token validation and queues that catch up, tested longer than the design limit
+  section: 9.2, 9.3
+  match: offline
+Network Design Patterns:
+- name: Non-routed pod ranges
+  problem: Clusters that exhaust routable addresses
+  solution: Pod ranges outside the routed plan, nodes and entries on routable subnets
+  section: 10.1, 10.5
+  match: Non-routed
+- name: Private by endpoint, public off
+  problem: Managed services reachable from the internet
+  solution: Private endpoints with private DNS in every region and public access disabled by guardrail
+  section: '11.2'
+  match: public access disabled
+- name: Step-wise traffic shift
+  problem: Region moves that overload the receiving side
+  solution: Global entry, pre-scaling and weights in steps after the data is ready
+  section: '12.5'
+  match: in steps
+- name: Lean cache key
+  problem: Low hit ratios and overloaded origins
+  solution: Keys with only what changes content, versioned assets, origin locked to the edge
+  section: 13.2, 13.3
+  match: cache key
+- name: Flows before policies
+  problem: Network policies that break real calls
+  solution: Flow logs over at least a month, then default deny and strict mutual TLS per namespace
+  section: 14.5, 14.7
+  match: default deny
+Quality Attribute Patterns:
+- name: Dependency trace
+  problem: Single-zone resources hidden in multi-zone designs
+  solution: Walk the request path with flows and configuration; zone isolation game days
+  section: '15.6'
+- name: Warm standby with tested runbook
+  problem: Regional recovery measured in many hours
+  solution: A smaller running copy, scaled up by commands, tested twice a year
+  section: '16.2'
+  match: warm standby
+- name: Rebuild from the vault
+  problem: Recovery from attacks that reach production
+  solution: Code, signed images, data and keys in a separate organization; yearly rebuild exercise
+  section: '16.6'
+- name: Load model from business volumes
+  problem: Capacity planned from averages
+  solution: Calls and writes per business event, peak factors and headroom, egress included in tests
+  section: '17.1'
+  match: load model
+- name: Flows with volumes and charges
+  problem: Transfer charges nobody can explain
+  solution: Data paths with volumes and costs in the network view; storage endpoints; zone-local reads
+  section: '18.3'
+  match: Showing Data Paths in Designs
+- name: Designed actions for agents
+  problem: Agents with broad cloud permissions
+  solution: An actions service with limits and approvals; agent identities outside human groups
+  section: '19.5'
+  match: designed actions
+Delivery and Transition Patterns:
+- name: Read-only at cutover
+  problem: Forgotten callers writing to the old system
+  solution: The old system becomes read-only when names switch, so missed callers fail loudly
+  section: 20.4, 20.6
+- name: Results across providers
+  problem: Raw data moved between clouds
+  solution: Work runs near data; features or results cross providers
+  section: '21.7'
+- name: One model, many views
+  problem: Hand-drawn diagrams that disagree with the accounts
+  solution: Views generated from code, inventories and flows, with a weekly drift report
+  section: '22.2'
+  match: Comparing Intent and Reality
+- name: Retirement in stages
+  problem: Old infrastructure that nobody dares to switch off
+  solution: Find dependents, notify partners with new addresses, read-only, stop, remove, clean up
+  section: 23.2, 23.6
+- name: Trial with exit criteria
+  problem: New services adopted by accident
+  solution: Time-boxed trials, then a module and guardrails, or a recorded stop
+  section: '23.4'

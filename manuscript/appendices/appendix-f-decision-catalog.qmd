@@ -8,7 +8,6 @@ This catalog lists the recurring decisions from the Decision & Trade-off callout
 
 **Which decisions expire.** Choices of services and products are valid for a year or two. Decisions on topology, tiers, identity models and data placement are valid for several years. Write the expiry into the record.
 
-
 ## F.1 Chapter 1: Cloud and Network Architecture Foundations
 
 | Decision | Options compared | Section |

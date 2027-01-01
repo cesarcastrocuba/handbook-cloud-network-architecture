@@ -133,9 +133,9 @@ Decide the default service model for new components.
 ## 3.2 Regions, Zones and Edge Locations {#sec-regions-zones-edge}
 
 Cloud services run in places with defined failure boundaries. This section describes regions, zones
-and edge locations and how designs use them. Figure 3.2 nests zones in regions and places edge locations near users.
+and edge locations and how designs use them. Figure 3.2 shows a region with three zones and the edge locations in front of it.
 
-![Figure 3.2 — Regions contain zones; edge locations sit near users. Failure domains from small to large](../../assets/diagrams/rendered/ch03-regions.png){#fig-3-2 width="100%"}
+![Figure 3.2 — Regions contain zones with separate power and network; edge locations sit near users](../../assets/diagrams/rendered/ch03-regions.png){#fig-3-2 width="100%"}
 
 ### 3.2.1 Regions
 

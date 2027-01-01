@@ -33,7 +33,7 @@ a failure behaviour and a DNS design, tested in each region the solution uses.
 Networks inside clouds connect by peering or through transit hubs. This section describes the
 options and when each fits.
 
-![Figure 11.1 — Peering and transit: direct pairs versus a hub that routes between many networks](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="39%"}
+![Figure 11.1 — Peering and transit: direct pairs versus a hub that routes between many networks](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="100%"}
 
 ### 11.1.1 Network Peering
 
@@ -130,7 +130,7 @@ Decide how two high-traffic networks in the same region should connect.
 Managed services have public endpoints by default. This section describes how to reach them
 privately.
 
-![Figure 11.2 — Private access to a managed service: endpoint in the solution's subnet, private DNS, public access disabled](../../assets/diagrams/rendered/ch11-private.png){#fig-11-2 width="51%"}
+![Figure 11.2 — Private access to a managed service: endpoint in the solution's subnet, private DNS, public access disabled](../../assets/diagrams/rendered/ch11-private.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Private Endpoints
 
@@ -228,7 +228,7 @@ Decide where to place private endpoints for a widely used managed service.
 VPNs carry private traffic over public networks. This section describes their roles in solution
 designs.
 
-![Figure 11.3 — VPN roles: site-to-site tunnels for networks, user VPNs for people, each with limits](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="49%"}
+![Figure 11.3 — VPN roles: site-to-site tunnels for networks, user VPNs for people, each with limits](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Site-to-Site VPNs
 
@@ -325,7 +325,7 @@ Decide how a partner should reach a solution.
 Zero trust network access gives people access to applications rather than networks. This section
 describes how solutions use it.
 
-![Figure 11.4 — Zero trust network access: identity, device and policy decide access per application](../../assets/diagrams/rendered/ch11-ztna.png){#fig-11-4 width="69%"}
+![Figure 11.4 — Zero trust network access: identity, device and policy decide access per application](../../assets/diagrams/rendered/ch11-ztna.png){#fig-11-4 width="100%"}
 
 ### 11.4.1 Principles of Zero Trust Access
 
@@ -432,7 +432,7 @@ Decide how remote administrators reach production systems.
 Dedicated links carry heavy or critical traffic between sites and clouds. This section describes how
 solutions depend on them.
 
-![Figure 11.5 — Dedicated links in a solution: two locations, two paths, known capacity and failover](../../assets/diagrams/rendered/ch11-links.png){#fig-11-5 width="53%"}
+![Figure 11.5 — Dedicated links in a solution: two locations, two paths, known capacity and failover](../../assets/diagrams/rendered/ch11-links.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 When Solutions Need Dedicated Links
 
@@ -548,7 +548,7 @@ regions.
 **Decisions.** Both model sources used private paths. The gateway's fallback route pointed to the
 private endpoint in the second region.
 
-![Figure 11.6 — Private paths to model endpoints. Dashed arrows: the DNS gap found in the fallback test and its fix](../../assets/diagrams/rendered/ch11-models.png){#fig-11-6 width="50%"}
+![Figure 11.6 — Private paths to model endpoints. Dashed arrows: the DNS gap found in the fallback test and its fix](../../assets/diagrams/rendered/ch11-models.png){#fig-11-6 width="100%"}
 
 **Failure scenario.** In the first fallback test, the gateway in the second region could not reach
 its models. The private DNS zone for the model service was linked only to the first region's

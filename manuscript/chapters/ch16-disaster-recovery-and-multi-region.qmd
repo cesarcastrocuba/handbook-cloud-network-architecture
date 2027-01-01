@@ -34,7 +34,7 @@ to full rebuild.
 Recovery objectives set how fast a service must return and how much data it may lose. This section
 describes how they shape designs.
 
-![Figure 16.1 — Recovery objectives: from business tolerance to design and test](../../assets/diagrams/rendered/ch16-objectives.png){#fig-16-1 width="33%"}
+![Figure 16.1 — Recovery objectives: from business tolerance to design and test](../../assets/diagrams/rendered/ch16-objectives.png){#fig-16-1 width="100%"}
 
 ### 16.1.1 Recovery Time and Recovery Point
 
@@ -135,7 +135,7 @@ Decide the recovery objective for a tier 1 solution in a regional failure.
 Recovery topologies describe how much of a solution runs in the recovery region before a disaster.
 This section compares them.
 
-![Figure 16.2 — Recovery topologies from cheapest to fastest](../../assets/diagrams/rendered/ch16-topologies.png){#fig-16-2 width="25%"}
+![Figure 16.2 — Recovery topologies from cheapest to fastest](../../assets/diagrams/rendered/ch16-topologies.png){#fig-16-2 width="100%"}
 
 ### 16.2.1 Backup and Restore
 
@@ -238,7 +238,7 @@ Decide the topology for a tier 1 checkout service.
 Attacks that reach production accounts can also reach their backups and replicas. This section
 describes how to recover from them.
 
-![Figure 16.3 — Recovery from attack: immutable copies in a separate domain, rebuild from code in a clean environment](../../assets/diagrams/rendered/ch16-vault.png){#fig-16-3 width="24%"}
+![Figure 16.3 — Recovery from attack: immutable copies in a separate domain, rebuild from code in a clean environment](../../assets/diagrams/rendered/ch16-vault.png){#fig-16-3 width="100%"}
 
 ### 16.3.1 Why Replication Is Not Enough
 
@@ -335,7 +335,7 @@ Decide where immutable copies of a tier 1 solution are kept.
 Data is the hardest part of multi-region design. This section describes replication options and
 their consequences.
 
-![Figure 16.4 — Replication across regions: synchronous within the region, asynchronous between regions](../../assets/diagrams/rendered/ch16-replication.png){#fig-16-4 width="81%"}
+![Figure 16.4 — Replication across regions: synchronous within the region, asynchronous between regions](../../assets/diagrams/rendered/ch16-replication.png){#fig-16-4 width="100%"}
 
 ### 16.4.1 Synchronous and Asynchronous Replication
 
@@ -429,7 +429,7 @@ Decide how a tier 1 database replicates to its recovery region.
 
 Recovery plans are hypotheses until tested. This section describes how to test them.
 
-![Figure 16.5 — Recovery tests from restore checks to full rebuild](../../assets/diagrams/rendered/ch16-tests.png){#fig-16-5 width="24%"}
+![Figure 16.5 — Recovery tests from restore checks to full rebuild](../../assets/diagrams/rendered/ch16-tests.png){#fig-16-5 width="100%"}
 
 ### 16.5.1 Restore Tests
 
@@ -541,7 +541,7 @@ Chapter 21 (Cyber Resilience Architecture) ({SEC:21})).
 **Decisions.** Nothing could be pulled from production during the rebuild. Bridges kept stores and
 warehouses running.
 
-![Figure 16.6 — Rebuild from the vault. Dashed arrows: the registry dependency found in the first exercise and its fix](../../assets/diagrams/rendered/ch16-rebuild.png){#fig-16-6 width="24%"}
+![Figure 16.6 — Rebuild from the vault. Dashed arrows: the registry dependency found in the first exercise and its fix](../../assets/diagrams/rendered/ch16-rebuild.png){#fig-16-6 width="100%"}
 
 **Failure scenario.** The first exercise, in month 27, took 34 hours. The infrastructure code was in
 the vault, but the cluster manifests pointed to the production container registry. The team rebuilt

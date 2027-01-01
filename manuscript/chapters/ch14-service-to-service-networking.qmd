@@ -32,7 +32,7 @@ works across clusters and regions without hard-coded addresses.
 Traffic between services inside a data centre or cloud is called east-west. This section describes
 its characteristics.
 
-![Figure 14.1 — East-west and north-south traffic: users enter once, services call each other many times](../../assets/diagrams/rendered/ch14-eastwest.png){#fig-14-1 width="34%"}
+![Figure 14.1 — East-west and north-south traffic: users enter once, services call each other many times](../../assets/diagrams/rendered/ch14-eastwest.png){#fig-14-1 width="100%"}
 
 ### 14.1.1 East-West Traffic
 
@@ -129,7 +129,7 @@ Decide how traffic between services is encrypted.
 A service mesh moves networking functions out of services and into the platform. This section
 describes what it provides and costs.
 
-![Figure 14.2 — Service mesh: data plane in every path, control plane distributing identity and policy](../../assets/diagrams/rendered/ch14-mesh.png){#fig-14-2 width="39%"}
+![Figure 14.2 — Service mesh: data plane in every path, control plane distributing identity and policy](../../assets/diagrams/rendered/ch14-mesh.png){#fig-14-2 width="100%"}
 
 ### 14.2.1 Service Mesh
 
@@ -226,7 +226,7 @@ Decide whether a solution adopts a service mesh.
 eBPF lets networking functions run inside the operating system kernel. This section describes how it
 changes cluster networking.
 
-![Figure 14.3 — eBPF networking: functions in the kernel instead of proxies and long rule chains](../../assets/diagrams/rendered/ch14-ebpf.png){#fig-14-3 width="46%"}
+![Figure 14.3 — eBPF networking: functions in the kernel instead of proxies and long rule chains](../../assets/diagrams/rendered/ch14-ebpf.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 eBPF
 
@@ -329,7 +329,7 @@ Decide what provides encryption and identity between services in a cluster.
 
 Services need to find each other. This section describes discovery inside and across clusters.
 
-![Figure 14.4 — Service discovery: names inside the cluster, shared names across clusters and regions](../../assets/diagrams/rendered/ch14-discovery.png){#fig-14-4 width="20%"}
+![Figure 14.4 — Service discovery: names inside the cluster, shared names across clusters and regions](../../assets/diagrams/rendered/ch14-discovery.png){#fig-14-4 width="100%"}
 
 ### 14.4.1 Service Discovery
 
@@ -419,7 +419,7 @@ Decide how two clusters' services call each other.
 Network policies decide which workloads may talk to which. This section describes how solutions use
 them.
 
-![Figure 14.5 — Network policies: default deny, then allow the calls the design needs](../../assets/diagrams/rendered/ch14-netpol.png){#fig-14-5 width="72%"}
+![Figure 14.5 — Network policies: default deny, then allow the calls the design needs](../../assets/diagrams/rendered/ch14-netpol.png){#fig-14-5 width="100%"}
 
 ### 14.5.1 Network Policies
 
@@ -530,7 +530,7 @@ data by the end of year 3. Peak season started in month 22, and no release freez
 **Decisions.** Teams kept releasing during every stage. Strict mode needed a flow check showing no
 plain-text callers.
 
-![Figure 14.6 — Mesh rollout in stages. Dashed arrows: the strict-mode outage and the added check](../../assets/diagrams/rendered/ch14-meshrollout.png){#fig-14-6 width="25%"}
+![Figure 14.6 — Mesh rollout in stages. Dashed arrows: the strict-mode outage and the added check](../../assets/diagrams/rendered/ch14-meshrollout.png){#fig-14-6 width="100%"}
 
 **Failure scenario.** Strict mode on the inventory namespace broke a monthly stock reconciliation
 export to replenishment. The export job ran in the data platform's cluster, outside the mesh, and

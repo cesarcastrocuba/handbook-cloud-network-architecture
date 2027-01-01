@@ -31,7 +31,7 @@ followed.
 
 Most solutions improve while they run. This section describes how to modernize without stopping.
 
-![Figure 23.1 — Modernizing in place: small steps on a running solution](../../assets/diagrams/rendered/ch23-modern.png){#fig-23-1 width="31%"}
+![Figure 23.1 — Modernizing in place: small steps on a running solution](../../assets/diagrams/rendered/ch23-modern.png){#fig-23-1 width="100%"}
 
 ### 23.1.1 Modernizing in Place
 
@@ -126,7 +126,7 @@ Decide how a solution keeps its cluster versions current.
 
 Retirement removes cost, risk and work. This section describes how to retire infrastructure safely.
 
-![Figure 23.2 — Retirement in stages: find users, tell them, make read-only, stop, remove](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-2 width="25%"}
+![Figure 23.2 — Retirement in stages: find users, tell them, make read-only, stop, remove](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-2 width="100%"}
 
 ### 23.2.1 Decommissioning
 
@@ -324,7 +324,7 @@ Decide how a flexible batch workload chooses where to run.
 Providers release new services constantly. This section describes how solutions adopt them without
 unmanaged risk.
 
-![Figure 23.4 — Adopting a new service: assess, trial with exit criteria, standardize or stop](../../assets/diagrams/rendered/ch23-adopt.png){#fig-23-4 width="51%"}
+![Figure 23.4 — Adopting a new service: assess, trial with exit criteria, standardize or stop](../../assets/diagrams/rendered/ch23-adopt.png){#fig-23-4 width="100%"}
 
 ### 23.4.1 Assessing New Services
 
@@ -417,7 +417,7 @@ Decide when a new provider service may be used in production.
 Solutions need periodic reviews after their first design review. This section describes how to run
 them.
 
-![Figure 23.5 — Reviews over a solution's life: design, periodic, triggered](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="49%"}
+![Figure 23.5 — Reviews over a solution's life: design, periodic, triggered](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="100%"}
 
 ### 23.5.1 Periodic Reviews
 
@@ -524,7 +524,7 @@ patching, and the file transfer server had been an exception to the private-by-d
 
 **Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one.
 
-![Figure 23.6 — Retiring the last virtual machines. Dashed arrows: the address allow-list problem and its fix](../../assets/diagrams/rendered/ch23-lastvms.png){#fig-23-6 width="55%"}
+![Figure 23.6 — Retiring the last virtual machines. Dashed arrows: the address allow-list problem and its fix](../../assets/diagrams/rendered/ch23-lastvms.png){#fig-23-6 width="100%"}
 
 **Failure scenario.** After the switch, one carrier's nightly manifests failed for a day. Its
 firewall allowed connections only to the old server's address, and the notice had not mentioned the

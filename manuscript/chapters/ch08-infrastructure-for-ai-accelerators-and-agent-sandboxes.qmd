@@ -34,7 +34,7 @@ models and shared platforms where they suffice.
 Accelerators run the matrix arithmetic of AI far faster than general processors. This section
 describes their kinds and how to obtain them in the cloud.
 
-![Figure 8.1 — Accelerators in the cloud: kinds, instance families and ways to obtain capacity](../../assets/diagrams/rendered/ch08-accel.png){#fig-8-1 width="68%"}
+![Figure 8.1 — Accelerators in the cloud: kinds, instance families and ways to obtain capacity](../../assets/diagrams/rendered/ch08-accel.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 Kinds of Accelerators
 
@@ -140,7 +140,7 @@ Decide how to secure accelerator capacity for a seasonal peak.
 Serving runs a model so that applications can call it. This section describes whether to buy or
 build serving, where to place it and how it scales.
 
-![Figure 8.2 — Serving models: managed model services or self-served models behind a gateway](../../assets/diagrams/rendered/ch08-serving.png){#fig-8-2 width="51%"}
+![Figure 8.2 — Serving models: managed model services or self-served models behind a gateway](../../assets/diagrams/rendered/ch08-serving.png){#fig-8-2 width="100%"}
 
 ### 8.2.1 Managed Model Services
 
@@ -249,7 +249,7 @@ Decide whether to self-serve a model.
 Agents plan, call tools and sometimes write code. Their runtime is where they execute and keep
 session state. This section describes the options.
 
-![Figure 8.3 — An agent runtime: sessions, tools, identity and state, in a managed service or on the platform](../../assets/diagrams/rendered/ch08-runtime.png){#fig-8-3 width="68%"}
+![Figure 8.3 — An agent runtime: sessions, tools, identity and state, in a managed service or on the platform](../../assets/diagrams/rendered/ch08-runtime.png){#fig-8-3 width="100%"}
 
 ### 8.3.1 What an Agent Runtime Does
 
@@ -347,7 +347,7 @@ Decide where the enterprise's agents run.
 Agents that run code need sandboxes. This section describes the levels of isolation and how to
 choose among them.
 
-![Figure 8.4 — Sandbox levels for agent-generated code, from weakest to strongest isolation](../../assets/diagrams/rendered/ch08-sandbox.png){#fig-8-4 width="52%"}
+![Figure 8.4 — Sandbox levels for agent-generated code, from weakest to strongest isolation](../../assets/diagrams/rendered/ch08-sandbox.png){#fig-8-4 width="100%"}
 
 ### 8.4.1 Why Agents Need Sandboxes
 
@@ -453,7 +453,7 @@ Decide the isolation level for an agent that runs generated code.
 AI infrastructure is expensive and its demand is hard to forecast. This section describes how to
 manage its cost and capacity.
 
-![Figure 8.5 — Cost and capacity of AI: per use case, with model size, routing and capacity plans](../../assets/diagrams/rendered/ch08-aicost.png){#fig-8-5 width="46%"}
+![Figure 8.5 — Cost and capacity of AI: per use case, with model size, routing and capacity plans](../../assets/diagrams/rendered/ch08-aicost.png){#fig-8-5 width="100%"}
 
 ### 8.5.1 Cost per Use Case
 
@@ -571,7 +571,7 @@ security architect. They compared a managed agent runtime with the enterprise's 
 internal APIs behind private endpoints. Each session received a token exchanged for the manager's
 store only.
 
-![Figure 8.6 — The store operations agent's runtime. Dashed arrows: the shared token found in the pilot and its fix](../../assets/diagrams/rendered/ch08-agent.png){#fig-8-6 width="67%"}
+![Figure 8.6 — The store operations agent's runtime. Dashed arrows: the shared token found in the pilot and its fix](../../assets/diagrams/rendered/ch08-agent.png){#fig-8-6 width="100%"}
 
 **Failure scenario.** In the second pilot week, the ticket tool still used a shared service token
 with access to every store. A manager pasted a supplier message that named other store numbers, and

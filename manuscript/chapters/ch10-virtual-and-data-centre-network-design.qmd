@@ -32,7 +32,7 @@ fabrics use spine-leaf with EVPN and VXLAN so that they scale and can be managed
 A virtual network is a private network inside a cloud account. This section describes how to
 structure it.
 
-![Figure 10.1 — A virtual network split into subnets by tier and zone, with routes and controls](../../assets/diagrams/rendered/ch10-vnet.png){#fig-10-1 width="77%"}
+![Figure 10.1 — A virtual network split into subnets by tier and zone, with routes and controls](../../assets/diagrams/rendered/ch10-vnet.png){#fig-10-1 width="100%"}
 
 ### 10.1.1 Virtual Networks
 
@@ -130,7 +130,7 @@ Decide how Kubernetes pods get addresses in a cloud network.
 Many accounts need common connectivity and controls. This section describes the hub-and-spoke model
 and the services that belong in hubs.
 
-![Figure 10.2 — Hub and spoke: spokes per account connect to a regional hub with shared services](../../assets/diagrams/rendered/ch10-hub.png){#fig-10-2 width="65%"}
+![Figure 10.2 — Hub and spoke: spokes per account connect to a regional hub with shared services](../../assets/diagrams/rendered/ch10-hub.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 The Hub-and-Spoke Model
 
@@ -247,7 +247,7 @@ Decide where traffic between spokes is inspected.
 Solutions in a landing zone receive a network rather than design one from scratch. This section
 describes what solutions receive and what they decide.
 
-![Figure 10.3 — The landing zone network: what a spoke receives and what the solution decides](../../assets/diagrams/rendered/ch10-lznet.png){#fig-10-3 width="23%"}
+![Figure 10.3 — The landing zone network: what a spoke receives and what the solution decides](../../assets/diagrams/rendered/ch10-lznet.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 What a Spoke Receives
 
@@ -343,7 +343,7 @@ Decide how a solution gets a public entry point.
 Networks in data centres and colocation use fabrics that scale out and can be automated. This
 section describes their design.
 
-![Figure 10.4 — A spine-leaf fabric with an EVPN control plane and VXLAN overlays](../../assets/diagrams/rendered/ch10-fabric.png){#fig-10-4 width="68%"}
+![Figure 10.4 — A spine-leaf fabric with an EVPN control plane and VXLAN overlays](../../assets/diagrams/rendered/ch10-fabric.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 Spine-Leaf Topology
 
@@ -451,7 +451,7 @@ Decide the network design for a small colocation footprint.
 Addresses must be unique wherever networks connect. This section describes how solutions get and use
 their ranges.
 
-![Figure 10.5 — Address plans: from the enterprise block to solution ranges, subnets and pod ranges](../../assets/diagrams/rendered/ch10-plan.png){#fig-10-5 width="47%"}
+![Figure 10.5 — Address plans: from the enterprise block to solution ranges, subnets and pod ranges](../../assets/diagrams/rendered/ch10-plan.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 The Enterprise Address Plan
 
@@ -571,7 +571,7 @@ and zone. The first design used routable addresses for pods, from the same /20.
 regional load balancers. Data subnets accepted traffic only from the application subnets. Routes to
 colocation and stores went through the hub's firewalls.
 
-![Figure 10.6 — The order platform network in one region. Dashed arrows: address exhaustion found in the load test and its fix](../../assets/diagrams/rendered/ch10-ordernet.png){#fig-10-6 width="66%"}
+![Figure 10.6 — The order platform network in one region. Dashed arrows: address exhaustion found in the load test and its fix](../../assets/diagrams/rendered/ch10-ordernet.png){#fig-10-6 width="100%"}
 
 **Failure scenario.** In the peak load test, the cluster scaled to about 75 % of the planned Black
 Friday capacity and stopped adding pods. Routable pod addresses had exhausted the node subnets. The

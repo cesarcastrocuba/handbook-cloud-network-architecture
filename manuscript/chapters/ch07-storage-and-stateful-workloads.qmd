@@ -33,7 +33,7 @@ loss the recovery point allows.
 Block volumes give compute instances and containers durable disks. This section describes their
 kinds and how they behave in failures.
 
-![Figure 7.1 — Persistent storage for compute: zonal and regional volumes, local disks and snapshots](../../assets/diagrams/rendered/ch07-volumes.png){#fig-7-1 width="67%"}
+![Figure 7.1 — Persistent storage for compute: zonal and regional volumes, local disks and snapshots](../../assets/diagrams/rendered/ch07-volumes.png){#fig-7-1 width="100%"}
 
 ### 7.1.1 Block Volumes
 
@@ -137,7 +137,7 @@ Decide where a self-run stateful component keeps its data on Kubernetes.
 Databases are the most demanding stateful components. This section describes when to use managed
 services and when to run them oneself.
 
-![Figure 7.2 — Running databases: managed service, operator on Kubernetes or self-run on machines](../../assets/diagrams/rendered/ch07-databases.png){#fig-7-2 width="73%"}
+![Figure 7.2 — Running databases: managed service, operator on Kubernetes or self-run on machines](../../assets/diagrams/rendered/ch07-databases.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 Managed Database Services
 
@@ -242,7 +242,7 @@ Decide how to run a standard relational database for a new solution.
 Not all state lives in databases. This section describes file and object storage and how solutions
 use them.
 
-![Figure 7.3 — File and object storage in a solution: shared files, objects, tiers and lifecycle](../../assets/diagrams/rendered/ch07-objects.png){#fig-7-3 width="64%"}
+![Figure 7.3 — File and object storage in a solution: shared files, objects, tiers and lifecycle](../../assets/diagrams/rendered/ch07-objects.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Object Storage
 
@@ -337,7 +337,7 @@ Decide how to store large media files for a web shop.
 Distance between compute and data adds latency and transfer costs. This section describes how to
 place them well.
 
-![Figure 7.4 — Placing data near compute: same zone, same region, caches and replicas](../../assets/diagrams/rendered/ch07-near.png){#fig-7-4 width="94%"}
+![Figure 7.4 — Placing data near compute: same zone, same region, caches and replicas](../../assets/diagrams/rendered/ch07-near.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 Latency and Round Trips
 
@@ -433,7 +433,7 @@ Decide how to serve readers far from the primary database.
 Failover moves service from a failed copy to a healthy one. State makes this hard. This section
 describes how to keep data correct through failover.
 
-![Figure 7.5 — State during failover: exactly one writer, known data loss, verified consistency](../../assets/diagrams/rendered/ch07-failover.png){#fig-7-5 width="44%"}
+![Figure 7.5 — State during failover: exactly one writer, known data loss, verified consistency](../../assets/diagrams/rendered/ch07-failover.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Synchronous and Asynchronous Replication
 
@@ -550,7 +550,7 @@ replica in the second region. Procedures moved into a pricing service where poss
 database functions. Data moved with change data capture, and the cut-over happened at night with
 stores working from their local prices.
 
-![Figure 7.6 — Moving pricing to a managed open-source engine. Dashed arrows: the time zone fault found in rehearsal and its fix](../../assets/diagrams/rendered/ch07-pricing.png){#fig-7-6 width="28%"}
+![Figure 7.6 — Moving pricing to a managed open-source engine. Dashed arrows: the time zone fault found in rehearsal and its fix](../../assets/diagrams/rendered/ch07-pricing.png){#fig-7-6 width="100%"}
 
 **Failure scenario.** In the first cut-over rehearsal, promotions in two countries started an hour
 early. The old engine stored local times without a time zone, and the conversion assumed one zone

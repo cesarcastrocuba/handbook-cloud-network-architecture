@@ -31,7 +31,7 @@ evidence and let operations know when the design is failing.
 Quality attributes describe how well a solution works rather than what it does. This section
 describes those that infrastructure carries most.
 
-![Figure 2.1 — Quality attributes that infrastructure carries, each stated as a measurable target](../../assets/diagrams/rendered/ch02-attributes.png){#fig-2-1 width="51%"}
+![Figure 2.1 — Quality attributes that infrastructure carries, each stated as a measurable target](../../assets/diagrams/rendered/ch02-attributes.png){#fig-2-1 width="100%"}
 
 ### 2.1.1 Quality Attributes and Their Sources
 
@@ -135,7 +135,7 @@ Decide how to set the availability target of a new service.
 Capacity requirements state how much load a solution must handle now and later. This section
 describes how to express load, peaks and growth.
 
-![Figure 2.2 — From business volumes to capacity targets, with peaks and growth](../../assets/diagrams/rendered/ch02-capacity.png){#fig-2-2 width="74%"}
+![Figure 2.2 — From business volumes to capacity targets, with peaks and growth](../../assets/diagrams/rendered/ch02-capacity.png){#fig-2-2 width="100%"}
 
 ### 2.2.1 Load from Business Volumes
 
@@ -230,7 +230,7 @@ Decide how much headroom to keep in a solution's capacity.
 Latency is how long a request takes. A budget divides the time a user can wait among the parts of
 the path. This section describes how to set and use latency budgets.
 
-![Figure 2.3 — A latency budget divides the end-to-end target among the parts of the request path](../../assets/diagrams/rendered/ch02-budget.png){#fig-2-3 width="56%"}
+![Figure 2.3 — A latency budget divides the end-to-end target among the parts of the request path](../../assets/diagrams/rendered/ch02-budget.png){#fig-2-3 width="100%"}
 
 ### 2.3.1 End-to-End Latency Targets
 
@@ -327,7 +327,7 @@ Decide at which percentile to state latency targets.
 Laws, contracts and policies limit where data may live and how infrastructure must be run. This
 section describes how to turn them into design requirements.
 
-![Figure 2.4 — From laws, contracts and policies to design requirements and evidence](../../assets/diagrams/rendered/ch02-residency.png){#fig-2-4 width="65%"}
+![Figure 2.4 — From laws, contracts and policies to design requirements and evidence](../../assets/diagrams/rendered/ch02-residency.png){#fig-2-4 width="100%"}
 
 ### 2.4.1 Data Residency Requirements
 
@@ -425,7 +425,7 @@ Decide how to meet a strict data residency requirement.
 A requirement that cannot be tested cannot be trusted. This section describes how infrastructure
 requirements become tests run before and after go-live.
 
-![Figure 2.5 — Each requirement leads to a test, run before go-live and then repeatedly](../../assets/diagrams/rendered/ch02-tests.png){#fig-2-5 width="45%"}
+![Figure 2.5 — Each requirement leads to a test, run before go-live and then repeatedly](../../assets/diagrams/rendered/ch02-tests.png){#fig-2-5 width="100%"}
 
 ### 2.5.1 Testable Requirements
 
@@ -542,7 +542,7 @@ platform team. Each requirement named its source and its test.
 Requirements covered degraded paths: the 5G backup link and a failed node. Two of the eleven
 requirements needed design changes after the first tests.
 
-![Figure 2.6 — Store edge requirements and their tests. Dashed arrows: the missing requirement and its fix](../../assets/diagrams/rendered/ch02-edge.png){#fig-2-6 width="24%"}
+![Figure 2.6 — Store edge requirements and their tests. Dashed arrows: the missing requirement and its fix](../../assets/diagrams/rendered/ch02-edge.png){#fig-2-6 width="100%"}
 
 **Failure scenario.** The requirements set no latency target for handheld stock lookups. The first
 build sent lookups to the central stock service. On the cellular backup link they took 2 to 3

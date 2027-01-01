@@ -33,7 +33,7 @@ made to carry it.
 A cluster is the unit of failure, upgrade and security boundary in Kubernetes. This section
 describes the main design choices inside one cluster.
 
-![Figure 6.1 — A cluster: control plane, node pools across zones and platform services](../../assets/diagrams/rendered/ch06-cluster.png){#fig-6-1 width="66%"}
+![Figure 6.1 — A cluster: control plane, node pools across zones and platform services](../../assets/diagrams/rendered/ch06-cluster.png){#fig-6-1 width="100%"}
 
 ### 6.1.1 Control Plane and Nodes
 
@@ -237,7 +237,7 @@ Decide how often to upgrade production clusters.
 Most clusters host workloads from several teams. This section describes how to share clusters safely
 and fairly.
 
-![Figure 6.3 — Tenancy controls: namespaces with quotas, policies, network rules and roles](../../assets/diagrams/rendered/ch06-tenancy.png){#fig-6-3 width="85%"}
+![Figure 6.3 — Tenancy controls: namespaces with quotas, policies, network rules and roles](../../assets/diagrams/rendered/ch06-tenancy.png){#fig-6-3 width="100%"}
 
 ### 6.3.1 Namespaces as Tenancy Units
 
@@ -335,7 +335,7 @@ Decide how to separate workloads that handle sensitive data.
 Kubernetes comes as provider services, distributions and upstream releases. This section describes
 the options and when each fits.
 
-![Figure 6.4 — Ways to get Kubernetes, from provider-managed to self-built](../../assets/diagrams/rendered/ch06-options.png){#fig-6-4 width="26%"}
+![Figure 6.4 — Ways to get Kubernetes, from provider-managed to self-built](../../assets/diagrams/rendered/ch06-options.png){#fig-6-4 width="100%"}
 
 ### 6.4.1 Managed Kubernetes Services
 
@@ -553,7 +553,7 @@ roles. From year 2, upgrades ran three times a year in rings: non-production, th
 region at a time (the *Infrastructure Engineering Handbook*, Chapter 13 (Extending and Operating
 Clusters)).
 
-![Figure 6.6 — Shared clusters per environment and region. Dashed arrows: the noisy neighbour incident and its fix](../../assets/diagrams/rendered/ch06-clusters.png){#fig-6-6 width="46%"}
+![Figure 6.6 — Shared clusters per environment and region. Dashed arrows: the noisy neighbour incident and its fix](../../assets/diagrams/rendered/ch06-clusters.png){#fig-6-6 width="100%"}
 
 **Failure scenario.** In month 15 a reporting job deployed without resource requests consumed most
 of the memory on production nodes in the primary region. The scheduler evicted order pods during the

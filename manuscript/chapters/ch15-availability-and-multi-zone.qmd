@@ -32,7 +32,7 @@ calculation and the tests agree with each other.
 Every component fails eventually. This section describes the boundaries within which failures
 spread.
 
-![Figure 15.1 — Failure domains nested from instance to provider](../../assets/diagrams/rendered/ch15-domains.png){#fig-15-1 width="17%"}
+![Figure 15.1 — Failure domains nested from instance to provider](../../assets/diagrams/rendered/ch15-domains.png){#fig-15-1 width="100%"}
 
 ### 15.1.1 Failure Domains
 
@@ -129,7 +129,7 @@ Decide which failure domains a tier 2 solution must survive.
 Redundancy keeps a solution running when parts fail. This section describes the main patterns and
 their costs.
 
-![Figure 15.2 — Redundancy patterns: active-active across zones, active-standby, and spare capacity per zone](../../assets/diagrams/rendered/ch15-redundancy.png){#fig-15-2 width="49%"}
+![Figure 15.2 — Redundancy patterns: active-active across zones, active-standby, and spare capacity per zone](../../assets/diagrams/rendered/ch15-redundancy.png){#fig-15-2 width="100%"}
 
 ### 15.2.1 Active-Active Across Zones
 
@@ -316,7 +316,7 @@ Decide how a solution handles a shared platform service being unavailable.
 Platforms replace failed parts automatically when they can see the failures. This section describes
 how solutions use that.
 
-![Figure 15.4 — Self-healing loop: detect, remove from traffic, replace, return](../../assets/diagrams/rendered/ch15-healing.png){#fig-15-4 width="30%"}
+![Figure 15.4 — Self-healing loop: detect, remove from traffic, replace, return](../../assets/diagrams/rendered/ch15-healing.png){#fig-15-4 width="100%"}
 
 ### 15.4.1 Liveness and Readiness
 
@@ -421,7 +421,7 @@ Decide where zone failure tests run.
 Availability targets need numbers behind them. This section describes how to estimate what a design
 can achieve.
 
-![Figure 15.5 — Availability of a request path: components in series multiply, redundant components add resilience](../../assets/diagrams/rendered/ch15-calc.png){#fig-15-5 width="51%"}
+![Figure 15.5 — Availability of a request path: components in series multiply, redundant components add resilience](../../assets/diagrams/rendered/ch15-calc.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Availability Targets
 
@@ -532,7 +532,7 @@ and service teams.
 **Decisions.** Each zone got its own NAT gateway and route. The cache gained replicas in all three
 zones. The batch scheduler moved to a managed service.
 
-![Figure 15.6 — Single zone in a multi-zone design. Dashed arrows: the payment egress path and its fix](../../assets/diagrams/rendered/ch15-single.png){#fig-15-6 width="52%"}
+![Figure 15.6 — Single zone in a multi-zone design. Dashed arrows: the payment egress path and its fix](../../assets/diagrams/rendered/ch15-single.png){#fig-15-6 width="100%"}
 
 **Failure scenario.** During the zone incident, the checkout services in zones B and C kept running.
 All their calls to the payment provider went through the NAT gateway in zone A, which was down.

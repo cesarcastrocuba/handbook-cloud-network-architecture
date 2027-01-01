@@ -32,7 +32,7 @@ it true as the solution changes.
 The architect's scope sits between the enterprise strategy and the engineers who build. This section
 describes what falls inside it.
 
-![Figure 1.1 — What the cloud and network architect decides, between enterprise choices above and engineering below](../../assets/diagrams/rendered/ch01-decides.png){#fig-1-1 width="92%"}
+![Figure 1.1 — What the cloud and network architect decides, between enterprise choices above and engineering below](../../assets/diagrams/rendered/ch01-decides.png){#fig-1-1 width="100%"}
 
 ### 1.1.1 The Solution Infrastructure Design
 
@@ -135,7 +135,7 @@ Decide who owns the infrastructure design of a solution.
 Infrastructure is described through several views, each for its own audience. This section describes
 the views and how they relate.
 
-![Figure 1.2 — Views of infrastructure architecture, each answering one question about the same design](../../assets/diagrams/rendered/ch01-views.png){#fig-1-2 width="55%"}
+![Figure 1.2 — Views of infrastructure architecture, each answering one question about the same design](../../assets/diagrams/rendered/ch01-views.png){#fig-1-2 width="100%"}
 
 ### 1.2.1 The Placement View
 
@@ -244,7 +244,7 @@ Decide how many infrastructure views a solution design needs.
 Most cloud solutions start inside a landing zone that the platform team runs. This section describes
 what the landing zone gives a solution and what it leaves to the design.
 
-![Figure 1.3 — What the landing zone provides and what the solution design adds on top](../../assets/diagrams/rendered/ch01-lz.png){#fig-1-3 width="33%"}
+![Figure 1.3 — What the landing zone provides and what the solution design adds on top](../../assets/diagrams/rendered/ch01-lz.png){#fig-1-3 width="100%"}
 
 ### 1.3.1 What the Landing Zone Provides
 
@@ -344,7 +344,7 @@ Decide how a solution should handle a landing zone feature it needs but lacks.
 Infrastructure decisions are often hard to reverse and costly to revisit. This section describes how
 to choose which ones to record and how.
 
-![Figure 1.4 — From a decision need to a recorded decision that later reviews can test](../../assets/diagrams/rendered/ch01-records.png){#fig-1-4 width="46%"}
+![Figure 1.4 — From a decision need to a recorded decision that later reviews can test](../../assets/diagrams/rendered/ch01-records.png){#fig-1-4 width="100%"}
 
 ### 1.4.1 Which Decisions to Record
 
@@ -442,7 +442,7 @@ Decide where infrastructure decision records live.
 A repeatable method makes designs comparable and reviews quick. This section describes the steps
 from requirements to a reviewed design.
 
-![Figure 1.5 — The architect's working method from requirements to a design that stays true](../../assets/diagrams/rendered/ch01-method.png){#fig-1-5 width="50%"}
+![Figure 1.5 — The architect's working method from requirements to a design that stays true](../../assets/diagrams/rendered/ch01-method.png){#fig-1-5 width="100%"}
 
 ### 1.5.1 Starting from Requirements
 
@@ -559,7 +559,7 @@ zone and a replica in the second region (Chapter 7). Traffic entered through the
 content delivery and web protection service, then a regional load balancer (Chapters 12 and 13).
 Nine decisions became automated checks.
 
-![Figure 1.6 — The order platform design: one region active, a second region for recovery. Dashed arrows: the failover path, and the dependency found in review with its fix](../../assets/diagrams/rendered/ch01-design.png){#fig-1-6 width="45%"}
+![Figure 1.6 — The order platform design: one region active, a second region for recovery. Dashed arrows: the failover path, and the dependency found in review with its fix](../../assets/diagrams/rendered/ch01-design.png){#fig-1-6 width="100%"}
 
 **Failure scenario.** The resilience view showed that the platform signed customers in through an
 identity service running only in the primary region. A regional failure would have left the second

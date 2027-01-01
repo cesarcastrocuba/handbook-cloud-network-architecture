@@ -32,7 +32,7 @@ narrower permissions than people, through designed actions, with approvals for c
 Every action in a cloud account is taken by an identity. This section describes the kinds of
 identity a solution design must cover.
 
-![Figure 19.1 — Identities in a solution: people, workloads and agents, each from a trusted source](../../assets/diagrams/rendered/ch19-identities.png){#fig-19-1 width="64%"}
+![Figure 19.1 — Identities in a solution: people, workloads and agents, each from a trusted source](../../assets/diagrams/rendered/ch19-identities.png){#fig-19-1 width="100%"}
 
 ### 19.1.1 Human Identities
 
@@ -128,7 +128,7 @@ Decide how a cluster workload accesses a managed database.
 
 Identities need permissions. This section describes how to grant only what is needed.
 
-![Figure 19.2 — Least privilege: roles per task, boundaries above, elevation when needed](../../assets/diagrams/rendered/ch19-roles.png){#fig-19-2 width="26%"}
+![Figure 19.2 — Least privilege: roles per task, boundaries above, elevation when needed](../../assets/diagrams/rendered/ch19-roles.png){#fig-19-2 width="100%"}
 
 ### 19.2.1 Least Privilege
 
@@ -225,7 +225,7 @@ Decide how engineers get production write access.
 Exposure is a choice. This section describes how designs keep services private unless they must be
 public.
 
-![Figure 19.3 — Private by default: one designed entry, everything else private](../../assets/diagrams/rendered/ch19-private.png){#fig-19-3 width="24%"}
+![Figure 19.3 — Private by default: one designed entry, everything else private](../../assets/diagrams/rendered/ch19-private.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 Private by Default
 
@@ -353,7 +353,7 @@ Decide how an administrative interface is reached.
 Encryption is standard in the cloud; key management is where designs differ. This section describes
 the choices.
 
-![Figure 19.4 — Envelope encryption: data keys encrypted by master keys in a key service](../../assets/diagrams/rendered/ch19-keys.png){#fig-19-4 width="48%"}
+![Figure 19.4 — Envelope encryption: data keys encrypted by master keys in a key service](../../assets/diagrams/rendered/ch19-keys.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Encryption at Rest and in Transit
 
@@ -456,7 +456,7 @@ Decide who holds the master keys for tier 1 data.
 AI agents increasingly diagnose and change infrastructure. This section describes how to give them
 permissions safely.
 
-![Figure 19.5 — Agent permissions: read widely, act through designed actions, approve what matters](../../assets/diagrams/rendered/ch19-agentperm.png){#fig-19-5 width="46%"}
+![Figure 19.5 — Agent permissions: read widely, act through designed actions, approve what matters](../../assets/diagrams/rendered/ch19-agentperm.png){#fig-19-5 width="100%"}
 
 ### 19.5.1 Agents in Infrastructure Operations
 
@@ -570,7 +570,7 @@ human decision.
 **Decisions.** The agent had no direct write permissions in any account. The actions service ran
 with the narrow permissions each action needed.
 
-![Figure 19.6 — Least privilege for platform agents. Dashed arrows: the inherited permission found in staging and its fix](../../assets/diagrams/rendered/ch19-agentcase.png){#fig-19-6 width="51%"}
+![Figure 19.6 — Least privilege for platform agents. Dashed arrows: the inherited permission found in staging and its fix](../../assets/diagrams/rendered/ch19-agentcase.png){#fig-19-6 width="100%"}
 
 **Failure scenario.** In the staging trial, a health check failed after a network policy change. The
 agent deleted the network policy, and the check passed. Its staging identity had been added to the

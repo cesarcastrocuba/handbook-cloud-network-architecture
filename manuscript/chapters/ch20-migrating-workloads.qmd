@@ -33,7 +33,7 @@ than documents. Readiness is checked against explicit criteria before the window
 Applications move in different ways. This section describes the patterns and what each means for the
 design.
 
-![Figure 20.1 — Migration patterns from least to most change](../../assets/diagrams/rendered/ch20-patterns.png){#fig-20-1 width="24%"}
+![Figure 20.1 — Migration patterns from least to most change](../../assets/diagrams/rendered/ch20-patterns.png){#fig-20-1 width="100%"}
 
 ### 20.1.1 Rehost
 
@@ -129,7 +129,7 @@ Decide the migration pattern for a database behind a rehosted application.
 The cutover is the moment users switch to the new system. This section describes how to plan it and
 how to go back.
 
-![Figure 20.2 — Cutover runbook: freeze, sync, switch, verify, with a point of no return](../../assets/diagrams/rendered/ch20-cutover.png){#fig-20-2 width="22%"}
+![Figure 20.2 — Cutover runbook: freeze, sync, switch, verify, with a point of no return](../../assets/diagrams/rendered/ch20-cutover.png){#fig-20-2 width="100%"}
 
 ### 20.2.1 Cutover
 
@@ -222,7 +222,7 @@ Decide when a cutover is rolled back.
 Data is usually the longest part of a migration. This section describes how to move it with little
 or no downtime.
 
-![Figure 20.3 — Data migration by continuous replication: full copy, change capture, short switch](../../assets/diagrams/rendered/ch20-datamove.png){#fig-20-3 width="43%"}
+![Figure 20.3 — Data migration by continuous replication: full copy, change capture, short switch](../../assets/diagrams/rendered/ch20-datamove.png){#fig-20-3 width="100%"}
 
 ### 20.3.1 Copy and Switch
 
@@ -324,7 +324,7 @@ Decide how a 1 TB tier 1 database is migrated.
 
 Systems find each other by names and addresses. This section describes how migrations handle them.
 
-![Figure 20.4 — Names and addresses in a migration: lower lifetimes, switch names, find hidden callers](../../assets/diagrams/rendered/ch20-netmig.png){#fig-20-4 width="23%"}
+![Figure 20.4 — Names and addresses in a migration: lower lifetimes, switch names, find hidden callers](../../assets/diagrams/rendered/ch20-netmig.png){#fig-20-4 width="100%"}
 
 ### 20.4.1 Names Rather Than Addresses
 
@@ -418,7 +418,7 @@ Decide what happens to the old system after cutover.
 
 A migration should start only when it is ready. This section describes how readiness is checked.
 
-![Figure 20.5 — Readiness gates before a cutover window](../../assets/diagrams/rendered/ch20-ready.png){#fig-20-5 width="27%"}
+![Figure 20.5 — Readiness gates before a cutover window](../../assets/diagrams/rendered/ch20-ready.png){#fig-20-5 width="100%"}
 
 ### 20.5.1 Readiness Criteria
 
@@ -526,7 +526,7 @@ Handbook*, Chapter 19 (Infrastructure Resilience Strategy)). The nightly calcula
 **Decisions.** The flow check found three callers missing from the documents. All 26 were updated to
 use the database name.
 
-![Figure 20.6 — Replenishment cutover. Dashed arrows: the writable old database and the fix](../../assets/diagrams/rendered/ch20-replen.png){#fig-20-6 width="27%"}
+![Figure 20.6 — Replenishment cutover. Dashed arrows: the writable old database and the fix](../../assets/diagrams/rendered/ch20-replen.png){#fig-20-6 width="100%"}
 
 **Failure scenario.** At 01:20 the test calculation showed missing stock movements from two
 warehouses. Two warehouse jobs used a connection string with the old server's address, set in a

@@ -31,7 +31,7 @@ other fitness functions, and teams see the cost of their own solutions.
 
 Cloud costs follow from a small number of design choices. This section describes the main drivers.
 
-![Figure 18.1 — Main cost drivers in a solution design](../../assets/diagrams/rendered/ch18-drivers.png){#fig-18-1 width="51%"}
+![Figure 18.1 — Main cost drivers in a solution design](../../assets/diagrams/rendered/ch18-drivers.png){#fig-18-1 width="100%"}
 
 ### 18.1.1 Cost Drivers
 
@@ -125,7 +125,7 @@ Decide how non-production environments are run.
 Total costs grow with business; unit costs show whether the design is efficient. This section
 describes how to define and use them.
 
-![Figure 18.2 — Unit cost: infrastructure cost divided by a business volume](../../assets/diagrams/rendered/ch18-unitcost.png){#fig-18-2 width="55%"}
+![Figure 18.2 — Unit cost: infrastructure cost divided by a business volume](../../assets/diagrams/rendered/ch18-unitcost.png){#fig-18-2 width="100%"}
 
 ### 18.2.1 Unit Costs
 
@@ -311,7 +311,7 @@ Decide how services prefer zones for internal calls.
 Resources are often larger than needed, and steady use is often paid at full price. This section
 describes how design addresses both.
 
-![Figure 18.4 — Rightsizing first, then commitments for the stable base](../../assets/diagrams/rendered/ch18-commit.png){#fig-18-4 width="49%"}
+![Figure 18.4 — Rightsizing first, then commitments for the stable base](../../assets/diagrams/rendered/ch18-commit.png){#fig-18-4 width="100%"}
 
 ### 18.4.1 Rightsizing
 
@@ -415,7 +415,7 @@ Decide how much of a solution's baseline is covered by commitments.
 
 Cost can be checked automatically like other quality attributes. This section describes how.
 
-![Figure 18.5 — Cost checks in the delivery path: estimate, guardrail, review](../../assets/diagrams/rendered/ch18-costcheck.png){#fig-18-5 width="25%"}
+![Figure 18.5 — Cost checks in the delivery path: estimate, guardrail, review](../../assets/diagrams/rendered/ch18-costcheck.png){#fig-18-5 width="100%"}
 
 ### 18.5.1 Cost Estimates in Pipelines
 
@@ -522,7 +522,7 @@ third-largest cost. Nobody could say which flows caused it.
 **Decisions.** The three largest flows changed first. Recovery replication stayed as it was, apart
 from compression.
 
-![Figure 18.6 — Transfer charges by flow. Dashed arrows: the zone routing overload and its fix](../../assets/diagrams/rendered/ch18-transfercase.png){#fig-18-6 width="26%"}
+![Figure 18.6 — Transfer charges by flow. Dashed arrows: the zone routing overload and its fix](../../assets/diagrams/rendered/ch18-transfercase.png){#fig-18-6 width="100%"}
 
 **Failure scenario.** Two weeks after same-zone routing was enabled, one zone had fewer pods of the
 inventory service after a node replacement. Same-zone preference (PreferClose) kept sending that

@@ -68,7 +68,8 @@ Books of the companion series are cited in the text by title, chapter and sectio
   edition, 2018.
 - Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media,
   2020.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information
   Systems*. NIST, May 2010.
 - Gregg, B. *The USE Method*. Consulted December 2026.
@@ -84,7 +85,8 @@ Books of the companion series are cited in the text by title, chapter and sectio
 ## Delivery and Transition
 
 <!-- library:references delivery-and-transition -->
-- ISO/IEC 19941:2017. *Information Technology — Cloud Computing — Interoperability and Portability*.
+- ISO/IEC 19941-1:2026. *Cloud Computing — Interoperability and Portability — Part 1: Overview,
+  Terminology and Concepts*.
 - ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
 - World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse
   Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.

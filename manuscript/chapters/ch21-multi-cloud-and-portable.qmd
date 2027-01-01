@@ -575,4 +575,4 @@ became the exit plan's evidence for analytics, repeated every year.
   locations and formats.
 - *Solutions Architecture Handbook*, Chapter 18 (Architecture Evolution and Economics) ({SA:18}):
   economics of architecture choices.
-- [ISO/IEC 19941]{source=iso-iec-19941}: cloud interoperability and portability.
+- [ISO/IEC 19941-1:2026]{source=iso-iec-19941-1}: cloud interoperability and portability.

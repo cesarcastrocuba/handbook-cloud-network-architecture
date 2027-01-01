@@ -66,7 +66,7 @@ This appendix lists the standards, frameworks and specifications that the book c
 
 | Standard, framework or specification | Title or subject | Chapters |
 | :--- | :--- | :--- |
-| [ISO/IEC 19941]{source=iso-iec-19941} | Information Technology — Cloud Computing — Interoperability and Portability | 21 |
+| [ISO/IEC 19941-1:2026]{source=iso-iec-19941-1} | Cloud Computing — Interoperability and Portability — Part 1: Overview, Terminology and Concepts | 21 |
 | [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} | Software, Systems and Enterprise — Architecture Description | 22 |
 | [GHG Protocol Corporate Standard]{source=ghg-protocol-corporate-standard} | The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard | 23 |
 | [ISO/IEC 21031:2024]{source=iso-iec-21031} | Information Technology — Software Carbon Intensity (SCI) Specification | 23 |

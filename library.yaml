@@ -47,7 +47,7 @@ references:
     - storment-2023-cloud-finops
     - nist-sp-800-57p1
     delivery-and-transition:
-    - iso-iec-19941
+    - iso-iec-19941-1
     - iso-iec-ieee-42010
     - ghg-protocol-corporate-standard
     - iso-iec-21031

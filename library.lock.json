@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "fd911f1a4bb70dacec256aa273a727f87be564e1",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -338,6 +338,7 @@
       "category": "network-plugin",
       "licence": "Apache-2.0; enterprise editions are commercial",
       "name": "Calico",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.tigera.io/calico/latest/about/"
     },
@@ -359,6 +360,7 @@
       "category": "network-plugin",
       "licence": "Apache-2.0",
       "name": "Cilium",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cilium.io/"
     },
@@ -380,6 +382,7 @@
       "category": "microvm",
       "licence": "Apache-2.0 or BSD-3-Clause",
       "name": "Cloud Hypervisor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
     },
@@ -401,6 +404,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Cloudflare One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudflare.com/zero-trust/"
     },
@@ -516,6 +520,7 @@
       "category": "microvm",
       "licence": "Apache-2.0",
       "name": "Firecracker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
     },
@@ -679,6 +684,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "gVisor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://gvisor.dev/"
     },
@@ -686,6 +692,7 @@
       "category": "secrets",
       "licence": "BUSL-1.1; enterprise editions are commercial",
       "name": "HashiCorp Vault",
+      "reviewed": "2026-12-23",
       "status": "active",
       "url": "https://developer.hashicorp.com/vault"
     },
@@ -735,6 +742,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "Kata Containers",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://katacontainers.io/"
     },
@@ -906,6 +914,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Netskope One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.netskope.com/netskope-one"
     },
@@ -962,6 +971,7 @@
       "category": "secrets",
       "licence": "MPL-2.0",
       "name": "OpenBao",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://openbao.org/"
     },
@@ -1174,6 +1184,7 @@
       "category": "webassembly",
       "licence": "Apache-2.0",
       "name": "WasmEdge",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://wasmedge.org/"
     },
@@ -1181,6 +1192,7 @@
       "category": "webassembly",
       "licence": "Apache-2.0 with LLVM exception",
       "name": "Wasmtime",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://wasmtime.dev/"
     },
@@ -1191,6 +1203,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Zscaler Zero Trust Exchange",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte"
     }
@@ -1250,6 +1263,7 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
@@ -1260,6 +1274,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -1271,6 +1286,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -1327,21 +1343,26 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
     },
-    "iso-iec-19941": {
-      "citation": "ISO/IEC 19941:2017. *Information Technology — Cloud Computing — Interoperability and Portability*.",
+    "iso-iec-19941-1": {
+      "aliases": [
+        "ISO/IEC 19941-1"
+      ],
+      "citation": "ISO/IEC 19941-1:2026. *Cloud Computing — Interoperability and Portability — Part 1: Overview, Terminology and Concepts*.",
       "kind": "standard",
-      "label": "ISO/IEC 19941",
-      "title": "Information Technology — Cloud Computing — Interoperability and Portability",
-      "url": "https://www.iso.org/standard/66639.html",
-      "year": 1994
+      "label": "ISO/IEC 19941-1:2026",
+      "reviewed": "2027-01-01",
+      "title": "Cloud Computing — Interoperability and Portability — Part 1: Overview, Terminology and Concepts",
+      "url": "https://www.iso.org/standard/87817.html",
+      "year": 2026
     },
     "iso-iec-21031": {
       "aliases": [
@@ -1358,8 +1379,9 @@
       "citation": "ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.",
       "kind": "standard",
       "label": "ISO/IEC 22123-1:2023",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Cloud Computing — Part 1: Vocabulary",
-      "url": "https://www.iso.org/standard/80351.html",
+      "url": "https://www.iso.org/standard/82758.html",
       "year": 2023
     },
     "iso-iec-25010": {
@@ -1409,6 +1431,7 @@
       "citation": "Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.",
       "kind": "standard",
       "label": "NIST SP 800-145",
+      "reviewed": "2027-01-01",
       "title": "The NIST Definition of Cloud Computing",
       "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
       "year": 2011
@@ -1417,6 +1440,7 @@
       "citation": "Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.",
       "kind": "standard",
       "label": "NIST SP 800-204A",
+      "reviewed": "2027-01-01",
       "title": "NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture",
       "url": "https://csrc.nist.gov/pubs/sp/800/204/a/final",
       "year": 2020
@@ -1425,6 +1449,7 @@
       "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-207",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Architecture",
       "url": "https://doi.org/10.6028/NIST.SP.800-207",
       "year": 2020
@@ -1433,6 +1458,7 @@
       "citation": "Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.",
       "kind": "standard",
       "label": "NIST SP 800-34 Rev. 1",
+      "reviewed": "2027-01-01",
       "title": "NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems",
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
       "year": 2010
@@ -1441,6 +1467,7 @@
       "citation": "Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.",
       "kind": "standard",
       "label": "NIST SP 800-57 Part 1",
+      "reviewed": "2026-12-29",
       "title": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General",
       "url": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
       "year": 2020
@@ -1471,6 +1498,7 @@
       "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
       "kind": "standard",
       "label": "RFC 1918",
+      "reviewed": "2027-01-01",
       "title": "Address Allocation for Private Internets",
       "url": "https://www.rfc-editor.org/rfc/rfc1918",
       "year": 1918
@@ -1479,6 +1507,7 @@
       "citation": "Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.",
       "kind": "standard",
       "label": "RFC 4786",
+      "reviewed": "2027-01-01",
       "title": "RFC 4786: Operation of Anycast Services",
       "url": "https://www.rfc-editor.org/rfc/rfc4786",
       "year": 2006
@@ -1487,6 +1516,7 @@
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
       "kind": "standard",
       "label": "RFC 6598",
+      "reviewed": "2027-01-01",
       "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
       "url": "https://www.rfc-editor.org/rfc/rfc6598",
       "year": 2012
@@ -1495,6 +1525,7 @@
       "citation": "Mahalingam, M. et al. *Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks*. RFC 7348, IETF, August 2014.",
       "kind": "standard",
       "label": "RFC 7348",
+      "reviewed": "2027-01-01",
       "title": "Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks",
       "url": "https://www.rfc-editor.org/rfc/rfc7348",
       "year": 2014
@@ -1503,6 +1534,7 @@
       "citation": "Sajassi, A. et al. *BGP MPLS-Based Ethernet VPN*. RFC 7432, IETF, February 2015.",
       "kind": "standard",
       "label": "RFC 7432",
+      "reviewed": "2027-01-01",
       "title": "BGP MPLS-Based Ethernet VPN",
       "url": "https://www.rfc-editor.org/rfc/rfc7432",
       "year": 2015
@@ -1511,6 +1543,7 @@
       "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
       "kind": "standard",
       "label": "RFC 8200",
+      "reviewed": "2027-01-01",
       "title": "Internet Protocol, Version 6 (IPv6) Specification",
       "url": "https://www.rfc-editor.org/rfc/rfc8200",
       "year": 2017
@@ -1519,6 +1552,7 @@
       "citation": "Sajassi, A. et al. *A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)*. RFC 8365, IETF, March 2018.",
       "kind": "standard",
       "label": "RFC 8365",
+      "reviewed": "2027-01-01",
       "title": "A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)",
       "url": "https://www.rfc-editor.org/rfc/rfc8365",
       "year": 2018
@@ -1636,6 +1670,7 @@
         "SEC": "The set of systems, data and identities affected when one component or credential is compromised."
       },
       "definition": "The share of users, services or data affected when a component fails.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:15.1.4",
       "term": "Blast radius"
     },
@@ -1750,6 +1785,7 @@
         "SEC": "Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service."
       },
       "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:19.4.3",
       "term": "Envelope encryption"
     },
@@ -1891,6 +1927,7 @@
         "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
       },
       "definition": "The maximum disruption that an important business service can bear, set by the business.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.1.1",
       "term": "Impact tolerance"
     },
@@ -1914,6 +1951,7 @@
         "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
       },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.1.1",
       "term": "Landing zone"
     },
@@ -1943,6 +1981,7 @@
         "SSD": "Granting an identity only the permissions its task requires."
       },
       "definition": "The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:19.2.1",
       "term": "Least privilege"
     },
@@ -2116,6 +2155,7 @@
         "SEC": "An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization."
       },
       "definition": "An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:14.2.1",
       "term": "Service mesh"
     },
@@ -2137,6 +2177,7 @@
         "SEC": "The division of security responsibilities between a cloud or SaaS provider and its customer."
       },
       "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:3.3.1",
       "term": "Shared responsibility model"
     },
@@ -2232,6 +2273,7 @@
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },
       "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.4",
       "term": "Workload identity"
     },

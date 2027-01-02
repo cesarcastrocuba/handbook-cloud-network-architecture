@@ -31,7 +31,7 @@ than documents. Readiness is checked against explicit criteria before the window
 ## 20.1 Migration Patterns {#sec-migration-patterns}
 
 Applications move in different ways. This section describes the patterns and what each means for the
-design. Figure 20.1 orders the migration patterns from least to most change.
+design. In Figure 20.1, note that rehost is the base band, with the least change, and replace the top.
 
 ![Figure 20.1 — Migration patterns from least to most change](../../assets/diagrams/rendered/ch20-patterns.png){#fig-20-1 width="100%"}
 
@@ -105,7 +105,7 @@ for the moves.
 little. Component choices balance speed and value.
 
 **Example.** The retailer's wave 3 moved 46 applications (the *Enterprise Cloud Strategy Handbook*,
-Chapter 9 (Migration and Modernization Portfolio)). The replenishment group replatformed its
+{ECS:9} (Migration and Modernization Portfolio)). The replenishment group replatformed its
 database to a managed engine and rehosted its calculation servers.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -127,7 +127,7 @@ Decide the migration pattern for a database behind a rehosted application.
 ## 20.2 Cutover and Rollback {#sec-cutover-and-rollback}
 
 The cutover is the moment users switch to the new system. This section describes how to plan it and
-how to go back. Figure 20.2 sets out the runbook steps and the point of no return.
+how to go back. In Figure 20.2, the highlighted point of no return is decided in a meeting, after real transactions are verified.
 
 ![Figure 20.2 — Cutover runbook: freeze, sync, switch, verify, with a point of no return](../../assets/diagrams/rendered/ch20-cutover.png){#fig-20-2 width="100%"}
 
@@ -220,7 +220,7 @@ Decide when a cutover is rolled back.
 ## 20.3 Migrating Data without Downtime {#sec-migrating-data}
 
 Data is usually the longest part of a migration. This section describes how to move it with little
-or no downtime. Figure 20.3 shows the full copy, change capture and short switch of continuous replication.
+or no downtime. In Figure 20.3, note the reverse replication kept for a set period, so the old system can take over again.
 
 ![Figure 20.3 — Data migration by continuous replication: full copy, change capture, short switch](../../assets/diagrams/rendered/ch20-datamove.png){#fig-20-3 width="100%"}
 
@@ -323,7 +323,7 @@ Decide how a 1 TB tier 1 database is migrated.
 ## 20.4 Migrating Networks and DNS {#sec-migrating-networks}
 
 Systems find each other by names and addresses. This section describes how migrations handle them.
-Figure 20.4 shows lifetimes lowered, names switched and hidden callers found.
+In Figure 20.4, note the second step: flow logs over 35 days find callers no document lists.
 
 ![Figure 20.4 — Names and addresses in a migration: lower lifetimes, switch names, find hidden callers](../../assets/diagrams/rendered/ch20-netmig.png){#fig-20-4 width="100%"}
 
@@ -417,7 +417,7 @@ Decide what happens to the old system after cutover.
 ## 20.5 Migration Readiness {#sec-migration-readiness}
 
 A migration should start only when it is ready. This section describes how readiness is checked.
-Figure 20.5 lists the readiness gates before a cutover window.
+In Figure 20.5, note the gate: 14 criteria, and the default is no-go.
 
 ![Figure 20.5 — Readiness gates before a cutover window](../../assets/diagrams/rendered/ch20-ready.png){#fig-20-5 width="100%"}
 
@@ -511,7 +511,7 @@ rehosted earlier. Replenishment had an impact tolerance of 24 hours (the *Enterp
 Handbook*, Chapter 19 (Infrastructure Resilience Strategy)). The nightly calculation started at
 03:30 and fed orders to suppliers and warehouses by 06:00.
 
-**Approach.** The architect planned a cutover between 23:00 and 03:00 on a Sunday night in month 15.
+**Approach.** The architect planned a cutover between 23:00 and 03:00 on a Sunday night in month 15. Table 20.2 gives the cutover plan step by step, from replication weeks before to reverse replication after.
 
 | Step | Plan |
 | :--- | :--- |
@@ -525,7 +525,7 @@ Handbook*, Chapter 19 (Infrastructure Resilience Strategy)). The nightly calcula
 : The retailer's night cutover of replenishment
 
 **Decisions.** The flow check found three callers missing from the documents. All 26 were updated to
-use the database name. Figure 20.6 follows the replenishment cutover and the old database left writable.
+use the database name. In Figure 20.6, follow the dashed arrows: two warehouse jobs still wrote to the old database, so the team rolled back at 01:50.
 
 ![Figure 20.6 — Replenishment cutover. Dashed arrows: the writable old database and the fix](../../assets/diagrams/rendered/ch20-replen.png){#fig-20-6 width="100%"}
 

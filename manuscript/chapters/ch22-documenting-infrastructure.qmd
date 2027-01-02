@@ -30,7 +30,7 @@ owners.
 ## 22.1 Views and Diagrams for Infrastructure {#sec-views-and-diagrams}
 
 Different readers need different pictures. This section describes the views that infrastructure
-architecture needs. Figure 22.1 matches each infrastructure view to its readers.
+architecture needs. In Figure 22.1, note that each view has one legend and uses names as they appear in code.
 
 ![Figure 22.1 — Infrastructure views for different readers](../../assets/diagrams/rendered/ch22-views.png){#fig-22-1 width="100%"}
 
@@ -127,7 +127,7 @@ Decide which notation the enterprise uses for infrastructure views.
 ## 22.2 Diagrams Generated from Code and Accounts {#sec-generated-diagrams}
 
 Hand-drawn diagrams drift. This section describes diagrams generated from sources that stay current.
-Figure 22.2 shows sources of truth feeding views of what exists.
+In Figure 22.2, note the drift report: the generator compares code with the accounts.
 
 ![Figure 22.2 — Generated diagrams: sources of truth feed views of what exists](../../assets/diagrams/rendered/ch22-generated.png){#fig-22-2 width="100%"}
 
@@ -230,7 +230,7 @@ Decide the source for the network view of a solution.
 ## 22.3 Decision Records {#sec-decision-records}
 
 Diagrams show what; decision records show why. This section describes how infrastructure decisions
-are recorded. Figure 22.3 shows the order platform's decision records kept beside the code, with the superseded ones and the exceptions.
+are recorded. In Figure 22.3, note the growth from 31 records to 58, and the 9 that supersede earlier ones.
 
 ![Figure 22.3 — The order platform's decision records beside the code: counts, superseded records and exceptions](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
 
@@ -282,7 +282,8 @@ configuration are forgotten.
 **Purpose.** It preserves the history of how the architecture evolved.
 
 **What it includes.** The supersession steps of Chapter 1. Migration consequences for
-infrastructure that still follows the old decision.
+infrastructure that still follows the old decision: a list of the resources still built to it and
+a date to migrate them.
 
 **Why it is needed.** A decision that was right in year 1 can be wrong in year 3. Superseding it
 openly shows that the change was considered.
@@ -322,7 +323,7 @@ Decide where infrastructure decision records are kept.
 ## 22.4 Runbooks as Architecture Artefacts {#sec-runbooks}
 
 Runbooks turn designs into actions during failures. This section describes them as part of the
-architecture. Figure 22.4 links runbooks to the design, tests them and updates them after use.
+architecture. In Figure 22.4, note the count: 17 runbooks, each with an owner, drilled at least once a year.
 
 ![Figure 22.4 — Runbooks linked to design, tested and updated after each use](../../assets/diagrams/rendered/ch22-runbook.png){#fig-22-4 width="100%"}
 
@@ -409,7 +410,7 @@ Decide how runbooks are maintained.
 
 ## 22.5 Keeping Documents True {#sec-keeping-documents-true}
 
-Documents are useful only while they are true. This section describes how to keep them so. Figure 22.5 keeps documents in the same repository and review, dated and checked.
+Documents are useful only while they are true. This section describes how to keep them so. In Figure 22.5, note the pipeline warning: a document not reviewed for a year is flagged.
 
 ![Figure 22.5 — Keeping documents true: same repository, same review, dated and checked](../../assets/diagrams/rendered/ch22-true.png){#fig-22-5 width="100%"}
 
@@ -511,7 +512,7 @@ The design did not require a NAT gateway per zone; the account had one, in zone 
 15). Three network diagrams existed, drawn by the network, platform and security teams, and none
 matched the accounts.
 
-**Approach.** The architect proposed one model fed by four sources, with views generated from it.
+**Approach.** The architect proposed one model fed by four sources, with views generated from it. Table 22.2 shows what each source contributes to the one infrastructure model.
 
 | Source | Contribution |
 | :--- | :--- |
@@ -523,7 +524,7 @@ matched the accounts.
 : Sources of the retailer's one infrastructure model
 
 **Decisions.** Views were generated per solution, region and concern. Differences between code and
-inventories went to owners weekly. Figure 22.6 shows the network diagram generated from one source and its unreadable first version.
+inventories went to owners weekly. In Figure 22.6, follow the dashed arrows: a first version with about 1,800 elements went unused until twelve standard views replaced it.
 
 ![Figure 22.6 — One source for the network diagram. Dashed arrows: the unreadable first version and its fix](../../assets/diagrams/rendered/ch22-onediagram.png){#fig-22-6 width="100%"}
 

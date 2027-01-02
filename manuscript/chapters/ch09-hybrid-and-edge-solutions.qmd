@@ -31,9 +31,9 @@ inference uses small models updated through the same fleet pipeline.
 ## 9.1 Edge Patterns {#sec-edge-patterns}
 
 Edge solutions follow a few recurring patterns. This section describes them and when each fits.
-Figure 9.1 separates what runs at the site from what stays central.
+In Figure 9.1, read the arrows: central services sync down to the site, and the site sends events back.
 
-![Figure 9.1 — Edge patterns: what runs at the site and what stays central](../../assets/diagrams/rendered/ch09-patterns.png){#fig-9-1 width="100%"}
+![Figure 9.1 — The store pattern: local functions and data at the site, synchronized with central services](../../assets/diagrams/rendered/ch09-patterns.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 Local First, Central Copy
 
@@ -85,7 +85,7 @@ colocation or sites, linked by the enterprise network.
 **Purpose.** They let each component sit where it fits best.
 
 **What it includes.** Cloud services calling site or colocation systems. Paths over the enterprise
-WAN and interconnects (the *Enterprise Cloud Strategy Handbook*, Chapter 12 (Connecting Sites and
+WAN and interconnects (the *Enterprise Cloud Strategy Handbook*, {ECS:12} (Connecting Sites and
 Clouds)). Latency and failure modes of those paths. Identity and logging that work in every place.
 
 **Why it is needed.** Hybrid paths fail more often than paths inside one region. Each cross-place
@@ -100,7 +100,7 @@ the site.
 
 **What it includes.** Functions that must work without the network. Functions with latency needs the
 network cannot meet. Functions with data too large to send. Everything else stays central. The
-autonomy test per function (the *Enterprise Cloud Strategy Handbook*, Chapter 5 (Workload Placement
+autonomy test per function (the *Enterprise Cloud Strategy Handbook*, {ECS:5} (Workload Placement
 Strategy)).
 
 **Why it is needed.** Each function moved to the edge multiplies by the number of sites. Two hundred
@@ -129,7 +129,7 @@ Decide how a site function should behave during network loss.
 ## 9.2 Kubernetes and Containers at the Edge {#sec-kubernetes-at-the-edge}
 
 Containers bring the same packaging and deployment to edge sites as to the cloud. This section
-describes edge runtimes and their design. Figure 9.2 shows small clusters per site under one fleet configuration.
+describes edge runtimes and their design. In Figure 9.2, note the encrypted disks: keys are released by a central service at boot.
 
 ![Figure 9.2 — Kubernetes at the edge: small clusters per site, one fleet configuration](../../assets/diagrams/rendered/ch09-edgek8s.png){#fig-9-2 width="100%"}
 
@@ -224,7 +224,7 @@ Decide how many edge nodes a site needs.
 ## 9.3 Disconnected Operation {#sec-disconnected-operation}
 
 Edge solutions earn their place when the network fails. This section describes how to design and
-test operation without the network. Figure 9.3 shows what works offline, its limits, the queues and the recovery after reconnection.
+test operation without the network. In Figure 9.3, note the limits: selling for 2 hours, 4 hours from year 3, and prices for 72 hours.
 
 ![Figure 9.3 — Disconnected operation: functions, limits, queues and recovery after reconnection](../../assets/diagrams/rendered/ch09-offline.png){#fig-9-3 width="100%"}
 
@@ -321,7 +321,7 @@ Decide how long a site function should work offline.
 
 ## 9.4 Inference at the Edge {#sec-inference-at-the-edge}
 
-Some models must run at the site. This section describes when and how. Figure 9.4 shows models running at the site, results sent central and updates through the fleet.
+Some models must run at the site. This section describes when and how. In Figure 9.4, note that raw video stays in the store; only counts reach the centre.
 
 ![Figure 9.4 — Edge inference: small models at the site, results sent central, models updated through the fleet](../../assets/diagrams/rendered/ch09-inference.png){#fig-9-4 width="100%"}
 
@@ -423,7 +423,7 @@ Decide where a vision model for sites should run.
 ## 9.5 Managing Edge Fleets {#sec-managing-edge-fleets}
 
 Hundreds of sites need the discipline of a fleet. This section describes how to deploy, update and
-monitor them. Figure 9.5 shows desired state in code, rollout rings, monitoring and replacement.
+monitor them. In Figure 9.5, note the rollout: lab, 12 pilots, then countries, in two days.
 
 ![Figure 9.5 — Managing an edge fleet: desired state in code, rings, monitoring and replacement](../../assets/diagrams/rendered/ch09-fleetops.png){#fig-9-5 width="100%"}
 
@@ -436,7 +436,7 @@ and how it is configured.
 
 **What it includes.** A site template with variations by site size. Workloads and versions per site
 group. Configuration values per site, such as addresses and store numbers. GitOps agents that pull
-and apply the desired state (the *Infrastructure Engineering Handbook*).
+and apply the desired state (the *Infrastructure Engineering Handbook*, {INE:9} (GitOps for Infrastructure)).
 
 **Why it is needed.** Sites configured by hand drift within weeks. Desired state in code lets the
 platform team change 220 sites as easily as one.
@@ -532,7 +532,7 @@ rollout continued with store refurbishments. Stores had to sell for 2 hours with
 Monthly WAN-off tests ran in the 12 pilot stores.
 
 **Approach.** The edge architect extended the WAN-off test to 4 hours in three pilot stores on quiet
-weekday mornings. The test checked every function against its offline limit.
+weekday mornings. The test checked every function against its offline limit. Table 9.3 shows every function working at 1 hour and handheld scanning stopped at 4 hours.
 
 | Function | Offline design | Result at 1 hour | Result at 4 hours |
 | :--- | :--- | :--- | :--- |
@@ -546,7 +546,7 @@ weekday mornings. The test checked every function against its offline limit.
 
 **Decisions.** The handheld failure led to local validation of signed tokens and an offline lifetime
 of 12 hours for handheld sessions. Catch-up after reconnection was spread over random delays to
-avoid many stores returning at once. Figure 9.6 follows the store with the WAN down and the identity dependency found at 1 hour 10 minutes.
+avoid many stores returning at once. In Figure 9.6, follow the dashed arrows: after 1 hour 10 minutes handhelds needed central sign-in, fixed by local token validation.
 
 ![Figure 9.6 — Store platform with the WAN down. Dashed arrows: the identity dependency found at 1 hour 10 minutes and its fix](../../assets/diagrams/rendered/ch09-wan.png){#fig-9-6 width="100%"}
 

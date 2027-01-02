@@ -30,7 +30,7 @@ Rate limits protect each layer from the one in front of it.
 ## 12.1 Layer 4 and Layer 7 Load Balancing {#sec-layer-4-and-layer-7}
 
 Load balancers work at different layers of the network stack. This section describes what each layer
-can see and decide. Figure 12.1 contrasts balancing connections at layer 4 with balancing requests at layer 7.
+can see and decide. In Figure 12.1, note that TLS ends at the database for the layer 4 path, but at the balancer for the layer 7 path.
 
 ![Figure 12.1 — Layer 4 and layer 7 load balancing: connections versus requests](../../assets/diagrams/rendered/ch12-layers.png){#fig-12-1 width="100%"}
 
@@ -87,7 +87,8 @@ whether they can receive traffic.
 
 **Purpose.** They keep traffic away from instances that cannot serve it.
 
-**What it includes.** A probe protocol, path and interval. Thresholds for marking a backend
+**What it includes.** A probe protocol, path and interval. Passive checks that eject backends
+returning errors, with limits on how many may be ejected at once. Thresholds for marking a backend
 unhealthy and healthy again. Readiness checks that test what the instance needs to serve. Separate
 liveness checks that only show the process is running. Timeouts shorter than the interval.
 
@@ -133,9 +134,9 @@ Decide where TLS ends for a web service.
 ## 12.2 Global Load Balancing and Failover {#sec-global-load-balancing}
 
 Solutions in several regions need a way to choose a region for each user. This section describes the
-options and their failure behaviour. Figure 12.2 shows one entry point choosing a region by health, location and weight.
+options and their failure behaviour. In Figure 12.2, read the dashed label: reads move to the second region automatically, checkout only when an operator triggers it.
 
-![Figure 12.2 — Global load balancing: one entry point that chooses a region by health, location and weight](../../assets/diagrams/rendered/ch12-global.png){#fig-12-2 width="100%"}
+![Figure 12.2 — Global load balancing: one entry point that sends users to a healthy region](../../assets/diagrams/rendered/ch12-global.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Global Load Balancing
 
@@ -230,7 +231,7 @@ Decide how users reach a solution running in two regions.
 ## 12.3 Ingress and the Gateway API {#sec-ingress-and-gateway-api}
 
 Kubernetes clusters need a standard way to receive traffic from outside. This section describes
-ingress controllers and the Gateway API. Figure 12.3 gives the gateway to the platform team and the routes to application teams.
+ingress controllers and the Gateway API. In Figure 12.3, note the ownership split: the platform team owns the gateway, service teams attach their own routes.
 
 ![Figure 12.3 — Gateway API roles: platform team owns the gateway, application teams own their routes](../../assets/diagrams/rendered/ch12-gateway.png){#fig-12-3 width="100%"}
 
@@ -300,7 +301,7 @@ scaling, certificates and monitoring.
 **Purpose.** They keep the shared entry from becoming a single point of failure.
 
 **What it includes.** Gateways with several replicas across zones. Autoscaling on connections and
-requests. Certificate renewal automated (the *Infrastructure Engineering Handbook*). Metrics on
+requests. Certificate renewal automated (the *Infrastructure Engineering Handbook*, {INE:17} (DNS, Proxies, VPNs and Certificates in Practice)). Metrics on
 errors and latency per route. Upgrade tests before production.
 
 **Why it is needed.** Every request passes through the gateway. Its failure stops every service
@@ -328,7 +329,7 @@ Decide how a cluster receives external HTTP traffic.
 ## 12.4 API Gateways in the Traffic Path {#sec-api-gateways}
 
 API gateways manage APIs for consumers. This section describes where they sit relative to load
-balancers and cluster gateways. Figure 12.4 places consumer-facing API management in front of service routing.
+balancers and cluster gateways. In Figure 12.4, note that internal service calls never touch the API gateway; it serves partners and mobile apps only.
 
 ![Figure 12.4 — API gateway placement: consumer-facing management in front of service routing](../../assets/diagrams/rendered/ch12-apigw.png){#fig-12-4 width="100%"}
 
@@ -409,7 +410,7 @@ a slowdown into an outage.
 | :--- | :--- | :--- |
 | Managed load balancers | [Elastic Load Balancing]{product=aws-elastic-load-balancing}, [Azure Load Balancer]{product=azure-load-balancer}, [Azure Application Gateway]{product=azure-application-gateway}, [Cloud Load Balancing]{product=google-cloud-load-balancing} | Layers supported, global or regional scope and integration with web protection differ |
 | Global entry services | [AWS Global Accelerator]{product=aws-global-accelerator}, [Azure Front Door]{product=azure-front-door}, [Cloud Load Balancing]{product=google-cloud-load-balancing} global modes | Anycast or DNS, edge features and failover speed differ |
-| DNS steering | [Amazon Route 53]{product=amazon-route-53} routing policies, [Cloud DNS]{product=google-cloud-dns} routing policies | Policy types, health checks and record limits differ |
+| DNS steering | [Amazon Route 53]{product=amazon-route-53} routing policies, [Azure Traffic Manager]{product=azure-traffic-manager}, [Cloud DNS]{product=google-cloud-dns} routing policies | Policy types, health checks and record limits differ |
 | Gateway API implementations | [Envoy Gateway]{product=envoy-gateway}, [Istio]{product=istio}, [NGINX Gateway Fabric]{product=nginx-gateway-fabric}, [Traefik Proxy]{product=traefik} | Supported route types, policies and operating model differ |
 | API gateways | [Amazon API Gateway]{product=amazon-api-gateway}, [Apigee]{product=apigee}, [Azure API Management]{product=azure-api-management}, [Kong Gateway]{product=kong-gateway} | Hosting model, portal, policy language and pricing differ |
 
@@ -440,7 +441,7 @@ Decide which component handles authentication of external API consumers.
 ## 12.5 Traffic Shaping and Rate Limits {#sec-traffic-shaping}
 
 Traffic does not arrive evenly. This section describes how to shape it and protect services from too
-much of it. Figure 12.5 places limits at the edge, per consumer and per service.
+much of it. In Figure 12.5, note how the layers narrow: the edge limits bots for all traffic, the gateway sets quotas per consumer, and only the service decides to keep checkout, while work that can wait goes to the queue.
 
 ![Figure 12.5 — Traffic shaping layers: limits at the edge, per consumer and per service](../../assets/diagrams/rendered/ch12-shaping.png){#fig-12-5 width="100%"}
 
@@ -542,7 +543,7 @@ platform's public name. The second region then ran a full-size standby cluster. 
 month 19, it kept a third of the primary's nodes to save cost (Chapter 4). Checkout wrote to the
 database, so traffic could move only after the replica in the second region was promoted.
 
-**Approach.** The architect designed the traffic path for the move between regions.
+**Approach.** The architect designed the traffic path for the move between regions. Table 12.2 shows, for each kind of traffic, how failover is triggered and in which steps.
 
 | Traffic | Failover | Steps |
 | :--- | :--- | :--- |
@@ -559,7 +560,7 @@ weights; the first version moved them all at once. The design expected the stand
 runbook had no step for it. The CDN ended client TLS, applied
 web protection and opened new TLS connections to the origin. The global and regional balancers
 worked at layer 4 and passed that TLS through to the gateway, so the gateway was the only layer 7
-component in the region (Section 12.3.4). The gateway owned routing and timeouts. Only the client library retried. Figure 12.6 follows checkout moving between regions and the first drill without scaling.
+component in the region (Section 12.3.4). The gateway owned routing and timeouts. Only the client library retried. In Figure 12.6, the dashed arrow is the step added after the month 20 drill: scale the standby cluster before shifting weights.
 
 ![Figure 12.6 — Shifting checkout between regions. Dashed arrows: the first drill without scaling and the fix](../../assets/diagrams/rendered/ch12-shift.png){#fig-12-6 width="100%"}
 

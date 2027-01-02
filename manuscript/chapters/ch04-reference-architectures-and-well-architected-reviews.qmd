@@ -31,7 +31,7 @@ continuously.
 ## 4.1 Reference Architectures {#sec-reference-architectures}
 
 A reference architecture describes a proven design for a class of solutions. This section describes
-their kinds, contents and use. Figure 4.1 orders the kinds of reference architecture, from provider guidance to the enterprise's own.
+their kinds, contents and use. In Figure 4.1, the dashed arrow is the feedback: solution designs send their differences back to the reference designs.
 
 ![Figure 4.1 — Kinds of reference architecture, from provider guidance to the enterprise's own designs](../../assets/diagrams/rendered/ch04-refs.png){#fig-4-1 width="100%"}
 
@@ -130,7 +130,7 @@ Decide how many enterprise reference designs to maintain.
 ## 4.2 The Well-Architected Frameworks {#sec-well-architected-frameworks}
 
 The large cloud providers publish frameworks of questions and practices for good cloud designs. This
-section describes what they share and how to use them. Figure 4.2 shows the pillars the well-architected frameworks share.
+section describes what they share and how to use them. In Figure 4.2, note that sustainability stands as a pillar of its own, beside cost and performance.
 
 ![Figure 4.2 — Pillars common to the well-architected frameworks, each with questions and practices](../../assets/diagrams/rendered/ch04-pillars.png){#fig-4-2 width="100%"}
 
@@ -229,7 +229,7 @@ Decide which framework to use for solution reviews.
 ## 4.3 Running a Well-Architected Review {#sec-running-a-review}
 
 A review is worth the findings it produces and the fixes that follow. This section describes how to
-run one efficiently. Figure 4.3 follows a review from scope to ranked findings with owners.
+run one efficiently. In Figure 4.3, note the workshop: half a day with an outside facilitator.
 
 ![Figure 4.3 — A well-architected review from scope to ranked, owned findings](../../assets/diagrams/rendered/ch04-review.png){#fig-4-3 width="100%"}
 
@@ -323,7 +323,7 @@ Decide who facilitates well-architected reviews.
 ## 4.4 Architecture Fitness Functions for Infrastructure {#sec-fitness-functions}
 
 Reviews check a design at a moment. Fitness functions check it all the time. This section describes
-how to write and run them for infrastructure. Figure 4.4 turns design rules into automated checks with owners and thresholds.
+how to write and run them for infrastructure. In Figure 4.4, note the split of the 41 functions: 8 block a change, 19 warn and 14 report.
 
 ![Figure 4.4 — Fitness functions: design rules become automated checks with owners and thresholds](../../assets/diagrams/rendered/ch04-fitness.png){#fig-4-4 width="100%"}
 
@@ -416,7 +416,7 @@ Decide when a fitness function should block changes.
 ## 4.5 From Findings to Improvements {#sec-findings-to-improvements}
 
 Findings matter only when they lead to changes. This section describes how to turn review and
-fitness findings into improvements. Figure 4.5 shows findings ranked, planned, fixed, verified and shared.
+fitness findings into improvements. In Figure 4.5, the highlighted share step matters: 9 of 23 reviews led to restore tests added to the shared module.
 
 ![Figure 4.5 — From findings to improvements: rank, plan, fix, verify and share](../../assets/diagrams/rendered/ch04-improve.png){#fig-4-5 width="100%"}
 
@@ -517,7 +517,7 @@ supported online ordering, with a 4-hour impact tolerance.
 **Approach.** A peer architect from the data platform facilitated. The review used the primary
 provider's framework, its serverless lens for the notification component and the 18 enterprise
 questions. Evidence went to participants a week ahead: six views, 31 decision records, eight months
-of incidents since go-live and cost data.
+of incidents since go-live and cost data. Table 4.1 counts the review's findings by pillar, with an example of each high finding.
 
 | Pillar | Findings | High | Example of a high finding |
 | :--- | :--- | :--- | :--- |
@@ -533,7 +533,7 @@ of incidents since go-live and cost data.
 **Decisions.** The four high findings were scheduled before the next peak season. Three became
 fitness functions: zone spread of every endpoint, role scope per table and automated failover steps.
 The cost finding led to a standby cluster with a third of the primary's nodes, scaled up on
-failover. Figure 4.6 gives the checkout review's counts and the finding left open.
+failover. In Figure 4.6, follow the dashed arrows: the medium finding on database queries was left open and returned as December latency over budget.
 
 ![Figure 4.6 — Reviewing checkout: 24 findings, 4 high, 3 new fitness functions. Dashed arrows: the finding left open and its consequence](../../assets/diagrams/rendered/ch04-checkout.png){#fig-4-6 width="100%"}
 

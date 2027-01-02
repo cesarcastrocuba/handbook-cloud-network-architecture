@@ -10,8 +10,8 @@ users. Each connection is a path that must be designed for capacity, failure and
 chapter describes peering and transit between networks and private access to managed services. It
 covers site-to-site and user VPNs, zero trust network access and the use of dedicated links in
 solution designs. It closes with private access to the retailer's model endpoints. The enterprise
-WAN and interconnect strategy belongs to the *Enterprise Cloud Strategy Handbook*, Chapters 11 and
-12; this chapter covers how solutions use them.
+WAN and interconnect strategy belongs to the *Enterprise Cloud Strategy Handbook*, {ECS:11} and
+{ECS:12}; this chapter covers how solutions use them.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - A solution must reach a managed service without crossing the internet.
@@ -31,7 +31,7 @@ a failure behaviour and a DNS design, tested in each region the solution uses.
 ## 11.1 Peering and Transit {#sec-peering-and-transit}
 
 Networks inside clouds connect by peering or through transit hubs. This section describes the
-options and when each fits. Figure 11.1 shows the regional hub routing between spokes through three route tables, with no route between production and non-production.
+options and when each fits. In Figure 11.1, the dashed arrow is the rule: no route between production and non-production.
 
 ![Figure 11.1 — Transit through a regional hub: three route tables, and no route between production and non-production](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="100%"}
 
@@ -86,7 +86,7 @@ them.
 
 **What it includes.** Links through colocation hubs and cloud exchanges. Provider-to-provider
 interconnect services. VPN tunnels over the internet as a lower-capacity option. Address plans
-without overlaps across providers. The *Enterprise Cloud Strategy Handbook*, Chapter 12 (Connecting
+without overlaps across providers. The *Enterprise Cloud Strategy Handbook*, {ECS:12} (Connecting
 Sites and Clouds), describes the enterprise options.
 
 **Why it is needed.** Paths between providers add latency and charges on both sides. Keep chatty
@@ -128,7 +128,7 @@ Decide how two high-traffic networks in the same region should connect.
 ## 11.2 Private Endpoints and Private Service Access {#sec-private-endpoints}
 
 Managed services have public endpoints by default. This section describes how to reach them
-privately. Figure 11.2 shows the private endpoint, private DNS and disabled public access of a managed service.
+privately. In Figure 11.2, note that public access to the service is turned off by a guardrail, so the private endpoint is the only path.
 
 ![Figure 11.2 — Private access to a managed service: endpoint in the solution's subnet, private DNS, public access disabled](../../assets/diagrams/rendered/ch11-private.png){#fig-11-2 width="100%"}
 
@@ -226,7 +226,7 @@ Decide where to place private endpoints for a widely used managed service.
 ## 11.3 Site-to-Site and User VPNs {#sec-vpns}
 
 VPNs carry private traffic over public networks. This section describes their roles in solution
-designs. Figure 11.3 shows how the 14 partner links split between gateway APIs and exchange links, and the temporary tunnel they replaced.
+designs. In Figure 11.3, note the split of the 14 partner links: 5 through APIs and 9 through exchange links.
 
 ![Figure 11.3 — Partner connectivity: APIs through gateways, exchange links, and a temporary site-to-site IPsec tunnel](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="100%"}
 
@@ -295,13 +295,13 @@ capacity and retirement.
 
 **What it includes.** Key and certificate rotation. Monitoring of tunnel state and throughput.
 Owners and expiry dates for each tunnel. Removal of tunnels when partners or sites change.
-Configuration in code (the *Infrastructure Engineering Handbook*).
+Configuration in code (the *Infrastructure Engineering Handbook*, {INE:16} (Networks as Code)).
 
 **Why it is needed.** Tunnels outlive their purpose. A yearly review often finds tunnels to partners
 who left years ago.
 
 **Example.** The retailer moved five of its 14 partner links to APIs and nine to exchange links. The
-*Enterprise Cloud Strategy Handbook*, Chapter 12 (Connecting Sites and Clouds), describes the move.
+*Enterprise Cloud Strategy Handbook*, {ECS:12} (Connecting Sites and Clouds), describes the move.
 A temporary tunnel carried the payment processor's traffic until its exchange link was ready.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -323,7 +323,7 @@ Decide how a partner should reach a solution.
 ## 11.4 Zero Trust Network Access {#sec-zero-trust-network-access}
 
 Zero trust network access gives people access to applications rather than networks. This section
-describes how solutions use it. Figure 11.4 shows identity, device and policy deciding access per application.
+describes how solutions use it. In Figure 11.4, note that the administrator VPN for 40 users was replaced in month 28.
 
 ![Figure 11.4 — Zero trust network access: identity, device and policy decide access per application](../../assets/diagrams/rendered/ch11-ztna.png){#fig-11-4 width="100%"}
 
@@ -429,7 +429,7 @@ Decide how remote administrators reach production systems.
 ## 11.5 Dedicated Links in Solution Designs {#sec-dedicated-links}
 
 Dedicated links carry heavy or critical traffic between sites and clouds. This section describes how
-solutions depend on them. Figure 11.5 shows two locations and two paths with known capacity and failover.
+solutions depend on them. In Figure 11.5, note that each colocation hub has two encrypted 10 Gbit/s interconnects to different provider locations.
 
 ![Figure 11.5 — Dedicated links in a solution: two locations, two paths, known capacity and failover](../../assets/diagrams/rendered/ch11-links.png){#fig-11-5 width="100%"}
 
@@ -533,7 +533,7 @@ Strategy Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy), des
 followed in the next quarter.
 
 **Approach.** The architect designed private access per model source and reviewed DNS for both
-regions.
+regions. Table 11.2 shows each private path to the model providers and the DNS zone it needs.
 
 | Path | Design | DNS |
 | :--- | :--- | :--- |
@@ -545,7 +545,7 @@ regions.
 : The retailer's private paths to model providers
 
 **Decisions.** Both model sources used private paths. The gateway's fallback route pointed to the
-private endpoint in the second region. Figure 11.6 shows the private paths to model endpoints and the DNS gap found in the fallback test.
+private endpoint in the second region. In Figure 11.6, follow the dashed arrows: the region 2 gateway resolved a public address, fixed by linking the zone in both regions.
 
 ![Figure 11.6 — Private paths to model endpoints. Dashed arrows: the DNS gap found in the fallback test and its fix](../../assets/diagrams/rendered/ch11-models.png){#fig-11-6 width="100%"}
 

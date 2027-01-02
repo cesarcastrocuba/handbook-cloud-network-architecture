@@ -29,7 +29,7 @@ evidence and let operations know when the design is failing.
 ## 2.1 Quality Attributes of Infrastructure {#sec-quality-attributes}
 
 Quality attributes describe how well a solution works rather than what it does. This section
-describes those that infrastructure carries most. Figure 2.1 lists the quality attributes, each with a measurable target.
+describes those that infrastructure carries most. In Figure 2.1, note that every attribute starts from a business need and becomes a measurable target.
 
 ![Figure 2.1 — Quality attributes that infrastructure carries, each stated as a measurable target](../../assets/diagrams/rendered/ch02-attributes.png){#fig-2-1 width="100%"}
 
@@ -132,7 +132,7 @@ Decide how to set the availability target of a new service.
 ## 2.2 Capacity and Growth {#sec-capacity-and-growth}
 
 Capacity requirements state how much load a solution must handle now and later. This section
-describes how to express load, peaks and growth. Figure 2.2 turns business volumes into capacity targets, with peaks and growth.
+describes how to express load, peaks and growth. In Figure 2.2, note the capacity target: the platform must survive losing one zone at peak.
 
 ![Figure 2.2 — From business volumes to capacity targets, with peaks and growth](../../assets/diagrams/rendered/ch02-capacity.png){#fig-2-2 width="100%"}
 
@@ -227,7 +227,7 @@ Decide how much headroom to keep in a solution's capacity.
 ## 2.3 Latency Budgets {#sec-latency-budgets}
 
 Latency is how long a request takes. A budget divides the time a user can wait among the parts of
-the path. This section describes how to set and use latency budgets. Figure 2.3 divides the end-to-end latency target among the parts of the request path.
+the path. This section describes how to set and use latency budgets. In Figure 2.3, note the split: services get 400 ms of the 800 ms, the database and external calls 150 ms each.
 
 ![Figure 2.3 — A latency budget divides the end-to-end target among the parts of the request path](../../assets/diagrams/rendered/ch02-budget.png){#fig-2-3 width="100%"}
 
@@ -324,7 +324,7 @@ Decide at which percentile to state latency targets.
 ## 2.4 Compliance and Residency Requirements {#sec-compliance-and-residency}
 
 Laws, contracts and policies limit where data may live and how infrastructure must be run. This
-section describes how to turn them into design requirements. Figure 2.4 leads from laws, contracts and policies to design requirements and evidence.
+section describes how to turn them into design requirements. In Figure 2.4, note the evidence box: each requirement ends in a report or test result that proves it.
 
 ![Figure 2.4 — From laws, contracts and policies to design requirements and evidence](../../assets/diagrams/rendered/ch02-residency.png){#fig-2-4 width="100%"}
 
@@ -338,7 +338,7 @@ processed.
 **What it includes.** Allowed countries or regions for each data class. Rules for backups, replicas
 and logs, which often leave the primary region. Rules for support access from other countries.
 Transfers of personal data under the [GDPR]{source=eu-regulation-2016-679}. The enterprise's
-sovereignty levels (the *Enterprise Cloud Strategy Handbook*, Chapter 17 (Sovereignty, Regulation
+sovereignty levels (the *Enterprise Cloud Strategy Handbook*, {ECS:17} (Sovereignty, Regulation
 and Data Residency)).
 
 **Why it is needed.** Residency is often broken by copies: a backup in another region, a log export,
@@ -395,7 +395,7 @@ suppliers that affect infrastructure.
 **What it includes.** Service levels promised to customers or partners. Data handling terms with
 marketplace sellers. Provider terms, such as support levels and data location commitments. Software
 licence terms that restrict where products may run (the *Enterprise Cloud Strategy Handbook*,
-Chapter 4 (Business Cases, Contracts and Licensing)).
+{ECS:4} (Business Cases, Contracts and Licensing)).
 
 **Why it is needed.** Licence terms surprise designers most. A database licensed per physical core
 can cost several times more on shared cloud hosts.
@@ -422,7 +422,7 @@ Decide how to meet a strict data residency requirement.
 ## 2.5 Turning Requirements into Tests {#sec-requirements-into-tests}
 
 A requirement that cannot be tested cannot be trusted. This section describes how infrastructure
-requirements become tests run before and after go-live. Figure 2.5 links each requirement to a test run before go-live and then repeatedly.
+requirements become tests run before and after go-live. In Figure 2.5, note how the 14 tests divide: 3 on every release, 5 monthly and 6 monitored continuously.
 
 ![Figure 2.5 — Each requirement leads to a test, run before go-live and then repeatedly](../../assets/diagrams/rendered/ch02-tests.png){#fig-2-5 width="100%"}
 
@@ -525,7 +525,7 @@ had to keep selling for 2 hours without the network. The 220 stores used about 1
 handhelds.
 
 **Approach.** The edge architect wrote requirements with store operations, the payment team and the
-platform team. Each requirement named its source and its test.
+platform team. Each requirement named its source and its test. Table 2.1 pairs each store requirement with its target, its source and the test that proves it.
 
 | Requirement | Target | Source | Test |
 | :--- | :--- | :--- | :--- |
@@ -539,7 +539,7 @@ platform team. Each requirement named its source and its test.
 
 **Decisions.** Till, stock and price services ran locally and synchronized with the cloud.
 Requirements covered degraded paths: the 5G backup link and a failed node. Two of the eleven
-requirements needed design changes after the first tests. Figure 2.6 pairs the store edge requirements with their tests and shows the missing one.
+requirements needed design changes after the first tests. In Figure 2.6, follow the dashed arrows: stock lookup on the backup link took 2 to 3 seconds, fixed by a local lookup under 500 ms.
 
 ![Figure 2.6 — Store edge requirements and their tests. Dashed arrows: the missing requirement and its fix](../../assets/diagrams/rendered/ch02-edge.png){#fig-2-6 width="100%"}
 

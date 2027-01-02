@@ -1,8 +1,8 @@
-type: steps
+type: bands
 title: Traffic shaping layers
 alt: Bots and abuse are limited at the edge, the API gateway sets quotas per consumer and answers 429 with Retry-After, services shed low-priority work under concurrency limits, and work that can wait goes to queues; for Black Friday the order platform was scaled six hours before the start and confirmation emails could lag an hour.
+across: "Queue for work that can wait: emails may lag an hour"
 items:
-  - {label: Edge, text: "bot limits"}
-  - {label: API gateway, text: "quotas; 429 with Retry-After"}
-  - {label: Service, text: "keep checkout, shed the rest", highlight: true}
-  - {label: Queue, text: "emails may lag an hour"}
+  - {label: Edge, text: "bot and abuse limits for all traffic"}
+  - {label: API gateway, text: "quotas per consumer; 429 with Retry-After"}
+  - {label: Service, text: "concurrency limits per service: keep checkout, shed the rest", highlight: true}

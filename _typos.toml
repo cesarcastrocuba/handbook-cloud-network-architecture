@@ -23,6 +23,7 @@ technics = "technics"
 ot = "ot"
 daa = "daa"
 hpe = "hpe"
+INE = "INE"
 
 [files]
 extend-exclude = ["*.lock", "*.svg", "*.json", "*.bundle", "*.dot"]

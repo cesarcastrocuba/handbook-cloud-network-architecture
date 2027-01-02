@@ -31,7 +31,7 @@ made to carry it.
 ## 6.1 Cluster Design {#sec-cluster-design}
 
 A cluster is the unit of failure, upgrade and security boundary in Kubernetes. This section
-describes the main design choices inside one cluster. Figure 6.1 shows the control plane, node pools across zones and platform services of a cluster.
+describes the main design choices inside one cluster. In Figure 6.1, note that the platform services are the same code in every cluster.
 
 ![Figure 6.1 — A cluster: control plane, node pools across zones and platform services](../../assets/diagrams/rendered/ch06-cluster.png){#fig-6-1 width="100%"}
 
@@ -129,7 +129,7 @@ Decide how the control plane of cloud clusters should be run.
 ## 6.2 Multi-Cluster and Fleet Management {#sec-multi-cluster-and-fleets}
 
 Enterprises run many clusters across regions, environments and sites. This section describes why,
-and how fleets are managed. Figure 6.2 shows clusters in regions and sites managed from one source of configuration.
+and how fleets are managed. In Figure 6.2, note that one repository configures the regional clusters and all 220 store clusters.
 
 ![Figure 6.2 — A fleet: clusters in regions and sites managed from one source of configuration](../../assets/diagrams/rendered/ch06-fleet.png){#fig-6-2 width="100%"}
 
@@ -159,7 +159,7 @@ one repository. Grouping of clusters by environment, region or site. Staged upgr
 Inventory and health of every cluster.
 
 **Why it is needed.** Ten clusters managed by hand drift apart within months. Fleet tools and GitOps
-(the *Infrastructure Engineering Handbook*) keep them aligned.
+(the *Infrastructure Engineering Handbook*, {INE:9} (GitOps for Infrastructure)) keep them aligned.
 
 ### 6.2.3 Upgrades across a Fleet
 
@@ -235,7 +235,7 @@ Decide how often to upgrade production clusters.
 ## 6.3 Tenancy on Kubernetes {#sec-tenancy}
 
 Most clusters host workloads from several teams. This section describes how to share clusters safely
-and fairly. Figure 6.3 shows the tenancy controls applied to each namespace.
+and fairly. In Figure 6.3, note the admission policy: pods without requests or from unapproved registries are rejected.
 
 ![Figure 6.3 — Tenancy controls: namespaces with quotas, policies, network rules and roles](../../assets/diagrams/rendered/ch06-tenancy.png){#fig-6-3 width="100%"}
 
@@ -333,7 +333,7 @@ Decide how to separate workloads that handle sensitive data.
 ## 6.4 Managed, Self-Managed and Distributions {#sec-managed-self-managed-distributions}
 
 Kubernetes comes as provider services, distributions and upstream releases. This section describes
-the options and when each fits. Figure 6.4 orders the ways to get Kubernetes, from provider-managed to self-built.
+the options and when each fits. In Figure 6.4, note the last band: self-built Kubernetes only with strong reasons and skills.
 
 ![Figure 6.4 — Ways to get Kubernetes, from provider-managed to self-built](../../assets/diagrams/rendered/ch06-options.png){#fig-6-4 width="100%"}
 
@@ -439,7 +439,7 @@ Decide the Kubernetes option for cloud clusters.
 
 ## 6.5 Alternatives to Kubernetes {#sec-alternatives-to-kubernetes}
 
-Kubernetes is powerful and demanding. This section describes when other options serve better. Figure 6.5 matches simpler needs to simpler runtimes than Kubernetes.
+Kubernetes is powerful and demanding. This section describes when other options serve better. In Figure 6.5, note the split of the 14 teams: 9 on the shared platform, 4 on serverless, 1 on virtual machines.
 
 ![Figure 6.5 — When Kubernetes is not needed: simpler runtimes for simpler needs](../../assets/diagrams/rendered/ch06-alt.png){#fig-6-5 width="100%"}
 
@@ -537,7 +537,7 @@ Fourteen delivery teams would deploy about 180 services. Online ordering had a 4
 tolerance, and the strategy set two EU regions. The platform team had six engineers.
 
 **Approach.** The team compared a cluster per team with shared clusters per environment and region.
-It estimated upgrade work, capacity overhead, isolation and cost.
+It estimated upgrade work, capacity overhead, isolation and cost. Table 6.3 shows why shared clusters won: about 18 upgrades a year instead of about 170.
 
 | Option | Clusters | Upgrade work per year | Capacity overhead | Isolation |
 | :--- | :--- | :--- | :--- | :--- |
@@ -550,8 +550,8 @@ It estimated upgrade work, capacity overhead, isolation and cost.
 **Decisions.** The platform team chose shared clusters per environment and region, plus dedicated
 clusters for the data and AI platforms. Teams received namespaces with quotas, network policies and
 roles. From year 2, upgrades ran three times a year in rings: non-production, then production one
-region at a time (the *Infrastructure Engineering Handbook*, Chapter 13 (Extending and Operating
-Clusters)). Figure 6.6 shows the shared clusters per environment and region and the noisy neighbour incident.
+region at a time (the *Infrastructure Engineering Handbook*, {INE:13} (Extending and Operating
+Clusters)). In Figure 6.6, follow the dashed arrows: a job without requests evicted order pods in month 15, so requests, limits and quotas became mandatory.
 
 ![Figure 6.6 — Shared clusters per environment and region. Dashed arrows: the noisy neighbour incident and its fix](../../assets/diagrams/rendered/ch06-clusters.png){#fig-6-6 width="100%"}
 

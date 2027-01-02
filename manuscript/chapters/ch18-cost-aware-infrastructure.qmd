@@ -30,7 +30,7 @@ other fitness functions, and teams see the cost of their own solutions.
 ## 18.1 Cost Drivers in Cloud Designs {#sec-cost-drivers}
 
 Cloud costs follow from a small number of design choices. This section describes the main drivers.
-Figure 18.1 shows the main cost drivers of a solution.
+In Figure 18.1, note that operations, telemetry and backups count as a cost driver beside compute and storage.
 
 ![Figure 18.1 — Main cost drivers in a solution design](../../assets/diagrams/rendered/ch18-drivers.png){#fig-18-1 width="100%"}
 
@@ -124,7 +124,7 @@ Decide how non-production environments are run.
 ## 18.2 Unit Costs per Request and per Order {#sec-unit-costs}
 
 Total costs grow with business; unit costs show whether the design is efficient. This section
-describes how to define and use them. Figure 18.2 divides infrastructure cost by a business volume.
+describes how to define and use them. In Figure 18.2, note that tags allocate about 95 % of cost, and the hub is shared by traffic.
 
 ![Figure 18.2 — Unit cost: infrastructure cost divided by a business volume](../../assets/diagrams/rendered/ch18-unitcost.png){#fig-18-2 width="100%"}
 
@@ -215,7 +215,7 @@ Decide how shared cluster costs are allocated to solutions.
 ## 18.3 Data Transfer and Network Charges {#sec-transfer-and-network-charges}
 
 Data movement is often the least understood part of a cloud bill. This section describes where it
-comes from and how design reduces it. Figure 18.3 marks where transfer charges arise.
+comes from and how design reduces it. In Figure 18.3, note the total: about EUR 41,000 a month of traffic charges in year 2.
 
 ![Figure 18.3 — Where transfer charges arise in a solution](../../assets/diagrams/rendered/ch18-transfer.png){#fig-18-3 width="100%"}
 
@@ -310,7 +310,7 @@ Decide how services prefer zones for internal calls.
 ## 18.4 Rightsizing and Commitments in Design {#sec-rightsizing-and-commitments}
 
 Resources are often larger than needed, and steady use is often paid at full price. This section
-describes how design addresses both. Figure 18.4 puts rightsizing before commitments for the stable base.
+describes how design addresses both. In Figure 18.4, note the result of rightsizing: requests down about 30 % and 11 fewer nodes before any commitment.
 
 ![Figure 18.4 — Rightsizing first, then commitments for the stable base](../../assets/diagrams/rendered/ch18-commit.png){#fig-18-4 width="100%"}
 
@@ -414,7 +414,7 @@ Decide how much of a solution's baseline is covered by commitments.
 
 ## 18.5 Cost as a Fitness Function {#sec-cost-fitness-function}
 
-Cost can be checked automatically like other quality attributes. This section describes how. Figure 18.5 places the estimate, guardrail and review in the delivery path.
+Cost can be checked automatically like other quality attributes. This section describes how. In Figure 18.5, note the threshold: changes over EUR 2,000 a month need approval.
 
 ![Figure 18.5 — Cost checks in the delivery path: estimate, guardrail, review](../../assets/diagrams/rendered/ch18-costcheck.png){#fig-18-5 width="100%"}
 
@@ -440,7 +440,7 @@ differently before merging. After deployment, the change is harder to undo.
 
 **What it includes.** Required tags for allocation. Limits on instance sizes and types per
 environment. Approved regions. Rules against public IP sprawl or unattached volumes. Policies as
-code (the *Infrastructure Engineering Handbook*).
+code (the *Infrastructure Engineering Handbook*, {INE:8} (Testing Infrastructure Code)).
 
 **Why it is needed.** Guardrails catch the expensive mistakes that reviews miss, such as an
 oversized test database or a GPU instance left running.
@@ -508,7 +508,7 @@ Decide what happens when a change raises a solution's cost above a threshold.
 41,000 a month in data transfer and processing charges. Its order platform share was the platform's
 third-largest cost. Nobody could say which flows caused it.
 
-**Approach.** The architect added volumes and charges to the main data flows in the network view.
+**Approach.** The architect added volumes and charges to the main data flows in the network view. Table 18.2 gives each flow's monthly charges before the redesign and the change made to it.
 
 | Flow | Monthly charges before | Change |
 | :--- | :--- | :--- |
@@ -521,7 +521,7 @@ third-largest cost. Nobody could say which flows caused it.
 : Network charges of the retailer's main data flows
 
 **Decisions.** The three largest flows changed first. Recovery replication stayed as it was, apart
-from compression. Figure 18.6 ranks the transfer charges by flow and names the change made to each.
+from compression. In Figure 18.6, note the largest bar: archives through NAT at 14 thousand euros a month, fixed with a storage gateway endpoint.
 
 ![Figure 18.6 — Transfer and processing charges by flow before the redesign, in thousands of euros a month, with the change made to each flow](../../assets/diagrams/rendered/ch18-transfercase.png){#fig-18-6 width="100%"}
 

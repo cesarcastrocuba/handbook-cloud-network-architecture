@@ -1,11 +1,12 @@
 {
-  "commit": "41ebdb2eca72f9a63be5d43b811a403d15803b49",
+  "commit": "b73e33fb4d5b17e240582ae2fb6202db9d3fe4cb",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
       "category": "cdn",
       "licence": "proprietary service",
       "name": "Akamai",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.akamai.com/solutions/content-delivery-network"
     },
@@ -13,6 +14,7 @@
       "category": "api-gateway",
       "licence": "proprietary service",
       "name": "Amazon API Gateway",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/api-gateway/"
     },
@@ -31,6 +33,7 @@
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Amazon Bedrock AgentCore Runtime",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/agentcore/"
     },
@@ -38,6 +41,7 @@
       "category": "cdn",
       "licence": "proprietary service",
       "name": "Amazon CloudFront",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/cloudfront/"
     },
@@ -45,6 +49,7 @@
       "category": "observability",
       "licence": "proprietary service",
       "name": "Amazon CloudWatch",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/cloudwatch/"
     },
@@ -52,6 +57,7 @@
       "category": "container-service",
       "licence": "proprietary service",
       "name": "Amazon ECS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/ecs/"
     },
@@ -59,6 +65,7 @@
       "category": "managed-kubernetes",
       "licence": "proprietary service",
       "name": "Amazon EKS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/eks/"
     },
@@ -66,6 +73,7 @@
       "category": "dns",
       "licence": "proprietary service",
       "name": "Amazon Route 53",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/route53/"
     },
@@ -73,6 +81,7 @@
       "category": "accelerator",
       "licence": "proprietary hardware",
       "name": "AMD Instinct",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.amd.com/en/products/accelerators/instinct.html"
     },
@@ -80,6 +89,7 @@
       "category": "table-format",
       "licence": "Apache-2.0",
       "name": "Apache Iceberg",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://iceberg.apache.org/"
     },
@@ -87,6 +97,7 @@
       "category": "load-testing",
       "licence": "Apache-2.0",
       "name": "Apache JMeter",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://jmeter.apache.org/"
     },
@@ -94,6 +105,7 @@
       "category": "api-gateway",
       "licence": "proprietary service",
       "name": "Apigee",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/apigee"
     },
@@ -101,6 +113,7 @@
       "category": "gitops",
       "licence": "Apache-2.0",
       "name": "Argo CD",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://argo-cd.readthedocs.io/"
     },
@@ -108,6 +121,7 @@
       "category": "fabric-manager",
       "licence": "proprietary",
       "name": "Arista CloudVision",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.arista.com/en/products/eos/eos-cloudvision"
     },
@@ -115,13 +129,18 @@
       "category": "fabric-os",
       "licence": "proprietary",
       "name": "Arista EOS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.arista.com/en/products/eos"
     },
     "aws-application-migration-service": {
+      "aliases": [
+        "AWS Application Migration Service"
+      ],
       "category": "provider-migration-services",
       "licence": "proprietary service",
-      "name": "AWS Application Migration Service",
+      "name": "AWS Transform MGN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/application-migration-service/"
     },
@@ -129,6 +148,7 @@
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "AWS Config",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/config/"
     },
@@ -136,6 +156,7 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "AWS Cost Explorer",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/"
     },
@@ -143,6 +164,7 @@
       "category": "provider-carbon-reporting-tools",
       "licence": "proprietary service",
       "name": "AWS Customer Carbon Footprint Tool",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/"
     },
@@ -150,6 +172,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "AWS Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/dms/"
     },
@@ -157,6 +180,7 @@
       "category": "disaster-recovery",
       "licence": "proprietary service",
       "name": "AWS Elastic Disaster Recovery",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/disaster-recovery/"
     },
@@ -164,6 +188,7 @@
       "category": "load-balancer",
       "licence": "proprietary service",
       "name": "Elastic Load Balancing",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/elasticloadbalancing/"
     },
@@ -171,6 +196,7 @@
       "category": "container-service",
       "licence": "proprietary service",
       "name": "AWS Fargate",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/fargate/"
     },
@@ -178,6 +204,7 @@
       "category": "failure-injection",
       "licence": "proprietary service",
       "name": "AWS Fault Injection Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/fis/"
     },
@@ -185,6 +212,7 @@
       "category": "global-entry",
       "licence": "proprietary service",
       "name": "AWS Global Accelerator",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/global-accelerator/"
     },
@@ -195,6 +223,7 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "AWS Key Management Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/kms/"
     },
@@ -202,6 +231,7 @@
       "category": "secrets",
       "licence": "proprietary service",
       "name": "AWS Secrets Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/secrets-manager/"
     },
@@ -209,6 +239,7 @@
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary",
       "name": "AWS Trainium",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
     },
@@ -216,6 +247,7 @@
       "category": "api-gateway",
       "licence": "proprietary service",
       "name": "Azure API Management",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/api-management/"
     },
@@ -223,6 +255,7 @@
       "category": "load-balancer",
       "licence": "proprietary service",
       "name": "Azure Application Gateway",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/application-gateway/"
     },
@@ -230,6 +263,7 @@
       "category": "failure-injection",
       "licence": "proprietary service",
       "name": "Azure Chaos Studio",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/chaos-studio/"
     },
@@ -240,6 +274,7 @@
       "category": "serverless-containers",
       "licence": "proprietary service",
       "name": "Azure Container Apps",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-apps/"
     },
@@ -247,6 +282,7 @@
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Azure Container Apps dynamic sessions",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-apps/sessions"
     },
@@ -254,6 +290,7 @@
       "category": "container-service",
       "licence": "proprietary service",
       "name": "Azure Container Instances",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-instances/"
     },
@@ -261,6 +298,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "Azure Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/database-migration"
     },
@@ -268,6 +306,7 @@
       "category": "dns",
       "licence": "proprietary service",
       "name": "Azure DNS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/dns/"
     },
@@ -275,6 +314,7 @@
       "category": "global-entry",
       "licence": "proprietary service",
       "name": "Azure Front Door",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/frontdoor/"
     },
@@ -282,6 +322,7 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "Azure Key Vault",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/key-vault/"
     },
@@ -289,6 +330,7 @@
       "category": "kubernetes-fleet",
       "licence": "proprietary service",
       "name": "Azure Kubernetes Fleet Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/kubernetes-fleet/"
     },
@@ -296,6 +338,7 @@
       "category": "managed-kubernetes",
       "licence": "proprietary service",
       "name": "Azure Kubernetes Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/aks/"
     },
@@ -303,20 +346,26 @@
       "category": "load-balancer",
       "licence": "proprietary service",
       "name": "Azure Load Balancer",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/load-balancer/"
     },
     "azure-migrate": {
+      "aliases": [
+        "Azure Migrate"
+      ],
       "category": "provider-migration-services",
       "licence": "proprietary service",
-      "name": "Azure Migrate",
+      "name": "Azure Catalyst",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://azure.microsoft.com/products/azure-migrate"
+      "url": "https://azure.microsoft.com/products/catalyst"
     },
     "azure-monitor": {
       "category": "observability",
       "licence": "proprietary service",
       "name": "Azure Monitor",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/azure-monitor/"
     },
@@ -324,6 +373,7 @@
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "Azure Resource Graph",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
     },
@@ -331,6 +381,7 @@
       "category": "disaster-recovery",
       "licence": "proprietary service",
       "name": "Azure Site Recovery",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/site-recovery/"
     },
@@ -346,6 +397,7 @@
       "category": "kubernetes-distribution",
       "licence": "GPL-3.0 and Apache-2.0 components; commercial support",
       "name": "Canonical Kubernetes",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://ubuntu.com/kubernetes"
     },
@@ -353,6 +405,7 @@
       "category": "failure-injection",
       "licence": "Apache-2.0",
       "name": "Chaos Mesh",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://chaos-mesh.org/"
     },
@@ -368,13 +421,15 @@
       "category": "fabric-os",
       "licence": "proprietary",
       "name": "Cisco NX-OS",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.cisco.com/site/us/en/products/networking/cloud-networking-switches/nx-os/index.html"
+      "url": "https://www.cisco.com/c/en/us/support/ios-nx-os-software/nx-os-software/series.html"
     },
     "cloud-carbon-footprint": {
       "category": "open-source-estimators",
       "licence": "Apache-2.0",
       "name": "Cloud Carbon Footprint",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.cloudcarbonfootprint.org/"
     },
@@ -390,6 +445,7 @@
       "category": "diagrams-as-code",
       "licence": "proprietary service",
       "name": "Cloudcraft",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudcraft.co/"
     },
@@ -412,6 +468,7 @@
       "category": "edge-compute",
       "licence": "proprietary service",
       "name": "Cloudflare Workers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://developers.cloudflare.com/workers/"
     },
@@ -443,6 +500,7 @@
       "category": "infrastructure-code",
       "licence": "Apache-2.0",
       "name": "Crossplane",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.crossplane.io/"
     },
@@ -450,6 +508,7 @@
       "category": "diagrams-as-code",
       "licence": "MPL-2.0",
       "name": "D2",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://d2lang.com/"
     },
@@ -457,6 +516,7 @@
       "category": "observability",
       "licence": "proprietary service",
       "name": "Datadog",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.datadoghq.com/"
     },
@@ -471,6 +531,7 @@
       "category": "table-format",
       "licence": "Apache-2.0",
       "name": "Delta Lake",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://delta.io/"
     },
@@ -485,6 +546,7 @@
       "category": "observability",
       "licence": "proprietary service",
       "name": "Dynatrace",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.dynatrace.com/"
     },
@@ -528,6 +590,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Flux",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://fluxcd.io/"
     },
@@ -729,6 +792,7 @@
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "K3s",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://k3s.io/"
     },
@@ -857,6 +921,7 @@
       "category": "diagrams-as-code",
       "licence": "MIT",
       "name": "Mermaid",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/mermaid-js/mermaid"
     },
@@ -999,6 +1064,7 @@
       "category": "telemetry",
       "licence": "Apache-2.0",
       "name": "OpenTelemetry Collector",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opentelemetry.io/docs/collector/"
     },
@@ -1006,6 +1072,7 @@
       "category": "infrastructure-code",
       "licence": "MPL-2.0",
       "name": "OpenTofu",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opentofu.org/"
     },
@@ -1055,6 +1122,7 @@
       "category": "telemetry",
       "licence": "Apache-2.0",
       "name": "Prometheus",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://prometheus.io/"
     },
@@ -1062,6 +1130,7 @@
       "category": "infrastructure-code",
       "licence": "Apache-2.0; cloud service is commercial",
       "name": "Pulumi",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.pulumi.com/"
     },
@@ -1069,6 +1138,7 @@
       "category": "kubernetes-fleet",
       "licence": "Apache-2.0; commercial support",
       "name": "Rancher",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.rancher.com/"
     },
@@ -1083,6 +1153,7 @@
       "category": "kubernetes-distribution",
       "licence": "commercial subscription",
       "name": "Red Hat OpenShift",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.redhat.com/technologies/cloud-computing/openshift"
     },
@@ -1093,6 +1164,7 @@
       "category": "kubernetes-distribution",
       "licence": "Apache-2.0",
       "name": "RKE2",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.rke2.io/"
     },
@@ -1131,6 +1203,7 @@
       "category": "diagrams-as-code",
       "licence": "Apache-2.0 tooling; hosted service is commercial",
       "name": "Structurizr",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://structurizr.com/"
     },
@@ -1138,6 +1211,7 @@
       "category": "infrastructure-code",
       "licence": "BUSL-1.1; cloud service is commercial",
       "name": "Terraform",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://developer.hashicorp.com/terraform"
     },
@@ -1230,6 +1304,7 @@
       "citation": "Amazon Web Services. *AWS Well-Architected Framework*. Consulted December 2026.",
       "kind": "framework",
       "label": "AWS Well-Architected Framework",
+      "reviewed": "2026-12-26",
       "title": "AWS Well-Architected Framework",
       "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
       "year": 2026
@@ -1238,6 +1313,7 @@
       "citation": "Microsoft. *Azure Well-Architected Framework*. Microsoft Learn, consulted December 2026.",
       "kind": "framework",
       "label": "Azure Well-Architected Framework",
+      "reviewed": "2027-01-01",
       "title": "Azure Well-Architected Framework",
       "url": "https://learn.microsoft.com/azure/well-architected/",
       "year": 2026
@@ -1301,6 +1377,7 @@
       "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
       "kind": "framework",
       "label": "FinOps Framework",
+      "reviewed": "2027-01-01",
       "title": "FinOps Framework",
       "url": "https://www.finops.org/framework/",
       "year": 2026
@@ -1309,6 +1386,7 @@
       "citation": "FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.",
       "kind": "standard",
       "label": "FOCUS",
+      "reviewed": "2027-01-01",
       "title": "FinOps Open Cost and Usage Specification (FOCUS)",
       "url": "https://focus.finops.org/",
       "year": 2026
@@ -1326,6 +1404,7 @@
       ],
       "citation": "World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.",
       "kind": "standard",
+      "reviewed": "2027-01-01",
       "title": "The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard",
       "url": "https://ghgprotocol.org/corporate-standard",
       "year": 2004
@@ -1378,6 +1457,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
@@ -1398,6 +1478,7 @@
       "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
       "kind": "standard",
       "label": "ISO/IEC 25010:2023",
+      "reviewed": "2027-01-01",
       "title": "Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model",
       "url": "https://www.iso.org/standard/78176.html",
       "year": 2023
@@ -1409,6 +1490,7 @@
       "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 42010",
+      "reviewed": "2027-01-01",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
       "year": 2022
@@ -1500,6 +1582,7 @@
       "citation": "OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.",
       "kind": "standard",
       "label": "OpenTelemetry Authors",
+      "reviewed": "2027-01-01",
       "title": "OpenTelemetry Specification",
       "url": "https://opentelemetry.io/docs/specs/otel/"
     },
@@ -1579,6 +1662,7 @@
       "citation": "Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.",
       "kind": "standard",
       "label": "RFC 9110",
+      "reviewed": "2026-12-31",
       "title": "RFC 9110: HTTP Semantics",
       "url": "https://www.rfc-editor.org/rfc/rfc9110",
       "year": 2022
@@ -1587,6 +1671,7 @@
       "citation": "Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9111: HTTP Caching*. IETF, June 2022.",
       "kind": "standard",
       "label": "RFC 9111",
+      "reviewed": "2027-01-01",
       "title": "RFC 9111: HTTP Caching",
       "url": "https://www.rfc-editor.org/rfc/rfc9111",
       "year": 2022
@@ -1787,6 +1872,7 @@
         "SA": "Generating diagrams from text or from a model instead of drawing them by hand."
       },
       "definition": "Diagrams described in text files that tools render, kept in version control.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:22.2.1",
       "term": "Diagrams as code"
     },
@@ -1839,6 +1925,7 @@
       "not_confused_with": [
         "service-level"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:CNA:15.5.5",
       "term": "Error budget"
     },
@@ -1851,6 +1938,7 @@
         "EA": "A tested plan for moving a service away from a provider within an acceptable time and cost."
       },
       "definition": "A description of how a use can leave its provider, in an orderly way or in an emergency.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:18.4.4",
       "term": "Exit plan"
     },
@@ -2010,6 +2098,7 @@
       "not_confused_with": [
         "tail-latency"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.3.2",
       "term": "Latency budget"
     },
@@ -2036,6 +2125,7 @@
         "SA": "A component that distributes traffic among healthy instances, at the connection or the request level."
       },
       "definition": "A component that receives traffic on one address and distributes it across several backend instances.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:12.1.1",
       "term": "Load balancer"
     },
@@ -2098,6 +2188,7 @@
         "SW": "Restricting the number of requests a caller may make in a period."
       },
       "definition": "The restriction of the number of requests a client, consumer or source can make in a period.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:12.5.1",
       "term": "Rate limiting"
     },
@@ -2194,6 +2285,7 @@
         "SW": "A documented procedure for diagnosing and responding to a specific alert or operational situation."
       },
       "definition": "A documented procedure for an operational task or failure, with steps, decisions and commands.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:22.4.1",
       "term": "Runbook"
     },
@@ -2243,6 +2335,7 @@
         "EA": "A Green Software Foundation specification that expresses software emissions as a rate per functional unit."
       },
       "definition": "The emissions of software expressed per unit of work, such as per order or per request (SCI).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:23.3.2",
       "term": "Software carbon intensity"
     },
@@ -2317,6 +2410,7 @@
         "SA": "Cloud providers publish well-architected frameworks that structure workload reviews around pillars such as security, reliability, performance, cost, operations and sustainability."
       },
       "definition": "A provider's structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:4.2.1",
       "term": "Well-architected framework"
     },

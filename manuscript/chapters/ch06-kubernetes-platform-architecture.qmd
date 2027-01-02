@@ -408,7 +408,7 @@ in components, support and price.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Managed services | [Amazon EKS]{product=amazon-eks}, [Azure Kubernetes Service]{product=azure-kubernetes-service}, [Google Kubernetes Engine]{product=google-kubernetes-engine}, [Oracle Kubernetes Engine]{product=oracle-kubernetes-engine} | Node management options, integrations and version policies differ |
+| Managed services | [Amazon EKS]{product=amazon-eks}, [Azure Kubernetes Service]{product=azure-kubernetes-service}, [Google Kubernetes Engine]{product=google-kubernetes-engine}, [OCI Kubernetes Engine]{product=oracle-kubernetes-engine} | Node management options, integrations and version policies differ |
 | Distributions | [Canonical Kubernetes]{product=canonical-kubernetes}, [Red Hat OpenShift]{product=red-hat-openshift}, [RKE2]{product=rke2} | Components, tools, support model and licence differ |
 | Lightweight distributions | [K3s]{product=k3s}, [k0s]{product=k0s}, [MicroK8s]{product=microk8s} | Footprint, high-availability options and support differ |
 

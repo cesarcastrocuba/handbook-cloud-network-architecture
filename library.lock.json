@@ -1,5 +1,5 @@
 {
-  "commit": "2f8d1eead14753a9f21699ff7d33d578fd51c0d3",
+  "commit": "fa5b44b0ba79c270c56fb0497ffdea3d65b3914e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -922,6 +922,7 @@
       "category": "service-mesh",
       "licence": "Apache-2.0; stable releases from Buoyant are commercial",
       "name": "Linkerd",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://linkerd.io/"
     },
@@ -1015,6 +1016,7 @@
       "category": "agent-sandbox",
       "licence": "proprietary service",
       "name": "Modal Sandboxes",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
     },
@@ -1022,6 +1024,7 @@
       "category": "open-source-asset-and-infrastructure-records",
       "licence": "Apache-2.0",
       "name": "NetBox",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/netbox-community/netbox"
     },
@@ -1040,13 +1043,15 @@
       "category": "gateway-api",
       "licence": "Apache-2.0",
       "name": "NGINX Gateway Fabric",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://docs.nginx.com/nginx-gateway-fabric/"
+      "url": "https://docs.f5.com/nginx-gateway-fabric/2/"
     },
     "nokia-eda": {
       "category": "fabric-manager",
       "licence": "proprietary",
       "name": "Nokia Event-Driven Automation",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nokia.com/data-center-networks/data-center-fabric/event-driven-automation/"
     },
@@ -1054,6 +1059,7 @@
       "category": "fabric-os",
       "licence": "proprietary",
       "name": "Nokia SR Linux",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nokia.com/ip-networks/service-router-linux-NOS/"
     },
@@ -1061,6 +1067,7 @@
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary hardware",
       "name": "NVIDIA data centre GPUs",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nvidia.com/en-us/data-center/"
     },
@@ -1068,6 +1075,7 @@
       "category": "edge-inference",
       "licence": "proprietary SDK; open-source parts Apache-2.0",
       "name": "NVIDIA TensorRT",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://developer.nvidia.com/tensorrt"
     },
@@ -1075,6 +1083,7 @@
       "category": "edge-inference",
       "licence": "MIT",
       "name": "ONNX Runtime",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://onnxruntime.ai/"
     },
@@ -1082,6 +1091,7 @@
       "category": "kubernetes-fleet",
       "licence": "Apache-2.0",
       "name": "Open Cluster Management",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://open-cluster-management.io/"
     },
@@ -1097,7 +1107,7 @@
       "category": "cost-management",
       "licence": "Apache-2.0",
       "name": "OpenCost",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://opencost.io/"
     },
@@ -1105,6 +1115,7 @@
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
       "name": "OpenEBS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://openebs.io/"
     },
@@ -1128,13 +1139,18 @@
       "category": "edge-inference",
       "licence": "Apache-2.0",
       "name": "OpenVINO",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.openvino.ai/"
     },
     "oracle-kubernetes-engine": {
+      "aliases": [
+        "Oracle Kubernetes Engine"
+      ],
       "category": "managed-kubernetes",
       "licence": "proprietary service",
-      "name": "Oracle Kubernetes Engine",
+      "name": "OCI Kubernetes Engine",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine/"
     },
@@ -1142,6 +1158,7 @@
       "category": "database-operator",
       "licence": "Apache-2.0",
       "name": "Percona Operators",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.percona.com/software/percona-operators"
     },
@@ -1149,6 +1166,7 @@
       "category": "diagrams-as-code",
       "licence": "GPL-3.0 (other licences available)",
       "name": "PlantUML",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://plantuml.com/"
     },
@@ -1156,6 +1174,7 @@
       "category": "kubernetes-storage",
       "licence": "commercial",
       "name": "Portworx",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://portworx.com/"
     },
@@ -1163,6 +1182,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Prisma SASE",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/sase"
     },
@@ -1194,6 +1214,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Fleet",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://fleet.rancher.io/"
     },
@@ -1220,6 +1241,7 @@
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
       "name": "Rook",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://rook.io/"
     },
@@ -1227,6 +1249,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "SGLang",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.sglang.ai/"
     },
@@ -1241,6 +1264,7 @@
       "category": "webassembly",
       "licence": "Apache-2.0",
       "name": "Spin",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://spinframework.dev/"
     },
@@ -1267,6 +1291,7 @@
       "category": "diagrams-as-code",
       "licence": "AGPL-3.0",
       "name": "TerraVision",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/patrickchugh/terravision"
     },
@@ -1274,6 +1299,7 @@
       "category": "gateway-api",
       "licence": "MIT",
       "name": "Traefik Proxy",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://doc.traefik.io/traefik/"
     },
@@ -1291,7 +1317,7 @@
       "category": "kubernetes-backup",
       "licence": "Apache-2.0",
       "name": "Velero",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://velero.io/"
     },
@@ -1299,7 +1325,7 @@
       "category": "database-operator",
       "licence": "Apache-2.0",
       "name": "Vitess",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://vitess.io/"
     },
@@ -1307,6 +1333,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "vLLM",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.vllm.ai/"
     },

@@ -295,7 +295,7 @@ it came from using the largest model for simple classification. Model size guida
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Provider carbon reports | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Azure carbon optimization]{product=azure-carbon-optimization}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint} | Scope coverage, granularity and methods differ |
+| Provider carbon reports | [AWS Sustainability Console]{product=aws-customer-carbon-footprint-tool}, [Azure carbon optimization]{product=azure-carbon-optimization}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint} | Scope coverage, granularity and methods differ |
 | Open measurement tools | [Cloud Carbon Footprint]{product=cloud-carbon-footprint}, [Kepler]{product=kepler} | Estimation method, level (account or pod) and maintenance differ |
 
 : Market examples of carbon reporting and measurement tools (December 2026)

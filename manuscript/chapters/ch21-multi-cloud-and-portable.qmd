@@ -6,7 +6,7 @@ profile: standard
 # 21. Multi-Cloud and Portable Solutions {#sec-portable-solutions}
 
 The enterprise strategy decides whether to use more than one provider and how much portability to
-buy. The *Enterprise Cloud Strategy Handbook*, Chapter 18 (Concentration, Exit and Provider Risk),
+buy. The *Enterprise Cloud Strategy Handbook*, {ECS:18} (Concentration, Exit and Provider Risk),
 covers that strategy. Solution designs then decide what that means in practice: which layers are
 portable, which are not and what portability costs. This chapter describes reasons for more than one
 provider and abstraction layers. It covers Kubernetes as a portability layer, data gravity and
@@ -32,7 +32,7 @@ the evidence.
 ## 21.1 Reasons for More Than One Provider {#sec-reasons-for-multi-cloud}
 
 Enterprises use several providers for different reasons. This section describes them and what each
-requires of solutions. Figure 21.1 lists the reasons for a second provider and what each asks of solutions.
+requires of solutions. In Figure 21.1, note the retailer's choice: one primary provider, with a European provider for recovery and analytics.
 
 ![Figure 21.1 — Reasons for more than one provider and what each asks of solutions](../../assets/diagrams/rendered/ch21-reasons.png){#fig-21-1 width="100%"}
 
@@ -73,7 +73,7 @@ or contractual requirements on jurisdiction and control.
 
 **What it includes.** Providers operated under a specific jurisdiction. Sovereign offerings of large
 providers. Data residency and key control requirements. Workloads classified by sensitivity (the
-*Enterprise Cloud Strategy Handbook*, Chapter 17 (Sovereignty, Regulation and Data Residency)).
+*Enterprise Cloud Strategy Handbook*, {ECS:17} (Sovereignty, Regulation and Data Residency)).
 
 **Why it is needed.** Sovereignty requirements apply to some workloads, not all. Solutions with
 mixed sensitivity may split across providers.
@@ -103,7 +103,7 @@ choices or teams acting alone.
 Consolidation plans where no reason exists. Governance through the same landing zone principles.
 
 **Why it is needed.** The retailer's online division kept its analytics with a second provider until
-its contract ended in year 2. The *Enterprise Cloud Strategy Handbook*, Chapter 3 (Sourcing Models
+its contract ended in year 2. The *Enterprise Cloud Strategy Handbook*, {ECS:3} (Sourcing Models
 and Provider Selection), tells the story. History is a reason to decide, not a reason to keep.
 
 **Example.** The retailer used a primary provider with exit plans for important services. A European
@@ -128,7 +128,7 @@ Decide where a solution runs when the enterprise has a primary and a second prov
 ## 21.2 Abstraction Layers {#sec-abstraction-layers}
 
 Abstraction layers hide provider differences behind common interfaces. This section describes where
-they help and where they hurt. Figure 21.2 separates what the retailer keeps portable by decision from the provider services it accepts.
+they help and where they hurt. In Figure 21.2, note the three things portable by decision: the order database engine, containers and the archive format.
 
 ![Figure 21.2 — What the retailer keeps portable by decision, what provider services it accepts, and the per-provider code modules beneath both](../../assets/diagrams/rendered/ch21-layers.png){#fig-21-2 width="100%"}
 
@@ -234,7 +234,7 @@ Decide how a tier 1 solution's database is made portable.
 ## 21.3 Kubernetes as a Portability Layer {#sec-kubernetes-portability}
 
 Kubernetes is the most common portability layer for compute. This section describes what it makes
-portable and what it does not. Figure 21.3 separates what Kubernetes makes portable from what stays provider-specific.
+portable and what it does not. In Figure 21.3, compare the columns: manifests and policies move, storage, balancers and identity do not.
 
 ![Figure 21.3 — What Kubernetes makes portable and what stays provider-specific](../../assets/diagrams/rendered/ch21-k8sport.png){#fig-21-3 width="100%"}
 
@@ -325,7 +325,7 @@ Decide how much of a solution's Kubernetes configuration is provider-neutral.
 
 ## 21.4 Data Gravity and Portability {#sec-data-gravity-portability}
 
-Data is heavy. This section describes how data shapes multi-cloud designs. Figure 21.4 moves work to the data and results rather than raw data.
+Data is heavy. This section describes how data shapes multi-cloud designs. In Figure 21.4, note that the work runs next to the order archive and only results or exports move.
 
 ![Figure 21.4 — Data gravity: move work to data, move results rather than raw data](../../assets/diagrams/rendered/ch21-gravity.png){#fig-21-4 width="100%"}
 
@@ -378,7 +378,7 @@ provider in the time the exit plan requires.
 the exported data. Times measured against the plan. Contracts on export assistance.
 
 **Why it is needed.** The retailer's first yearly restore test at a European provider took 31 hours
-against a 24-hour target. The *Enterprise Cloud Strategy Handbook*, Chapter 18 (Concentration, Exit
+against a 24-hour target. The *Enterprise Cloud Strategy Handbook*, {ECS:18} (Concentration, Exit
 and Provider Risk), describes the test. Evidence shows the gap.
 
 ### 21.4.5 Residency across Providers
@@ -414,7 +414,7 @@ Decide how a workload in a second provider gets its data.
 
 ## 21.5 The Cost of Portability {#sec-cost-of-portability}
 
-Portability has a price. This section describes how to account for it. Figure 21.5 weighs the cost of portability against the risk it reduces.
+Portability has a price. This section describes how to account for it. In Figure 21.5, note that the decision is made per service, for the critical paths of six important business services.
 
 ![Figure 21.5 — The cost of portability against the risk it reduces](../../assets/diagrams/rendered/ch21-portcost.png){#fig-21-5 width="100%"}
 
@@ -508,7 +508,7 @@ ran on the data platform in the primary cloud, read the order archive and produc
 store and product. The European provider already held the daily exports for the exit plan.
 
 **Approach.** The architect planned to run the forecasting job weekly on the European provider for a
-quarter.
+quarter. Table 21.2 shows the forecasting job's design on the second provider layer by layer.
 
 | Layer | Design on the second provider |
 | :--- | :--- |
@@ -521,12 +521,12 @@ quarter.
 : The forecasting job's design on the second provider
 
 **Decisions.** The job's containers and manifests stayed the same. Storage and identity integrations
-came from provider modules. Figure 21.6 shows analytics in a second cloud and the raw data transfer that was fixed.
+came from provider modules. In Figure 21.6, follow the dashed arrows: the first run read 6 TB and took 14 hours; moving about 200 GB of features a week cut it to four and a half.
 
 ![Figure 21.6 — Analytics in a second cloud. Dashed arrows: the raw data transfer and its fix](../../assets/diagrams/rendered/ch21-secondcloud.png){#fig-21-6 width="100%"}
 
 **Failure scenario.** The first weekly forecast run took 14 hours instead of four. It was the
-forecast, not the retraining (the *Enterprise Cloud Strategy Handbook*, Chapter 22 (AI and
+forecast, not the retraining (the *Enterprise Cloud Strategy Handbook*, {ECS:22} (AI and
 Accelerated Infrastructure Strategy)). The job also read six terabytes
 of clickstream events, which were not in the exports, directly from the primary provider's storage.
 Transfer charges for that one run were larger than the job's monthly compute cost.

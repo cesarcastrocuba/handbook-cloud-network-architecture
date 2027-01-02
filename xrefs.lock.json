@@ -1,84 +1,102 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.10.2",
+      "edition": "1.11.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.10.2/book-source.zip",
-      "source_sha256": "ee82006d20b327f5f92f03cdbad58afe7ae5931bedea5e2804acfb700dfb5dc0",
-      "tag": "v1.10.2",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.11.0/book-source.zip",
+      "source_sha256": "269e6a5119714ce13d5108c6023ded64b8cbd5b1874b56c329fb5e67d1bc94bd",
+      "tag": "v1.11.0",
       "title": "AI Software Engineering Handbook"
     },
     "AIG": {
-      "edition": "1.8.3",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
       "slug": "enterprise-ai-governance-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.8.3/book-source.zip",
-      "source_sha256": "925fe6eedd72e3daf9de1944961b0e51706180f0dfaaea5b1d8bdbce3fa5bca4",
-      "tag": "v1.8.3",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "b45ee8bb1bc9134df968365c98d7e216b6f42123286b56e80adc1ca6e955c9aa",
+      "tag": "v1.9.0",
       "title": "Enterprise AI Governance Handbook"
     },
     "AIS": {
-      "edition": "1.9.2",
+      "edition": "1.10.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.9.2/book-source.zip",
-      "source_sha256": "d0cd4809b0a542e2e92c5ed98ab3bf8ad7d8f180dd5e2c112e20e0477a810fb2",
-      "tag": "v1.9.2",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.10.0/book-source.zip",
+      "source_sha256": "d10cfad4a53fafdb9e5c17d8279b39478f9e257e2d1917a15743827e2b8282ac",
+      "tag": "v1.10.0",
       "title": "AI Systems Architecture Handbook"
     },
     "DA": {
-      "edition": "1.1.2",
+      "edition": "1.2.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
       "slug": "data-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.1.2/book-source.zip",
-      "source_sha256": "911ea3eec38a06175990e97bf64ead168df5a987af17fbc7146824e97e170e38",
-      "tag": "v1.1.2",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.2.0/book-source.zip",
+      "source_sha256": "403869a9d9b83655d291f893f7c61f0ec6dfd8382b45a95ea61c49e09acc8530",
+      "tag": "v1.2.0",
       "title": "Data Architecture Handbook"
     },
     "DIR": {
-      "edition": "1.14.2",
+      "edition": "1.15.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.14.2/book-source.zip",
-      "source_sha256": "ee95ffa363fec3097da8d0ed88129feb425b96834a31f60de3fba68356e411e4",
-      "tag": "v1.14.2",
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.15.0/book-source.zip",
+      "source_sha256": "73fffd5de5c8994be836d7944474423b34121a5cc21bbaf227909ca32e8e7f93",
+      "tag": "v1.15.0",
       "title": "Detection and Incident Response Handbook"
     },
     "EA": {
-      "edition": "1.11.1",
+      "edition": "1.12.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.11.1/book-source.zip",
-      "source_sha256": "56c64f6639afc90f644755accd643f0860806d08531f730d9f11b9b39d2247ea",
-      "tag": "v1.11.1",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.12.0/book-source.zip",
+      "source_sha256": "b75375fbf8fc8bc95f70645b1e8e0de0cf3ff6f96e9ee5085b5d4988302fc0b5",
+      "tag": "v1.12.0",
       "title": "Enterprise Architecture Handbook"
     },
+    "ECS": {
+      "edition": "1.1.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/",
+      "slug": "enterprise-cloud-strategy-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.1.0/book-source.zip",
+      "source_sha256": "f1b4481240f2f7a1d0a41976c9ea29535c1250630635847934914e9ee54ecd25",
+      "tag": "v1.1.0",
+      "title": "Enterprise Cloud Strategy Handbook"
+    },
+    "INE": {
+      "edition": "1.1.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/",
+      "slug": "infrastructure-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/releases/download/v1.1.0/book-source.zip",
+      "source_sha256": "5ef79590950bf2e1990a91bdab07d33f88b7b14bd671e59eefa68d6c53fcc9fb",
+      "tag": "v1.1.0",
+      "title": "Infrastructure Engineering Handbook"
+    },
     "SA": {
-      "edition": "6.14.2",
+      "edition": "6.15.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.14.2/book-source.zip",
-      "source_sha256": "0f683dd445e2c87756bf5fc7a6aa4a0df2e94a361d83ebf73677be306556c745",
-      "tag": "v6.14.2",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.15.0/book-source.zip",
+      "source_sha256": "f0f0886bb0edb151a55190407f8980415a56b070b36221433093d6b01c6aa32f",
+      "tag": "v6.15.0",
       "title": "Solutions Architecture Handbook"
     },
     "SEC": {
-      "edition": "1.15.0",
+      "edition": "1.16.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.15.0/book-source.zip",
-      "source_sha256": "1b99609f34b4a15e478668a25276ca22da2b93aea24dde1c5f9b56c0f9f5b7e5",
-      "tag": "v1.15.0",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.16.1/book-source.zip",
+      "source_sha256": "9ffecc314d8cc39748cf794fe084adc9251efd867158bfea6de9e44f7d81cd61",
+      "tag": "v1.16.1",
       "title": "Security Architecture Handbook"
     },
     "SW": {
-      "edition": "1.11.2",
+      "edition": "1.12.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.11.2/book-source.zip",
-      "source_sha256": "6e5b87ee3afc7ed128ec8c6c2493ba12da17c88b6fab020b7bdb2a38ed925784",
-      "tag": "v1.11.2",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.12.0/book-source.zip",
+      "source_sha256": "ac57058cdd189657b035cba53e6ca8adcb5f1757584c668dee7c178bf9f4b3e0",
+      "tag": "v1.12.0",
       "title": "Software Architecture Handbook"
     }
   },
@@ -173,8 +191,8 @@
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture/releases/latest/download/cases-index.json",
-      "index_sha256": "33a3c34d1b3bae20975acbdad990b7ff58830fa68ebe696f5d819b3479c868c3",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture/releases/download/v1.0.4/",
+      "index_sha256": "757e675383094e52b4aa6a42ee5540f252843752b6f07731ba7957b8c51c12d1",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture/releases/download/v1.1.0/",
       "repository": "https://github.com/cesarcastrocuba/docforge-cloud-network-architecture",
       "site": "https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/",
       "title": "Cloud and network architecture cases"
@@ -246,6 +264,116 @@
       "number": "14",
       "title": "14. Cloud and Platform Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch14-cloud-and-platform-strategy.html#sec-cloud-platform-strategy"
+    },
+    "ECS:11": {
+      "number": "11",
+      "title": "11. Wide-Area Networking",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch11-wide-area-networking.html#sec-wide-area-networking"
+    },
+    "ECS:12": {
+      "number": "12",
+      "title": "12. Connecting Sites and Clouds",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch12-connecting-sites-and-clouds.html#sec-connecting-sites-clouds"
+    },
+    "ECS:13": {
+      "number": "13",
+      "title": "13. Addressing, Naming and Network Standards",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch13-addressing-naming-and-network-standards.html#sec-addressing-naming-standards"
+    },
+    "ECS:16": {
+      "number": "16",
+      "title": "16. Landing Zones, Identity and Guardrails",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.html#sec-landing-zones-identity-guardrails"
+    },
+    "ECS:17": {
+      "number": "17",
+      "title": "17. Sovereignty, Regulation and Data Residency",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.html#sec-sovereignty-regulation-residency"
+    },
+    "ECS:18": {
+      "number": "18",
+      "title": "18. Concentration, Exit and Provider Risk",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch18-concentration-exit-and-provider-risk.html#sec-concentration-exit-provider-risk"
+    },
+    "ECS:19": {
+      "number": "19",
+      "title": "19. Infrastructure Resilience Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch19-infrastructure-resilience-strategy.html#sec-infrastructure-resilience-strategy"
+    },
+    "ECS:20": {
+      "number": "20",
+      "title": "20. Infrastructure Standards and Lifecycle",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch20-infrastructure-standards-and-lifecycle.html#sec-infrastructure-standards-lifecycle"
+    },
+    "ECS:21": {
+      "number": "21",
+      "title": "21. Sustainable Infrastructure",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch21-sustainable-infrastructure.html#sec-sustainable-infrastructure"
+    },
+    "ECS:22": {
+      "number": "22",
+      "title": "22. AI and Accelerated Infrastructure Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch22-ai-and-accelerated-infrastructure-strategy.html#sec-ai-accelerated-infrastructure"
+    },
+    "ECS:3": {
+      "number": "3",
+      "title": "3. Sourcing Models and Provider Selection",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch03-sourcing-models-and-provider-selection.html#sec-sourcing-provider-selection"
+    },
+    "ECS:4": {
+      "number": "4",
+      "title": "4. Business Cases, Contracts and Licensing",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch04-business-cases-contracts-and-licensing.html#sec-business-cases-contracts-licensing"
+    },
+    "ECS:5": {
+      "number": "5",
+      "title": "5. Workload Placement Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch05-workload-placement-strategy.html#sec-workload-placement"
+    },
+    "ECS:9": {
+      "number": "9",
+      "title": "9. Migration and Modernization Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/manuscript/chapters/ch09-migration-and-modernization-portfolio.html#sec-migration-modernization-portfolio"
+    },
+    "INE:13": {
+      "number": "13",
+      "title": "13. Extending and Operating Clusters",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch13-extending-and-operating-clusters.html#sec-extending-clusters"
+    },
+    "INE:16": {
+      "number": "16",
+      "title": "16. Networks as Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch16-networks-as-code.html#sec-networks-as-code"
+    },
+    "INE:17": {
+      "number": "17",
+      "title": "17. DNS, Proxies, VPNs and Certificates in Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch17-dns-proxies-vpns-and-certificates.html#sec-dns-proxies-vpns-certs"
+    },
+    "INE:18": {
+      "number": "18",
+      "title": "18. Network Monitoring and Troubleshooting",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.html#sec-network-troubleshooting"
+    },
+    "INE:21": {
+      "number": "21",
+      "title": "21. Infrastructure for Self-Hosted Models and Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.html#sec-self-hosted-ai-infrastructure"
+    },
+    "INE:6": {
+      "number": "6",
+      "title": "6. Modules, Environments and Repositories",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch06-modules-environments-and-repositories.html#sec-modules-environments"
+    },
+    "INE:8": {
+      "number": "8",
+      "title": "8. Testing Infrastructure Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch08-testing-infrastructure-code.html#sec-testing-iac"
+    },
+    "INE:9": {
+      "number": "9",
+      "title": "9. GitOps for Infrastructure",
+      "url": "https://cesarcastrocuba.github.io/handbook-infrastructure-engineering/manuscript/chapters/ch09-gitops-for-infrastructure.html#sec-gitops"
     },
     "SA:1": {
       "number": "1",

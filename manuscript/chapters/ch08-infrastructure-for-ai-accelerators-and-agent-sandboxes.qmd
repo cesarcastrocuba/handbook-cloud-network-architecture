@@ -32,7 +32,7 @@ models and shared platforms where they suffice.
 ## 8.1 Accelerators and Instance Families {#sec-accelerators}
 
 Accelerators run the matrix arithmetic of AI far faster than general processors. This section
-describes their kinds and how to obtain them in the cloud. Figure 8.1 shows the kinds of accelerator, instance families and ways to obtain capacity.
+describes their kinds and how to obtain them in the cloud. In Figure 8.1, note that the same instance families are bought three ways: on demand, reserved blocks or spot.
 
 ![Figure 8.1 — Accelerators in the cloud: kinds, instance families and ways to obtain capacity](../../assets/diagrams/rendered/ch08-accel.png){#fig-8-1 width="100%"}
 
@@ -115,8 +115,7 @@ service runs the model. Start by asking whether the enterprise must run the mode
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
 
-**Example.** The retailer bought no accelerators (the *Enterprise Cloud Strategy Handbook*, Chapter
-22 (AI and Accelerated Infrastructure Strategy)). Its demand forecasting retrained weekly on 8
+**Example.** The retailer bought no accelerators (the *Enterprise Cloud Strategy Handbook*, {ECS:22} (AI and Accelerated Infrastructure Strategy)). Its demand forecasting retrained weekly on 8
 accelerators for about 6 hours, on spot capacity with checkpoints.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -138,7 +137,7 @@ Decide how to secure accelerator capacity for a seasonal peak.
 ## 8.2 Serving Models: Placement and Scaling {#sec-serving-models}
 
 Serving runs a model so that applications can call it. This section describes whether to buy or
-build serving, where to place it and how it scales. Figure 8.2 compares managed model services with self-served models behind a gateway.
+build serving, where to place it and how it scales. In Figure 8.2, note the split: provisioned throughput for about 70 % of load, on-demand for peaks.
 
 ![Figure 8.2 — Serving models: managed model services or self-served models behind a gateway](../../assets/diagrams/rendered/ch08-serving.png){#fig-8-2 width="100%"}
 
@@ -166,7 +165,7 @@ control.
 
 **What it includes.** Model servers that batch requests and manage accelerator memory. Deployment on
 a Kubernetes cluster with accelerator node pools or on dedicated instances. Model files from a
-registry. Scaling on queue length or tokens per second. The *Infrastructure Engineering Handbook*
+registry. Scaling on queue length or tokens per second. The *Infrastructure Engineering Handbook*, {INE:21} (Infrastructure for Self-Hosted Models and Agents)
 covers operation.
 
 **Why it is needed.** Self-serving gives control and can cut cost at steady high volume. It needs
@@ -246,7 +245,7 @@ Decide whether to self-serve a model.
 ## 8.3 Agent Runtimes in the Cloud {#sec-agent-runtimes}
 
 Agents plan, call tools and sometimes write code. Their runtime is where they execute and keep
-session state. This section describes the options. Figure 8.3 shows the sessions, tools, identity and state of an agent runtime.
+session state. This section describes the options. In Figure 8.3, note that tools use scoped workload identities and an egress allow list.
 
 ![Figure 8.3 — An agent runtime: sessions, tools, identity and state, in a managed service or on the platform](../../assets/diagrams/rendered/ch08-runtime.png){#fig-8-3 width="100%"}
 
@@ -343,7 +342,7 @@ Decide where the enterprise's agents run.
 ## 8.4 Sandboxes for Agents: Containers, MicroVMs and Managed Services {#sec-agent-sandboxes}
 
 Agents that run code need sandboxes. This section describes the levels of isolation and how to
-choose among them. Figure 8.4 orders the sandbox levels for generated code from weakest to strongest.
+choose among them. In Figure 8.4, note the highlighted level: the analysis agent runs in a sandboxed runtime with no internet and one data product.
 
 ![Figure 8.4 — Sandbox levels for agent-generated code, from weakest to strongest isolation](../../assets/diagrams/rendered/ch08-sandbox.png){#fig-8-4 width="100%"}
 
@@ -449,7 +448,7 @@ Decide the isolation level for an agent that runs generated code.
 ## 8.5 Cost and Capacity of AI Infrastructure {#sec-ai-cost-and-capacity}
 
 AI infrastructure is expensive and its demand is hard to forecast. This section describes how to
-manage its cost and capacity. Figure 8.5 shows model size, routing and capacity plans driving the cost of each use case.
+manage its cost and capacity. In Figure 8.5, note the saving: a smaller model cost about a third less per contact.
 
 ![Figure 8.5 — Cost and capacity of AI: per use case, with model size, routing and capacity plans](../../assets/diagrams/rendered/ch08-aicost.png){#fig-8-5 width="100%"}
 
@@ -526,7 +525,7 @@ quotas uses expensive hardware far better.
 **Example.** In year 3 the retailer moved the assistant's summarization to a smaller model and cut
 its cost per contact by about a third. The AI platform team reviewed capacity quarterly and
 requested quotas six weeks before December. The rule came from the quota event of year 2 (the
-*Enterprise Cloud Strategy Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy)).
+*Enterprise Cloud Strategy Handbook*, {ECS:22} (AI and Accelerated Infrastructure Strategy)).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The peak without a plan. An assistant runs on on-demand capacity only. In the second week of
@@ -552,7 +551,7 @@ opened maintenance tickets. It could run small analysis scripts on store data. A
 threshold needed the manager's approval. The pilot covered 20 stores.
 
 **Approach.** The cloud and network architect designed the runtime with the AI platform team and the
-security architect. They compared a managed agent runtime with the enterprise's AI platform.
+security architect. They compared a managed agent runtime with the enterprise's AI platform. Table 8.4 gives each element of the agent runtime with the reason for its design.
 
 | Element | Design | Reason |
 | :--- | :--- | :--- |
@@ -566,7 +565,7 @@ security architect. They compared a managed agent runtime with the enterprise's 
 
 **Decisions.** The agent ran on the platform rather than a managed runtime, because its tools were
 internal APIs behind private endpoints. Each session received a token exchanged for the manager's
-store only. Figure 8.6 shows the agent's runtime and the shared token found in the pilot.
+store only. In Figure 8.6, follow the dashed arrows: the pilot found a service token valid for all stores, replaced by a per-session token for one store.
 
 ![Figure 8.6 — The store operations agent's runtime. Dashed arrows: the shared token found in the pilot and its fix](../../assets/diagrams/rendered/ch08-agent.png){#fig-8-6 width="100%"}
 

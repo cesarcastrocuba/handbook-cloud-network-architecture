@@ -30,7 +30,7 @@ followed.
 ## 23.1 Modernizing in Place {#sec-modernizing-in-place}
 
 Most solutions improve while they run. This section describes how to modernize without stopping.
-Figure 23.1 shows a running solution modernized in small steps.
+In Figure 23.1, note the pace of the measure step: the cluster is upgraded three times a year.
 
 ![Figure 23.1 — Modernizing in place: small steps on a running solution](../../assets/diagrams/rendered/ch23-modern.png){#fig-23-1 width="100%"}
 
@@ -57,7 +57,7 @@ within supported windows.
 
 **What it includes.** Inventories of versions per solution. Support windows from providers and
 projects. Upgrade calendars. Automated upgrades where safe. Standards that set supported versions
-(the *Enterprise Cloud Strategy Handbook*, Chapter 20 (Infrastructure Standards and Lifecycle)).
+(the *Enterprise Cloud Strategy Handbook*, {ECS:20} (Infrastructure Standards and Lifecycle)).
 
 **Why it is needed.** Managed Kubernetes versions leave support every year or so. A solution that
 upgrades on a calendar never faces an emergency upgrade.
@@ -126,7 +126,7 @@ Decide how a solution keeps its cluster versions current.
 ## 23.2 Retiring Infrastructure {#sec-retiring-infrastructure}
 
 Retirement removes cost, risk and work. This section describes how to retire infrastructure safely.
-Figure 23.2 sets out the stages of retirement, from finding users to removal.
+In Figure 23.2, note that backups are kept after the stop, and records, rules and roles go last.
 
 ![Figure 23.2 — Retirement in stages: find users, tell them, make read-only, stop, remove](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-2 width="100%"}
 
@@ -200,7 +200,7 @@ leave paths open. Clean-up is part of the retirement, not an extra.
 
 **Example.** When the data centre exit finished, the retailer removed about 1,300 servers, storage
 arrays and network devices. About 30 % were resold, 10 % kept as spares and the rest recycled (the
-*Enterprise Cloud Strategy Handbook*, Chapter 21 (Sustainable Infrastructure)).
+*Enterprise Cloud Strategy Handbook*, {ECS:21} (Sustainable Infrastructure)).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The dangling record. A retired service's DNS record still points to a cloud address that was
@@ -221,7 +221,7 @@ Decide how long a retired system's backups are kept after removal.
 ## 23.3 Sustainability in the Design {#sec-sustainability-in-design}
 
 Infrastructure uses energy and materials. This section describes how solution designs reduce their
-footprint. Figure 23.3 shows the sustainability levers in a solution design.
+footprint. In Figure 23.3, note that carbon per order is reported beside cost per order from year 2.
 
 ![Figure 23.3 — Sustainability levers in a solution design](../../assets/diagrams/rendered/ch23-sustain.png){#fig-23-3 width="100%"}
 
@@ -251,7 +251,7 @@ such as one order. Calculation as defined in [ISO/IEC 21031:2024]{source=iso-iec
 targets.
 
 **Why it is needed.** The retailer's target was to halve technology emissions per online order
-within four years. The *Enterprise Cloud Strategy Handbook*, Chapter 21 (Sustainable
+within four years. The *Enterprise Cloud Strategy Handbook*, {ECS:21} (Sustainable
 Infrastructure), sets it. Solutions turned it into their own unit targets.
 
 ### 23.3.3 Using Less
@@ -324,7 +324,7 @@ Decide how a flexible batch workload chooses where to run.
 ## 23.4 Adopting New Services Safely {#sec-adopting-new-services}
 
 Providers release new services constantly. This section describes how solutions adopt them without
-unmanaged risk. Figure 23.4 follows a new service from assessment and trial to standard or stop.
+unmanaged risk. In Figure 23.4, the dashed arrow is the stop path: a trial that fails its exit criteria ends and the reason is recorded.
 
 ![Figure 23.4 — Adopting a new service: assess, trial with exit criteria, standardize or stop](../../assets/diagrams/rendered/ch23-adopt.png){#fig-23-4 width="100%"}
 
@@ -417,7 +417,7 @@ Decide when a new provider service may be used in production.
 ## 23.5 Architecture Reviews over Time {#sec-reviews-over-time}
 
 Solutions need periodic reviews after their first design review. This section describes how to run
-them. Figure 23.5 shows the periodic and triggered reviews and how many of their findings were closed.
+them. In Figure 23.5, note the findings: 41 of 44 high and medium findings closed.
 
 ![Figure 23.5 — Periodic and triggered reviews over a solution's life, and the findings they tracked](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="100%"}
 
@@ -514,7 +514,7 @@ generated invoice documents with a commercial library licensed per server. Two r
 server for carriers, which collected shipping manifests every night. The machines needed monthly
 patching, and the file transfer server had been an exception to the private-by-default design.
 
-**Approach.** The architect planned the retirement in stages.
+**Approach.** The architect planned the retirement in stages. Table 23.2 shows each retired component, its replacement and its stage plan.
 
 | Component | Replacement | Stage plan |
 | :--- | :--- | :--- |
@@ -524,7 +524,7 @@ patching, and the file transfer server had been an exception to the private-by-d
 
 : Stages of retiring the web shop's last virtual machines
 
-**Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one. Figure 23.6 follows the last virtual machines to retirement and the address allow-list problem.
+**Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one. In Figure 23.6, follow the dashed arrows: one carrier's firewall allowed only the old address, and manifests failed for a day.
 
 ![Figure 23.6 — Retiring the last virtual machines. Dashed arrows: the address allow-list problem and its fix](../../assets/diagrams/rendered/ch23-lastvms.png){#fig-23-6 width="100%"}
 

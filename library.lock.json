@@ -1,5 +1,5 @@
 {
-  "commit": "12d9e9b345f440682ff46a3242acf34f072c87ab",
+  "commit": "eb7f3695b3b051d15624dbd2061187a42a351811",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -172,6 +172,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "AWS Database Migration Service",
+      "notes": "DMS Fleet Advisor support ended 20 May 2026; the core service continues.",
       "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/dms/"
@@ -392,6 +393,14 @@
       "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/site-recovery/"
+    },
+    "azure-traffic-manager": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Azure Traffic Manager",
+      "reviewed": "2027-01-02",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/traffic-manager/traffic-manager-overview"
     },
     "calico": {
       "category": "network-plugin",
@@ -1476,8 +1485,9 @@
     "ford-2022-building-evolutionary-architectures": {
       "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Building Evolutionary Architectures",
+      "url": "https://www.oreilly.com/library/view/building-evolutionary-architectures-2nd/9781492097532/",
       "year": 2022
     },
     "ghg-protocol-corporate-standard": {
@@ -1496,6 +1506,7 @@
       "citation": "Google Cloud. *Google Cloud Well-Architected Framework*. Consulted December 2026.",
       "kind": "framework",
       "label": "Google Cloud Well-Architected Framework",
+      "reviewed": "2026-12-31",
       "title": "Google Cloud Well-Architected Framework",
       "url": "https://cloud.google.com/architecture/framework",
       "year": 2026
@@ -1504,6 +1515,7 @@
       "citation": "Gregg, B. *The USE Method*. Consulted December 2026.",
       "kind": "web",
       "label": "Brendan Gregg",
+      "reviewed": "2027-01-02",
       "title": "The USE Method",
       "url": "https://www.brendangregg.com/usemethod.html",
       "year": 2026
@@ -1633,7 +1645,7 @@
       "citation": "Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.",
       "kind": "standard",
       "label": "NIST SP 800-34 Rev. 1",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems",
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
       "year": 2010
@@ -1650,8 +1662,9 @@
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Documenting Architecture Decisions",
+      "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
       "year": 2011
     },
     "nygard-2018-release-it-design": {
@@ -1784,7 +1797,7 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Cloud FinOps",
       "year": 2023
     }

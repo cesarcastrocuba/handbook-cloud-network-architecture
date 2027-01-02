@@ -31,7 +31,7 @@ loss the recovery point allows.
 ## 7.1 Volumes and Persistent Storage {#sec-volumes-and-persistent-storage}
 
 Block volumes give compute instances and containers durable disks. This section describes their
-kinds and how they behave in failures. Figure 7.1 shows zonal and regional volumes, local disks and snapshots.
+kinds and how they behave in failures. In Figure 7.1, note the snapshots: daily, to the backup account, immutable for 35 days.
 
 ![Figure 7.1 — Persistent storage for compute: zonal and regional volumes, local disks and snapshots](../../assets/diagrams/rendered/ch07-volumes.png){#fig-7-1 width="100%"}
 
@@ -136,7 +136,7 @@ Decide where a self-run stateful component keeps its data on Kubernetes.
 ## 7.2 Managed or Self-Run Databases {#sec-managed-or-self-run-databases}
 
 Databases are the most demanding stateful components. This section describes when to use managed
-services and when to run them oneself. Figure 7.2 compares a managed database, an operator on Kubernetes and a self-run database.
+services and when to run them oneself. In Figure 7.2, note that each option has a real workload: the order database managed, the merchandising database self-run for its licence.
 
 ![Figure 7.2 — Running databases: managed service, operator on Kubernetes or self-run on machines](../../assets/diagrams/rendered/ch07-databases.png){#fig-7-2 width="100%"}
 
@@ -241,7 +241,7 @@ Decide how to run a standard relational database for a new solution.
 ## 7.3 File and Object Storage in Solutions {#sec-file-and-object-storage}
 
 Not all state lives in databases. This section describes file and object storage and how solutions
-use them. Figure 7.3 shows shared files, objects, tiers and lifecycle in one solution.
+use them. In Figure 7.3, note the 380 TB image archive in the cool and archive tiers, rarely read.
 
 ![Figure 7.3 — File and object storage in a solution: shared files, objects, tiers and lifecycle](../../assets/diagrams/rendered/ch07-objects.png){#fig-7-3 width="100%"}
 
@@ -315,7 +315,7 @@ synchronization produces conflicts that nobody resolves.
 
 **Example.** The retailer's image archive held about 380 TB of older product and campaign
 photographs, rarely read. In year 2 it moved to object storage at a European provider. The
-*Enterprise Cloud Strategy Handbook*, Chapter 5 (Workload Placement Strategy), explains the move.
+*Enterprise Cloud Strategy Handbook*, {ECS:5} (Workload Placement Strategy), explains the move.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The bucket that was never private. A marketing team creates a bucket for a campaign and makes it
@@ -336,7 +336,7 @@ Decide how to store large media files for a web shop.
 ## 7.4 Placing Data near Compute {#sec-data-near-compute}
 
 Distance between compute and data adds latency and transfer costs. This section describes how to
-place them well. Figure 7.4 places data near compute through zone, region, caches and replicas.
+place them well. In Figure 7.4, note the read replica: it takes about 60 % of reads; the dashed arrow warns of cross-region calls.
 
 ![Figure 7.4 — Placing data near compute: same zone, same region, caches and replicas](../../assets/diagrams/rendered/ch07-near.png){#fig-7-4 width="100%"}
 
@@ -432,7 +432,7 @@ Decide how to serve readers far from the primary database.
 ## 7.5 State during Failover {#sec-state-during-failover}
 
 Failover moves service from a failed copy to a healthy one. State makes this hard. This section
-describes how to keep data correct through failover. Figure 7.5 shows the three conditions for state during failover.
+describes how to keep data correct through failover. In Figure 7.5, the highlighted step is the rule: fence the old primary so there is exactly one writer.
 
 ![Figure 7.5 — State during failover: exactly one writer, known data loss, verified consistency](../../assets/diagrams/rendered/ch07-failover.png){#fig-7-5 width="100%"}
 
@@ -531,12 +531,12 @@ Decide how failover of a regional database is triggered.
 **Context and constraints.** The retailer's pricing and promotions database was one of its two
 largest database clusters. It ran a commercial engine on a two-node cluster in the primary data
 centre, with about 4 TB of data and 340 stored procedures. A one-to-one move to cloud hosts would
-have doubled its licence cost (the *Enterprise Cloud Strategy Handbook*, Chapter 4 (Business Cases,
+have doubled its licence cost (the *Enterprise Cloud Strategy Handbook*, {ECS:4} (Business Cases,
 Contracts and Licensing)). Prices fed every store and the web shop, and stores held 72 hours of
 scheduled prices locally (Chapter 2).
 
 **Approach.** The architect compared three options in wave 3. A two-week proof converted the schema
-and the 40 most used procedures.
+and the 40 most used procedures. Table 7.3 compares the pricing database options by licence cost, effort and main risk.
 
 | Option | Licence cost | Effort | Main risk |
 | :--- | :--- | :--- | :--- |
@@ -549,7 +549,7 @@ and the 40 most used procedures.
 **Decisions.** The team chose the managed open-source engine with a standby in another zone and a
 replica in the second region. Procedures moved into a pricing service where possible; 90 stayed as
 database functions. Data moved with change data capture, and the cut-over happened at night with
-stores working from their local prices. Figure 7.6 follows pricing to a managed engine and the time zone fault found in rehearsal.
+stores working from their local prices. In Figure 7.6, follow the dashed arrows: the rehearsal showed offers starting an hour early in two countries, fixed with time zones.
 
 ![Figure 7.6 — Moving pricing to a managed open-source engine. Dashed arrows: the time zone fault found in rehearsal and its fix](../../assets/diagrams/rendered/ch07-pricing.png){#fig-7-6 width="100%"}
 

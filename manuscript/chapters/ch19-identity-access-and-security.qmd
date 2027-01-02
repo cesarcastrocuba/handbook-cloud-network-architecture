@@ -30,7 +30,7 @@ narrower permissions than people, through designed actions, with approvals for c
 ## 19.1 Identities of People and Workloads {#sec-identities}
 
 Every action in a cloud account is taken by an identity. This section describes the kinds of
-identity a solution design must cover. Figure 19.1 shows people, workloads and agents, each from a trusted source.
+identity a solution design must cover. In Figure 19.1, note that agents get one identity per agent and environment and are never put in human groups.
 
 ![Figure 19.1 — Identities in a solution: people, workloads and agents, each from a trusted source](../../assets/diagrams/rendered/ch19-identities.png){#fig-19-1 width="100%"}
 
@@ -125,7 +125,7 @@ Decide how a cluster workload accesses a managed database.
 
 ## 19.2 Roles and Least Privilege in Solutions {#sec-least-privilege}
 
-Identities need permissions. This section describes how to grant only what is needed. Figure 19.2 shows roles per task, boundaries above them and elevation when needed.
+Identities need permissions. This section describes how to grant only what is needed. In Figure 19.2, note that every production change goes through the pipeline, and break-glass alerts on every use.
 
 ![Figure 19.2 — Least privilege: roles per task, boundaries above, elevation when needed](../../assets/diagrams/rendered/ch19-roles.png){#fig-19-2 width="100%"}
 
@@ -166,7 +166,7 @@ of its own permissions.
 **What it includes.** Organization-level rules, each a [guardrail]{term=guardrail}, that deny
 disabling logs, leaving approved regions or changing the landing zone. Permission boundaries for
 roles created by teams. Deny rules for identity and network administration in solution accounts.
-Guardrails as code (the *Enterprise Cloud Strategy Handbook*, Chapter 16 (Landing Zones, Identity
+Guardrails as code (the *Enterprise Cloud Strategy Handbook*, {ECS:16} (Landing Zones, Identity
 and Guardrails)).
 
 **Why it is needed.** Guardrails are the safety net under least privilege. They cannot be removed by
@@ -222,7 +222,7 @@ Decide how engineers get production write access.
 ## 19.3 Private by Default {#sec-private-by-default}
 
 Exposure is a choice. This section describes how designs keep services private unless they must be
-public. Figure 19.3 shows one designed entry and everything else private.
+public. In Figure 19.3, the dashed arrows show guardrails keeping storage, databases and instances private.
 
 ![Figure 19.3 — Private by default: one designed entry, everything else private](../../assets/diagrams/rendered/ch19-private.png){#fig-19-3 width="100%"}
 
@@ -350,7 +350,7 @@ Decide how an administrative interface is reached.
 ## 19.4 Encryption and Keys in Infrastructure {#sec-encryption-and-keys}
 
 Encryption is standard in the cloud; key management is where designs differ. This section describes
-the choices. Figure 19.4 shows data keys encrypted by master keys held in a key service.
+the choices. In Figure 19.4, note that tier 1 data uses customer-managed keys, replicated to the second EU region.
 
 ![Figure 19.4 — Envelope encryption: data keys encrypted by master keys in a key service](../../assets/diagrams/rendered/ch19-keys.png){#fig-19-4 width="100%"}
 
@@ -453,7 +453,7 @@ Decide who holds the master keys for tier 1 data.
 ## 19.5 Permissions of Agents that Touch Cloud Accounts {#sec-agent-permissions}
 
 AI agents increasingly diagnose and change infrastructure. This section describes how to give them
-permissions safely. Figure 19.5 lets agents read widely, act through designed actions and ask approval for what matters.
+permissions safely. In Figure 19.5, note that the agent acts only through designed actions, restart, scale and roll back.
 
 ![Figure 19.5 — Agent permissions: read widely, act through designed actions, approve what matters](../../assets/diagrams/rendered/ch19-agentperm.png){#fig-19-5 width="100%"}
 
@@ -552,7 +552,7 @@ problems in shared clusters at night. Typical fixes were restarting stuck pods, 
 within limits and rolling back a failed release. Production changes in tier 1 clusters needed a
 human decision.
 
-**Approach.** The architect designed the agent's access in layers.
+**Approach.** The architect designed the agent's access in layers. Table 19.2 shows the agent's access layer by layer, from identity to audit.
 
 | Layer | Design |
 | :--- | :--- |
@@ -566,7 +566,7 @@ human decision.
 : The retailer's layered access design for the agent
 
 **Decisions.** The agent had no direct write permissions in any account. The actions service ran
-with the narrow permissions each action needed. Figure 19.6 shows the platform agents' permissions and the inherited one found in staging.
+with the narrow permissions each action needed. In Figure 19.6, follow the dashed arrows: in staging the agent inherited the engineers' group and deleted a network policy.
 
 ![Figure 19.6 — Least privilege for platform agents. Dashed arrows: the inherited permission found in staging and its fix](../../assets/diagrams/rendered/ch19-agentcase.png){#fig-19-6 width="100%"}
 

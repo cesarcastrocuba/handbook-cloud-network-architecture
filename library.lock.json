@@ -1,5 +1,5 @@
 {
-  "commit": "fa5b44b0ba79c270c56fb0497ffdea3d65b3914e",
+  "commit": "12d9e9b345f440682ff46a3242acf34f072c87ab",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-cdn": {
@@ -554,7 +554,7 @@
       "name": "Docker Sandboxes",
       "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://docs.docker.com/ai/sandboxes/"
+      "url": "https://docs.docker.com/sandboxes/"
     },
     "dynatrace": {
       "category": "observability",
@@ -1002,7 +1002,7 @@
       "name": "Microsoft Foundry Agent Service",
       "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://learn.microsoft.com/azure/ai-foundry/agents/overview"
+      "url": "https://learn.microsoft.com/azure/foundry/agents/overview"
     },
     "microsoft-foundry-models": {
       "category": "model-catalogue",
@@ -1257,6 +1257,7 @@
       "category": "open-source-network-operating-systems",
       "licence": "Apache-2.0",
       "name": "SONiC",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://sonicfoundation.dev/"
     },
@@ -1310,6 +1311,7 @@
       "category": "kubernetes-backup",
       "licence": "proprietary; free edition with limits",
       "name": "Veeam Kasten",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html"
     },
@@ -1374,6 +1376,7 @@
       "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
       "kind": "framework",
       "label": "AWS Well-Architected Generative AI Lens",
+      "reviewed": "2027-01-01",
       "title": "AWS Well-Architected Framework: Generative AI Lens",
       "year": 2025
     },
@@ -1398,11 +1401,13 @@
     "brown-c4-model-visualising": {
       "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "The C4 Model for Visualising Software Architecture"
     },
     "ctad-2023-cncf-platforms-white": {
       "citation": "CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "CNCF Platforms White Paper",
       "year": 2023
     },
@@ -1471,6 +1476,7 @@
     "ford-2022-building-evolutionary-architectures": {
       "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Evolutionary Architectures",
       "year": 2022
     },
@@ -1593,6 +1599,7 @@
     "madr-contributors-markdown-architectural-decision": {
       "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Markdown Architectural Decision Records (MADR)"
     },
     "nist-sp-800-145": {
@@ -1643,12 +1650,14 @@
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Documenting Architecture Decisions",
       "year": 2011
     },
     "nygard-2018-release-it-design": {
       "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Release It! Design and Deploy Production-Ready Software",
       "year": 2018
     },
@@ -1756,6 +1765,7 @@
     "rosenthal-2020-chaos-engineering-system": {
       "citation": "Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Chaos Engineering: System Resiliency in Practice",
       "year": 2020
     },

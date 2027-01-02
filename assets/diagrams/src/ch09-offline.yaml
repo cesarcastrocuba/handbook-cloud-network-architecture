@@ -1,0 +1,8 @@
+type: steps
+title: Disconnected operation
+alt: When the network is lost, listed functions continue within limits of time, value and data age, events queue locally, and after reconnection data is synchronized and reconciled by rules per data type; stores were designed to sell for 2 hours offline, raised to 4 hours in year 3, with prices held for 72 hours.
+items:
+  - {label: Network lost, text: "cached tokens, local checks"}
+  - {label: Functions within limits, text: "sell 2 h, 4 h from year 3; prices 72 h", highlight: true}
+  - {label: Local queues, text: "durable, ordered, idempotent"}
+  - {label: Reconnect, text: "catch up, merge deltas, reconcile"}

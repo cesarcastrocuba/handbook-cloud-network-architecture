@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Spoke A"]; b [label="Spoke B"]; c [label="Spoke C"]; h [class="focal", label="Transit hub:\nroute tables per\nenvironment"]; p [label="Direct peering:\none pair only"]; a -> h; b -> h; c -> h; a -> p [style=dashed]; p -> b [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ p [class="titled", label="Production spokes"];
+ n [class="titled", label="Non-production spokes"];
+ h [class="focal titled", label="Regional transit hub\nthree route tables: production,\nnon-production, shared services"];
+ s [class="titled", label="Shared services"];
+ c [class="titled", label="Colocation"];
+ p -> h; n -> h; h -> s; h -> c;
+ p -> n [style=dashed, label="no route", dir=none, constraint=false];
+ {rank=same; p; n} {rank=same; s; c}
 }

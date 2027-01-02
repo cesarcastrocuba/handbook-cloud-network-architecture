@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Service A,\ncluster 1"]; d1 [label="Cluster DNS:\nservice names"]; m [class="focal", label="Multi-cluster\ndiscovery"]; b [label="Service B,\ncluster 2"]; a -> d1; d1 -> m; m -> b;
+digraph G {
+ rankdir=TB; newrank=true;
+ a [class="titled", label="Order services\nfind each other\nthrough cluster DNS"];
+ m [class="focal titled", label="Shared integration platform\norder events"];
+ b [class="titled", label="Data platform\nanother cluster"];
+ x [class="titled", label="Direct calls\nnot used"];
+ a -> m; m -> b; a -> x [style=dashed]; x -> b [style=dashed];
+ {rank=same; m; x}
 }

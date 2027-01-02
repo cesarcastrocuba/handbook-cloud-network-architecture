@@ -1,0 +1,9 @@
+type: pyramid
+title: Failure domains nested from instance to provider
+alt: Failure domains nest from instance to host, zone, region and provider, with shared software, configuration and people cutting across; the order platform was tier 1, running in three zones with recovery to a second EU region within four hours.
+items:
+  - {label: Instance, text: "replaced automatically"}
+  - {label: Host or rack, text: "spread by placement"}
+  - {label: Zone, text: "three zones", highlight: true}
+  - {label: Region, text: "second EU region within four hours"}
+  - {label: Provider, text: "the widest domain"}

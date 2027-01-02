@@ -30,7 +30,7 @@ owners.
 ## 22.1 Views and Diagrams for Infrastructure {#sec-views-and-diagrams}
 
 Different readers need different pictures. This section describes the views that infrastructure
-architecture needs.
+architecture needs. Figure 22.1 matches each infrastructure view to its readers.
 
 ![Figure 22.1 — Infrastructure views for different readers](../../assets/diagrams/rendered/ch22-views.png){#fig-22-1 width="100%"}
 
@@ -127,8 +127,9 @@ Decide which notation the enterprise uses for infrastructure views.
 ## 22.2 Diagrams Generated from Code and Accounts {#sec-generated-diagrams}
 
 Hand-drawn diagrams drift. This section describes diagrams generated from sources that stay current.
+Figure 22.2 shows sources of truth feeding views of what exists.
 
-![Figure 22.2 — Generated diagrams: sources of truth feed views of what exists](../../assets/diagrams/rendered/ch22-generated.png){#fig-22-2 width="68%"}
+![Figure 22.2 — Generated diagrams: sources of truth feed views of what exists](../../assets/diagrams/rendered/ch22-generated.png){#fig-22-2 width="100%"}
 
 ### 22.2.1 Diagrams as Code
 
@@ -196,14 +197,14 @@ needed.
 **Why it is needed.** A generated diagram of a whole estate has thousands of elements. Views
 filtered for a question are the ones people use.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Diagrams as code | [D2]{product=d2-lang}, [Mermaid]{product=mermaid}, [PlantUML]{product=plantuml}, [Structurizr]{product=structurizr} | Notation, model support and rendering differ |
 | Generators from infrastructure code | [TerraVision]{product=terravision} | Supported code languages, grouping and output formats differ |
 | Generators from accounts | [Cloudcraft]{product=cloudcraft}, [Lucid Cloud Accelerator]{product=lucid-cloud-accelerator} | Supported providers, filters and update frequency differ |
 | Inventories as sources | [AWS Config]{product=aws-config}, [Azure Resource Graph]{product=azure-resource-graph}, [Google Cloud Asset Inventory]{product=google-cloud-asset-inventory}, [NetBox]{product=netbox} | Coverage, query language and history differ |
+
+: Market examples of diagram generators and inventories (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -229,9 +230,9 @@ Decide the source for the network view of a solution.
 ## 22.3 Decision Records {#sec-decision-records}
 
 Diagrams show what; decision records show why. This section describes how infrastructure decisions
-are recorded.
+are recorded. Figure 22.3 shows the order platform's decision records kept beside the code, with the superseded ones and the exceptions.
 
-![Figure 22.3 — Decision records: context, options, decision, consequences, kept with the code](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="21%"}
+![Figure 22.3 — The order platform's decision records beside the code: counts, superseded records and exceptions](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Architecture Decision Records
 
@@ -321,9 +322,9 @@ Decide where infrastructure decision records are kept.
 ## 22.4 Runbooks as Architecture Artefacts {#sec-runbooks}
 
 Runbooks turn designs into actions during failures. This section describes them as part of the
-architecture.
+architecture. Figure 22.4 links runbooks to the design, tests them and updates them after use.
 
-![Figure 22.4 — Runbooks linked to design, tested and updated after each use](../../assets/diagrams/rendered/ch22-runbook.png){#fig-22-4 width="32%"}
+![Figure 22.4 — Runbooks linked to design, tested and updated after each use](../../assets/diagrams/rendered/ch22-runbook.png){#fig-22-4 width="100%"}
 
 ### 22.4.1 Runbooks
 
@@ -408,9 +409,9 @@ Decide how runbooks are maintained.
 
 ## 22.5 Keeping Documents True {#sec-keeping-documents-true}
 
-Documents are useful only while they are true. This section describes how to keep them so.
+Documents are useful only while they are true. This section describes how to keep them so. Figure 22.5 keeps documents in the same repository and review, dated and checked.
 
-![Figure 22.5 — Keeping documents true: same repository, same review, dated and checked](../../assets/diagrams/rendered/ch22-true.png){#fig-22-5 width="26%"}
+![Figure 22.5 — Keeping documents true: same repository, same review, dated and checked](../../assets/diagrams/rendered/ch22-true.png){#fig-22-5 width="100%"}
 
 ### 22.5.1 Documents with the Code
 
@@ -479,12 +480,12 @@ understood, operated and changed.
 targets and test results. Nothing that duplicates what code or generated views show.
 
 **Why it is needed.** Every extra document is one more to keep true. A small set kept current beats
-a large set gone stale. The *Solutions Architecture Handbook*, Chapter 5 (Architecture
-Documentation) ({SA:5}), describes documentation for solutions.
+a large set gone stale. The *Solutions Architecture Handbook*, {SA:5} (Architecture
+Documentation), describes documentation for solutions.
 
-**Example.** The retailer's design template listed eight required items for tier 1 solutions. They
-were an overview, the placement, network and resilience views, decision records, runbooks, quality targets
-and test results.
+**Example.** The retailer's design template listed the required items for tier 1 solutions: an
+overview, all six infrastructure views of Chapter 1 (placement, network, traffic, resilience,
+security and cost), decision records, runbooks, quality targets and test results.
 Pipeline checks warned when a design had not been reviewed for a year.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -519,10 +520,12 @@ matched the accounts.
 | Site and device inventory | Colocation fabrics, links and store network templates |
 | Flow logs | Main flows and volumes for data path views |
 
-**Decisions.** Views were generated per solution, region and concern. Differences between code and
-inventories went to owners weekly.
+: Sources of the retailer's one infrastructure model
 
-![Figure 22.6 — One source for the network diagram. Dashed arrows: the unreadable first version and its fix](../../assets/diagrams/rendered/ch22-onediagram.png){#fig-22-6 width="53%"}
+**Decisions.** Views were generated per solution, region and concern. Differences between code and
+inventories went to owners weekly. Figure 22.6 shows the network diagram generated from one source and its unreadable first version.
+
+![Figure 22.6 — One source for the network diagram. Dashed arrows: the unreadable first version and its fix](../../assets/diagrams/rendered/ch22-onediagram.png){#fig-22-6 width="100%"}
 
 **Failure scenario.** The first generated diagram showed the whole estate on one page, with about
 1,800 elements, and nobody used it. It also left out the colocation hubs' border devices, which were
@@ -564,7 +567,7 @@ diagrams were retired, and the generated views became the reference in incidents
 
 ## 22.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 5 (Architecture Documentation) ({SA:5}): documenting
+- *Solutions Architecture Handbook*, {SA:5} (Architecture Documentation): documenting
   solutions.
 - [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010}: architecture description.
 - [C4 model]{source=brown-c4-model-visualising}: views at several levels of detail.

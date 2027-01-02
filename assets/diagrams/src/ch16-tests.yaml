@@ -1,0 +1,8 @@
+type: steps
+title: Recovery tests from restore checks to full rebuild
+alt: Automated restore tests run monthly for tier 1 data, regional failover tests measure every step from the decision, and clean-room rebuilds from the vault assume production is compromised; the order platform's first regional failover took 5 hours 40 minutes in month 14 and 1 hour 50 minutes in month 20 after the fixes.
+items:
+  - {label: Restore tests, text: "monthly for tier 1 data"}
+  - {label: Regional failover, text: "month 14: 5 h 40 min; month 20: 1 h 50 min", highlight: true}
+  - {label: Rebuild from the vault, text: "production assumed compromised"}
+  - {label: Times back into design, text: "findings fixed and retested"}

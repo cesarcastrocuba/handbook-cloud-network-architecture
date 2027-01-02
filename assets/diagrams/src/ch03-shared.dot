@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Provider: facilities,\nhardware, platform\nsoftware"]; s [class="focal", label="Shared: patching\nwindows, backups,\nfailover settings"]; c [label="Customer: data,\nidentity, access,\nconfiguration"]; m [label="Responsibility\nmatrix per service"]; p -> s; s -> c; c -> m;
+digraph G {
+ rankdir=TB;
+ p [class="titled", label="Provider\nfacilities, hardware, network,\nplatform software"];
+ s [class="titled", label="Shared\nversions and upgrade windows,\nbackup retention, failover settings"];
+ c [class="titled", label="Customer\ndata, identity and access,\nconfiguration, recovery tests"];
+ m [class="focal titled", label="Responsibility matrix\n12 services x 7 tasks; restore tests\nof the database had no owner"];
+ p -> s; s -> c; c -> m;
 }

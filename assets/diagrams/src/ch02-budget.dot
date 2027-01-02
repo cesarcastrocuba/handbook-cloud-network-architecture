@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=LR; t [class="focal", label="End-to-end target:\n800 ms at p95"]; n [label="Network to\nentry: 80 ms"]; e [label="Entry and\nload balancer: 20 ms"]; s [label="Services:\n400 ms"]; d [label="Database:\n150 ms"]; x [label="External calls:\n150 ms"]; t -> n; t -> e; t -> s; t -> d; t -> x;
 }

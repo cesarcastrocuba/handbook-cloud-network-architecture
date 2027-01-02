@@ -32,9 +32,9 @@ the evidence.
 ## 21.1 Reasons for More Than One Provider {#sec-reasons-for-multi-cloud}
 
 Enterprises use several providers for different reasons. This section describes them and what each
-requires of solutions.
+requires of solutions. Figure 21.1 lists the reasons for a second provider and what each asks of solutions.
 
-![Figure 21.1 — Reasons for more than one provider and what each asks of solutions](../../assets/diagrams/rendered/ch21-reasons.png){#fig-21-1 width="96%"}
+![Figure 21.1 — Reasons for more than one provider and what each asks of solutions](../../assets/diagrams/rendered/ch21-reasons.png){#fig-21-1 width="100%"}
 
 ### 21.1.1 Multi-Cloud
 
@@ -128,9 +128,9 @@ Decide where a solution runs when the enterprise has a primary and a second prov
 ## 21.2 Abstraction Layers {#sec-abstraction-layers}
 
 Abstraction layers hide provider differences behind common interfaces. This section describes where
-they help and where they hurt.
+they help and where they hurt. Figure 21.2 separates what the retailer keeps portable by decision from the provider services it accepts.
 
-![Figure 21.2 — Abstraction layers from infrastructure code to application interfaces](../../assets/diagrams/rendered/ch21-layers.png){#fig-21-2 width="26%"}
+![Figure 21.2 — What the retailer keeps portable by decision, what provider services it accepts, and the per-provider code modules beneath both](../../assets/diagrams/rendered/ch21-layers.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 Abstraction Layers
 
@@ -202,12 +202,12 @@ parts. Decisions recorded per solution.
 engine and open table formats. Other services used managed services freely (the *Enterprise Cloud
 Strategy Handbook*, Chapter 18 (Concentration, Exit and Provider Risk)).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure code | [Crossplane]{product=crossplane}, [OpenTofu]{product=opentofu}, [Pulumi]{product=pulumi}, [Terraform]{product=terraform} | Language, state handling, licence and provider coverage differ |
 | Open table formats | [Apache Iceberg]{product=apache-iceberg}, [Delta Lake]{product=delta-lake} | Engine support, governance features and ecosystem differ |
+
+: Market examples of portable infrastructure code and open table formats (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -234,9 +234,9 @@ Decide how a tier 1 solution's database is made portable.
 ## 21.3 Kubernetes as a Portability Layer {#sec-kubernetes-portability}
 
 Kubernetes is the most common portability layer for compute. This section describes what it makes
-portable and what it does not.
+portable and what it does not. Figure 21.3 separates what Kubernetes makes portable from what stays provider-specific.
 
-![Figure 21.3 — What Kubernetes makes portable and what stays provider-specific](../../assets/diagrams/rendered/ch21-k8sport.png){#fig-21-3 width="55%"}
+![Figure 21.3 — What Kubernetes makes portable and what stays provider-specific](../../assets/diagrams/rendered/ch21-k8sport.png){#fig-21-3 width="100%"}
 
 ### 21.3.1 What Kubernetes Makes Portable
 
@@ -325,9 +325,9 @@ Decide how much of a solution's Kubernetes configuration is provider-neutral.
 
 ## 21.4 Data Gravity and Portability {#sec-data-gravity-portability}
 
-Data is heavy. This section describes how data shapes multi-cloud designs.
+Data is heavy. This section describes how data shapes multi-cloud designs. Figure 21.4 moves work to the data and results rather than raw data.
 
-![Figure 21.4 — Data gravity: move work to data, move results rather than raw data](../../assets/diagrams/rendered/ch21-gravity.png){#fig-21-4 width="20%"}
+![Figure 21.4 — Data gravity: move work to data, move results rather than raw data](../../assets/diagrams/rendered/ch21-gravity.png){#fig-21-4 width="100%"}
 
 ### 21.4.1 Data Gravity
 
@@ -365,8 +365,7 @@ can read.
 **What it includes.** Open file formats for analytics. Open table formats with schemas and history.
 Standard exports for databases. Catalogues that describe data across providers.
 
-**Why it is needed.** Data in open formats can be copied and read anywhere. The *Data Architecture
-Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}), describes the formats.
+**Why it is needed.** Data in open formats can be copied and read anywhere. The *Data Architecture Handbook*, {DA:10} (Distributed Data Systems), describes the formats.
 
 ### 21.4.4 Data Exit Evidence
 
@@ -415,9 +414,9 @@ Decide how a workload in a second provider gets its data.
 
 ## 21.5 The Cost of Portability {#sec-cost-of-portability}
 
-Portability has a price. This section describes how to account for it.
+Portability has a price. This section describes how to account for it. Figure 21.5 weighs the cost of portability against the risk it reduces.
 
-![Figure 21.5 — The cost of portability against the risk it reduces](../../assets/diagrams/rendered/ch21-portcost.png){#fig-21-5 width="53%"}
+![Figure 21.5 — The cost of portability against the risk it reduces](../../assets/diagrams/rendered/ch21-portcost.png){#fig-21-5 width="100%"}
 
 ### 21.5.1 Engineering Cost
 
@@ -519,10 +518,12 @@ quarter.
 | Network | Private link through the exchange from the colocation hubs (Chapter 11) |
 | Results | Forecasts written back to the primary data platform |
 
-**Decisions.** The job's containers and manifests stayed the same. Storage and identity integrations
-came from provider modules.
+: The forecasting job's design on the second provider
 
-![Figure 21.6 — Analytics in a second cloud. Dashed arrows: the raw data transfer and its fix](../../assets/diagrams/rendered/ch21-secondcloud.png){#fig-21-6 width="53%"}
+**Decisions.** The job's containers and manifests stayed the same. Storage and identity integrations
+came from provider modules. Figure 21.6 shows analytics in a second cloud and the raw data transfer that was fixed.
+
+![Figure 21.6 — Analytics in a second cloud. Dashed arrows: the raw data transfer and its fix](../../assets/diagrams/rendered/ch21-secondcloud.png){#fig-21-6 width="100%"}
 
 **Failure scenario.** The first weekly forecast run took 14 hours instead of four. It was the
 forecast, not the retraining (the *Enterprise Cloud Strategy Handbook*, Chapter 22 (AI and
@@ -567,10 +568,10 @@ became the exit plan's evidence for analytics, repeated every year.
 
 ## 21.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}):
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy):
   multi-cloud at enterprise level.
-- *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}): data across
+- *Data Architecture Handbook*, {DA:10} (Distributed Data Systems): data across
   locations and formats.
-- *Solutions Architecture Handbook*, Chapter 18 (Architecture Evolution and Economics) ({SA:18}):
+- *Solutions Architecture Handbook*, {SA:18} (Architecture Evolution and Economics):
   economics of architecture choices.
-- [ISO/IEC 19941]{source=iso-iec-19941}: cloud interoperability and portability.
+- [ISO/IEC 19941-1:2026]{source=iso-iec-19941-1}: cloud interoperability and portability.

@@ -1,0 +1,8 @@
+type: steps
+title: Rightsizing first, then commitments for the stable base
+alt: Measure use over weeks, rightsize instances, requests, databases and storage, cover the stable baseline with commitments such as 70 % to 80 %, and leave variation to on-demand and spot capacity; after three months the order platform cut container requests by about 30 % and needed 11 fewer nodes outside peak season.
+items:
+  - {label: Measure use, text: "weeks, including peaks"}
+  - {label: Rightsize, text: "requests down about 30 %; 11 fewer nodes", highlight: true}
+  - {label: Commit the baseline, text: "70 % to 80 % coverage"}
+  - {label: Variation, text: "on-demand and spot"}

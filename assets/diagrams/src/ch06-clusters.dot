@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; f [label="Fleet repository"]; p [class="focal", label="4 shared clusters:\nprod and non-prod\nin 2 regions"]; d [label="2 dedicated:\ndata, AI"]; b [label="Batch job without\nlimits evicts\norder pods"]; x [label="Fix: requests and\nquotas enforced\nby policy"]; f -> p; f -> d; p -> b [style=dashed]; b -> x [style=dashed];
+digraph G {
+ rankdir=TB;
+ f [class="titled", label="One set of code\nplatform services"];
+ p [class="focal titled", label="4 shared clusters\nproduction and non-production\nin 2 regions"];
+ d [class="titled", label="2 dedicated clusters\ndata and AI platforms"];
+ b [class="titled", label="Month 15\njob without requests evicts\norder pods; 25 minutes of errors"];
+ x [class="titled", label="Fix\nrequests and limits required;\na quota in every namespace"];
+ f -> p; f -> d; p -> b [style=dashed]; b -> x [style=dashed];
 }

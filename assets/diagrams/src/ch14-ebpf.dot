@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Pods"]; k [class="focal", label="Kernel eBPF\nprograms: routing,\npolicy, telemetry"]; n [label="Node network"]; o [label="Observability:\nflows per service"]; p -> k; k -> n; k -> o [style=dashed];
+digraph G {
+ rankdir=TB;
+ p [label="Pods"];
+ k [class="focal titled", label="eBPF programs in the kernel\nrouting, load balancing,\npolicy by label and identity"];
+ n [class="titled", label="Node network\nencryption between nodes"];
+ o [class="titled", label="Flow logs\nthe real call graph of\nthe order platform"];
+ p -> k; k -> n; k -> o [style=dashed];
 }

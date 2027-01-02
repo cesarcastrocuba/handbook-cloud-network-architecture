@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="Workload"]; d [label="Private DNS zone:\nservice name to\nprivate address"]; e [class="focal", label="Private endpoint\nin data subnet"]; s [label="Managed service:\npublic access off"]; w -> d; w -> e; e -> s;
+digraph G {
+ rankdir=TB;
+ w [class="titled", label="Workload\nsolution network"];
+ d [class="titled", label="Private DNS zone\nservice name to\nprivate address"];
+ e [class="focal titled", label="Private endpoint\nin the data subnet"];
+ s [class="titled", label="Managed service\ndatabase, cache, storage, search;\npublic access off by guardrail"];
+ h [class="titled", label="Shared endpoints in the hub\nkey management, model gateway"];
+ w -> d [style=dashed, label="resolve"]; w -> e; e -> s; w -> h;
 }

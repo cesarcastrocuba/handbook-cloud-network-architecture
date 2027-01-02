@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Code, inventories,\nflows"]; m [class="focal", label="One model,\nviews per question"]; d [label="Weekly drift\nreport"]; x [label="First version:\nwhole estate,\n1,800 elements"]; f [label="Fix: filtered views;\ncolocation devices\nadded to inventory"]; c -> m; m -> d; x -> f [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ c [class="titled", label="Sources\ncode, accounts, inventories, flows"];
+ x [class="titled", label="First version\nwhole estate on one page,\nabout 1,800 elements; unused"];
+ f [class="titled", label="Fix\ntwelve standard views;\nborder devices added to inventory"];
+ m [class="focal titled", label="One model, views per question\nthe reference in incidents\nand reviews"];
+ d [class="titled", label="Weekly drift report\nfirst month: seven differences,\ntwo manual routes"];
+ c -> x [style=dashed]; x -> f [style=dashed]; f -> m [style=dashed]; c -> m; m -> d;
+ {rank=same; x; f}
 }

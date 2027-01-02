@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [class="focal", label="Identity sources:\nenterprise directory,\nplatform issuers"]; p [label="People: engineers,\noperators"]; w [label="Workloads:\nservices, jobs"]; a [label="Agents"]; i -> p; i -> w; i -> a;
+digraph G {
+ rankdir=LR;
+ d [class="titled", label="Enterprise directory\nfederated, strong authentication"];
+ i [class="titled", label="Platform issuers\nshort-lived tokens"];
+ p [class="titled", label="People\nengineers, operators;\nno local cloud users"];
+ w [class="focal titled", label="Workloads\none identity per service;\nfrom go-live"];
+ a [class="titled", label="Agents\none per agent and environment;\nno human groups"];
+ d -> p; i -> w; i -> a;
 }

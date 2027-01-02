@@ -6,12 +6,12 @@
 | Subtitle | Compute, Connectivity and Resilience |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.4 |
+| Version | 1.1.0 |
 | Status | Released |
-| Date | December 2026 |
+| Date | January 2027 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The Cloud and Network Architect Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The Cloud and Network Architect Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | The architecture, security, AI and data trilogies, and the sibling books of this series, *Enterprise Cloud Strategy Handbook* and *Infrastructure Engineering Handbook*; all are cross-referenced rather than repeated |
 | Review cycle | At least every six months, and whenever a referenced standard or provider service changes materially |
 
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.1.0 | January 2027 | Figures and study edition: The 138 figures share one book look (grey boxes, one blue key box, bold titles over grey detail, text drawn at about 9 pt, which prints smaller where a wide figure is scaled to the page width); 41 are drawn as DiagramForge types such as steps, bands, cycles, funnels and pyramids, and 105 figures that only repeated headings now carry the facts of their sections. Each figure is introduced by a sentence that says what it shows. The 49 chapter tables are numbered with their titles below. Each chapter has a full-page reference card, a practice box, and the book gains a study page, role paths and Appendix I with answers to the 115 review questions. Appendices E and F are generated from the chapters, and every pattern points to the section that discusses it. Sources, terms and market tables are linked to the shared library and checked at their origin: ISO/IEC 19941 is cited as ISO/IEC 19941-1:2026. Section 17.1 gives the year-2 Black Friday planning figure as 190,000 orders. Release files carry a GitHub origin seal. |
 | 1.0.4 | December 2026 | Corrections from the review of 30 December 2026: Chapter 22 views named as the six views of Chapter 1, viewpoints, template items, generator rows and the NAT sentence; load balancer pool behaviours, 429 responses, HTTP/3 and the standby scaling step (Chapter 12); load testing cross-reference (Chapter 1). |
 | 1.0.3 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. |
 | 1.0.2 | December 2026 | Corrections from the review of 29 December 2026: one set of six views (Chapters 1 and 22), dated network hubs, search virtual machines and Black Friday figures, edge TLS, draining and retry wording (Chapter 12), and worked examples aligned with the sister books. Figures 1.6, 5.6, 22.1 and 22.2 redrawn. |
@@ -48,6 +49,10 @@ Statements that depend on a standard, specification or provider service name it,
 - Market examples of products and services in dated tables, each marked "as of December 2026".
 
 Appendix G lists every standard, framework and specification with the chapters that use it.
+
+#### Authenticity of This Edition
+
+Every file of a released edition (PDF, Word, EPUB, Markdown, the HTML and source archives and their checksums) carries an origin seal: a build-provenance attestation that GitHub records when the release workflow builds the file from the repository's commit. The seal shows that the file came from the book's repository and has not been changed since. To check a downloaded file, run `gh attestation verify book.pdf --repo cesarcastrocuba/handbook-cloud-network-architecture` with the GitHub CLI; the checksums in `SHA256SUMS.txt` check the bytes without it. The seal proves origin and integrity; it is not a legal signature and does not restrict copying, which the licence below allows.
 
 #### License and Usage Notice
 

@@ -30,9 +30,9 @@ of platforms small.
 ## 5.1 Virtual Machines and Bare Metal {#sec-virtual-machines-and-bare-metal}
 
 Virtual machines remain the most general compute option. This section describes when to use them,
-how to size them and when bare metal is needed.
+how to size them and when bare metal is needed. Figure 5.1 shows the control and the operational work that virtual machines and bare metal bring.
 
-![Figure 5.1 — Virtual machines and bare metal: full control with full operational work](../../assets/diagrams/rendered/ch05-vms.png){#fig-5-1 width="45%"}
+![Figure 5.1 — Virtual machines and bare metal: full control with full operational work](../../assets/diagrams/rendered/ch05-vms.png){#fig-5-1 width="100%"}
 
 ### 5.1.1 Virtual Machines
 
@@ -131,9 +131,9 @@ Decide when a component should run on virtual machines.
 ## 5.2 Containers and Managed Container Services {#sec-containers-and-managed-services}
 
 Containers package code with its dependencies and run it consistently anywhere. This section
-describes container runtimes and the managed services that run them.
+describes container runtimes and the managed services that run them. Figure 5.2 orders the ways to run containers, from serverless containers to full Kubernetes.
 
-![Figure 5.2 — Ways to run containers, from serverless containers to full Kubernetes](../../assets/diagrams/rendered/ch05-containers.png){#fig-5-2 width="80%"}
+![Figure 5.2 — Ways to run containers, from serverless containers to full Kubernetes](../../assets/diagrams/rendered/ch05-containers.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Containers
 
@@ -189,7 +189,7 @@ reach and do.
 
 **What it includes.** Non-root users and read-only file systems. Minimal base images, rebuilt often.
 Limits on system calls and capabilities. Network policies. Workload identities instead of stored
-keys. The *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}),
+keys. The *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security),
 covers controls.
 
 **Why it is needed.** Default container settings are permissive. Hardened defaults belong in the
@@ -208,12 +208,12 @@ regions and pricing model. Examples follow.
 **Why it is needed.** Services differ mainly in limits and integration with the provider's other
 services. Check limits against the workload's needs.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Serverless containers | [Azure Container Apps]{product=azure-container-apps}, [Google Cloud Run]{product=google-cloud-run}, [Knative]{product=knative} | Scale to zero, request limits and event sources differ; Knative runs on any Kubernetes cluster |
 | Managed container services | [Amazon ECS]{product=amazon-ecs} with [AWS Fargate]{product=aws-fargate}, [Azure Container Instances]{product=azure-container-instances} | Task model, capacity options and integration with load balancers differ |
+
+: Market examples of serverless and managed container services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -241,9 +241,9 @@ Decide where a new containerized service should run.
 ## 5.3 Serverless Functions {#sec-serverless-functions}
 
 Functions run small pieces of code in response to events, with no servers to manage. This section
-describes where they fit and their limits.
+describes where they fit and their limits. Figure 5.3 shows events triggering functions that the provider scales and bills per use.
 
-![Figure 5.3 — Serverless functions: events trigger code; the provider scales and bills per use](../../assets/diagrams/rendered/ch05-functions.png){#fig-5-3 width="55%"}
+![Figure 5.3 — Serverless functions: events trigger code; the provider scales and bills per use](../../assets/diagrams/rendered/ch05-functions.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Functions as a Service
 
@@ -337,9 +337,9 @@ Decide whether a task should run as a function.
 ## 5.4 MicroVMs and WebAssembly {#sec-microvms-and-webassembly}
 
 Some workloads need stronger isolation than containers or faster starts than virtual machines. This
-section describes microVMs and WebAssembly runtimes.
+section describes microVMs and WebAssembly runtimes. Figure 5.4 places microVMs and WebAssembly between containers and virtual machines.
 
-![Figure 5.4 — Isolation and start time: microVMs and WebAssembly between containers and virtual machines](../../assets/diagrams/rendered/ch05-isolation.png){#fig-5-4 width="24%"}
+![Figure 5.4 — Isolation and start time: microVMs and WebAssembly between containers and virtual machines](../../assets/diagrams/rendered/ch05-isolation.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 MicroVMs
 
@@ -410,13 +410,13 @@ Kubernetes, and maturity. Examples follow.
 **Why it is needed.** Managed services often use these projects underneath. Self-running them needs
 platform skills.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | MicroVM monitors | [Cloud Hypervisor]{product=cloud-hypervisor}, [Firecracker]{product=firecracker} | Device model, start time and supported hosts differ |
 | Sandboxed container runtimes | [gVisor]{product=gvisor}, [Kata Containers]{product=kata-containers} | User-space kernel or virtual machine per pod; overhead and compatibility differ |
 | WebAssembly runtimes and frameworks | [Spin]{product=spin}, [WasmEdge]{product=wasmedge}, [Wasmtime]{product=wasmtime} | Language support, component model support and target environments differ |
+
+: Market examples of microVM, sandbox and WebAssembly runtimes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -444,9 +444,9 @@ Decide how to isolate code that the enterprise did not write or review.
 ## 5.5 A Compute Decision Method {#sec-compute-decision-method}
 
 A short method helps teams choose compute consistently. This section describes the questions and the
-rules that keep platforms few.
+rules that keep platforms few. Figure 5.5 asks the compute questions in order, with a default at each answer.
 
-![Figure 5.5 — Compute decision method: questions in order, defaults at each answer](../../assets/diagrams/rendered/ch05-method.png){#fig-5-5 width="95%"}
+![Figure 5.5 — Compute decision method: questions in order, defaults at each answer](../../assets/diagrams/rendered/ch05-method.png){#fig-5-5 width="100%"}
 
 ### 5.5.1 The Decision Questions
 
@@ -554,11 +554,13 @@ expected load and recorded the review trigger.
 | Nightly analytics jobs | Interruptible, heavy | Spot virtual machines with checkpoints | Spot interruptions above 10 % |
 | Supplier portal plugin runner | Supplier-provided scripts | Sandboxed runtime class on the Kubernetes platform | Any change of supplier access |
 
+: The retailer's compute choice for six workloads
+
 **Decisions.** The six choices used four of the five approved platforms, plus the sandboxed runtime
 class of Kubernetes. The supplier portal plugin runner received the sandboxed runtime because
-suppliers uploaded their own scripts.
+suppliers uploaded their own scripts. Figure 5.6 takes six workloads through the method and shows the spot choice that failed in December.
 
-![Figure 5.6 — Six workloads through the decision method. Dashed arrows: the spot choice that failed in December and its fix](../../assets/diagrams/rendered/ch05-six.png){#fig-5-6 width="23%"}
+![Figure 5.6 — Six workloads through the decision method. Dashed arrows: the spot choice that failed in December and its fix](../../assets/diagrams/rendered/ch05-six.png){#fig-5-6 width="100%"}
 
 **Failure scenario.** In December spot capacity in the region became scarce. The nightly analytics
 jobs were interrupted repeatedly, and replenishment reports arrived three hours late on two
@@ -603,9 +605,9 @@ dates.
 
 ## 5.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   compute choices in solution design.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}): security
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security): security
   of compute platforms.
-- *Solutions Architecture Handbook*, Chapter 17 (Platform Architecture) ({SA:17}): platforms that
+- *Solutions Architecture Handbook*, {SA:17} (Platform Architecture): platforms that
   offer compute to teams.

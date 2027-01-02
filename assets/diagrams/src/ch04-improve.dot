@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; f [label="Findings from\nreviews and checks"]; b [class="focal", label="Ranked backlog\nwith owners"]; x [label="Fix in normal\ndelivery work"]; v [label="Verify with a\ntest or check"]; s [label="Share lessons with\nreference owners"]; f -> b; b -> x; x -> v; v -> s;
-}

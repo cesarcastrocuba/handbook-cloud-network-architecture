@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="User or event"]; r [class="focal", label="Agent runtime:\nsession, loop,\nstate"]; m [label="Model gateway"]; t [label="Tools: APIs\nwith scoped\nidentities"]; x [label="Sandbox for\ngenerated code"]; u -> r; r -> m; r -> t; r -> x;
+digraph G {
+ rankdir=TB;
+ u [label="User or event"];
+ r [class="focal titled", label="Agent runtime\nsessions, state, limits;\nAI platform cluster from year 2"];
+ m [class="titled", label="Model gateway\nprivate endpoint"];
+ t [class="titled", label="Tools\nscoped workload identities;\negress allow-list"];
+ x [class="titled", label="Sandbox\nfor code the agent runs"];
+ u -> r; r -> m; r -> t; r -> x;
 }

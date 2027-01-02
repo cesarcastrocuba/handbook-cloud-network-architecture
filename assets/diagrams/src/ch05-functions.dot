@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Events: requests,\nmessages, files,\nschedules"]; f [class="focal", label="Function:\nshort, stateless"]; s [label="State in managed\nstores"]; l [label="Limits: duration,\nmemory, concurrency"]; e -> f; f -> s; l -> f [style=dashed];
-}

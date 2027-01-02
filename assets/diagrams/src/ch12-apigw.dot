@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Partners, apps,\nagents"]; e [label="Edge: CDN and\nweb protection"]; a [class="focal", label="API gateway:\nkeys, quotas,\nversions"]; g [label="Cluster gateway:\nroutes to services"]; s [label="Services"]; c -> e; e -> a; a -> g; g -> s;
+digraph G {
+ rankdir=TB; newrank=true;
+ c [class="titled", label="Partners and mobile apps"];
+ e [class="titled", label="Edge\ncontent delivery, web protection"];
+ a [class="focal titled", label="API gateway, both EU regions\nkeys, quotas, versions"];
+ g [class="titled", label="Cluster gateway\nroutes to services"];
+ i [class="titled", label="Internal service calls\nnever touch the API gateway"];
+ s [label="Services"];
+ c -> e; e -> a; a -> g; i -> g; g -> s;
+ {rank=same; a; i}
 }

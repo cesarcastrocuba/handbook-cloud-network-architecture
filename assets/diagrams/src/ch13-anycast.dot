@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; u1 [label="Users in\ncountry A"]; u2 [label="Users in\ncountry B"]; a [class="focal", label="One address\nannounced from\nmany locations"]; p1 [label="Edge location 1"]; p2 [label="Edge location 2"]; u1 -> a; u2 -> a; a -> p1; a -> p2;
+digraph G {
+ rankdir=TB; newrank=true;
+ u [class="titled", label="Shoppers in nine countries\none domain, country paths"];
+ a [class="focal titled", label="One address announced by BGP\nnearest healthy location wins"];
+ p1 [class="titled", label="Edge location\nin each country"];
+ p2 [class="titled", label="Failed location\nannouncement withdrawn"];
+ o [class="titled", label="Origin region\nover the provider backbone"];
+ u -> a; a -> p1; a -> p2 [style=dashed]; p1 -> o;
 }

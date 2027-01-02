@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Users"]; g [class="focal", label="Global entry:\nDNS steering or\nanycast balancer"]; r1 [label="Region 1\nregional balancer"]; r2 [label="Region 2\nregional balancer"]; h [label="Health of each\nregion's path"]; u -> g; g -> r1; g -> r2; h -> g [style=dashed];
+digraph G {
+ rankdir=TB;
+ u [label="Users"];
+ g [class="focal titled", label="Global anycast balancer\nafter the month 14 test;\nhealth checks per region"];
+ r1 [class="titled", label="Regional balancer\nprimary region"];
+ r2 [class="titled", label="Regional balancer\nsecond region"];
+ u -> g; g -> r1; g -> r2 [style=dashed, label="reads: automatic\ncheckout: operator-triggered"];
 }

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="Workload needs:\nOS, licences,\nhardware"]; v [class="focal", label="Virtual machine:\nsize, image,\nscaling group"]; b [label="Bare metal:\nwhole server,\nno hypervisor"]; o [label="Operations: patch,\nback up, scale,\nrecover"]; w -> v; w -> b; v -> o; b -> o;
+digraph G {
+ rankdir=TB;
+ w [class="titled", label="Workload needs\noperating system, licences,\nhardware features"];
+ v [class="focal titled", label="Virtual machines\nsized from measured use;\nscaling groups across zones"];
+ h [class="titled", label="Dedicated hosts\ncore-based licences;\nmerchandising database"];
+ b [class="titled", label="Bare metal\nno hypervisor"];
+ o [class="titled", label="Customer operations\nimages replaced, not patched;\nbackup, recovery"];
+ w -> v; w -> h; w -> b; v -> o; h -> o; b -> o;
 }

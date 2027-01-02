@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Measured use"]; r [class="focal", label="Rightsize:\ninstances, storage,\ndatabases"]; b [label="Stable baseline"]; c [label="Commitments for\nthe baseline"]; v [label="On-demand and\nspot for variation"]; m -> r; r -> b; b -> c; b -> v;
-}

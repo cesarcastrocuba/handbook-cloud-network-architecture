@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Use cases with\nvolumes"]; m [label="Model size\nmatched to task"]; c [class="focal", label="Capacity plan:\nbase, peak, fallback"]; t [label="Cost per outcome"]; q [label="Quota reviews\nbefore peaks"]; u -> m; m -> c; c -> t; q -> c;
-}

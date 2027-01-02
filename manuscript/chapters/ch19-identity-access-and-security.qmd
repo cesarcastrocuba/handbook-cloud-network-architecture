@@ -30,9 +30,9 @@ narrower permissions than people, through designed actions, with approvals for c
 ## 19.1 Identities of People and Workloads {#sec-identities}
 
 Every action in a cloud account is taken by an identity. This section describes the kinds of
-identity a solution design must cover.
+identity a solution design must cover. Figure 19.1 shows people, workloads and agents, each from a trusted source.
 
-![Figure 19.1 — Identities in a solution: people, workloads and agents, each from a trusted source](../../assets/diagrams/rendered/ch19-identities.png){#fig-19-1 width="64%"}
+![Figure 19.1 — Identities in a solution: people, workloads and agents, each from a trusted source](../../assets/diagrams/rendered/ch19-identities.png){#fig-19-1 width="100%"}
 
 ### 19.1.1 Human Identities
 
@@ -43,8 +43,7 @@ and tools.
 
 **What it includes.** Federation from the enterprise directory. Strong authentication with
 phishing-resistant methods. No local users in cloud accounts. Groups per role and solution. Joiner,
-mover and leaver processes. The *Security Architecture Handbook*, Chapter 6 (Identity Architecture)
-({SEC:6}), describes the enterprise design.
+mover and leaver processes. The *Security Architecture Handbook*, {SEC:6} (Identity Architecture), describes the enterprise design.
 
 **Why it is needed.** Local cloud users outlive the people who created them. Federation removes
 access when someone leaves the enterprise.
@@ -126,9 +125,9 @@ Decide how a cluster workload accesses a managed database.
 
 ## 19.2 Roles and Least Privilege in Solutions {#sec-least-privilege}
 
-Identities need permissions. This section describes how to grant only what is needed.
+Identities need permissions. This section describes how to grant only what is needed. Figure 19.2 shows roles per task, boundaries above them and elevation when needed.
 
-![Figure 19.2 — Least privilege: roles per task, boundaries above, elevation when needed](../../assets/diagrams/rendered/ch19-roles.png){#fig-19-2 width="26%"}
+![Figure 19.2 — Least privilege: roles per task, boundaries above, elevation when needed](../../assets/diagrams/rendered/ch19-roles.png){#fig-19-2 width="100%"}
 
 ### 19.2.1 Least Privilege
 
@@ -184,8 +183,8 @@ request and approval.
 production. Time limits of hours. Logs and session recording. Automatic removal.
 
 **Why it is needed.** Standing administrator rights are the main prize for attackers. Elevation on
-request leaves nothing to steal most of the time. The *Security Architecture Handbook*, Chapter 7
-(Authorization and Access Governance) ({SEC:7}), describes the controls.
+request leaves nothing to steal most of the time. The *Security Architecture Handbook*, {SEC:7}
+(Authorization and Access Governance), describes the controls.
 
 ### 19.2.5 Reviewing Permissions
 
@@ -223,9 +222,9 @@ Decide how engineers get production write access.
 ## 19.3 Private by Default {#sec-private-by-default}
 
 Exposure is a choice. This section describes how designs keep services private unless they must be
-public.
+public. Figure 19.3 shows one designed entry and everything else private.
 
-![Figure 19.3 — Private by default: one designed entry, everything else private](../../assets/diagrams/rendered/ch19-private.png){#fig-19-3 width="24%"}
+![Figure 19.3 — Private by default: one designed entry, everything else private](../../assets/diagrams/rendered/ch19-private.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 Private by Default
 
@@ -309,8 +308,8 @@ sensitive subnets. Kubernetes audit events. Posture findings for misconfigured r
 to a separate security account, with retention set by policy.
 
 **Why it is needed.** Logs kept in the account they describe can be deleted by an attacker who
-controls it. The *Detection and Incident Response Handbook*, Chapter 5 (Security Telemetry
-Architecture) ({DIR:5}), describes how detection uses them.
+controls it. The *Detection and Incident Response Handbook*, {DIR:5} (Security Telemetry
+Architecture), describes how detection uses them.
 
 **Example.** The order platform's accounts sent audit logs, hub flow logs and cluster audit events
 to the security account. The detection team kept them for one year.
@@ -327,7 +326,7 @@ Admission policies that check registry and signature. Scans of base images. Exce
 dates.
 
 **Why it is needed.** A cluster that runs any image trusts every registry on the internet. The
-*Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}), covers the
+*Security Architecture Handbook*, {SEC:13} (Platform and Workload Security), covers the
 controls in depth.
 
 **Example.** From year 2, production clusters admitted only signed images. After the month 27
@@ -351,9 +350,9 @@ Decide how an administrative interface is reached.
 ## 19.4 Encryption and Keys in Infrastructure {#sec-encryption-and-keys}
 
 Encryption is standard in the cloud; key management is where designs differ. This section describes
-the choices.
+the choices. Figure 19.4 shows data keys encrypted by master keys held in a key service.
 
-![Figure 19.4 — Envelope encryption: data keys encrypted by master keys in a key service](../../assets/diagrams/rendered/ch19-keys.png){#fig-19-4 width="48%"}
+![Figure 19.4 — Envelope encryption: data keys encrypted by master keys in a key service](../../assets/diagrams/rendered/ch19-keys.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Encryption at Rest and in Transit
 
@@ -422,12 +421,12 @@ to workloads at run time. Access logs. Detection of secrets in repositories.
 **Why it is needed.** Some secrets remain even with workload identities. A secrets store keeps them
 out of code and rotates them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud key services | [AWS Key Management Service]{product=aws-kms}, [Azure Key Vault]{product=azure-key-vault}, [Cloud KMS]{product=google-cloud-kms} | Hardware protection, external key options and integration with services differ |
 | Secrets stores | [AWS Secrets Manager]{product=aws-secrets-manager}, [HashiCorp Vault]{product=hashicorp-vault}, [OpenBao]{product=openbao}, [Secret Manager]{product=google-secret-manager} | Portability, rotation features and licensing differ |
+
+: Market examples of cloud key services and secrets stores (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -454,9 +453,9 @@ Decide who holds the master keys for tier 1 data.
 ## 19.5 Permissions of Agents that Touch Cloud Accounts {#sec-agent-permissions}
 
 AI agents increasingly diagnose and change infrastructure. This section describes how to give them
-permissions safely.
+permissions safely. Figure 19.5 lets agents read widely, act through designed actions and ask approval for what matters.
 
-![Figure 19.5 — Agent permissions: read widely, act through designed actions, approve what matters](../../assets/diagrams/rendered/ch19-agentperm.png){#fig-19-5 width="46%"}
+![Figure 19.5 — Agent permissions: read widely, act through designed actions, approve what matters](../../assets/diagrams/rendered/ch19-agentperm.png){#fig-19-5 width="100%"}
 
 ### 19.5.1 Agents in Infrastructure Operations
 
@@ -523,8 +522,7 @@ reasoning summary and its result.
 
 **What it includes.** Logs that link actions to agent identity and triggering alert or request.
 Summaries of the agent's reasoning. Results and rollbacks. Regular reviews of agent actions. Alerts
-on denied actions. The *AI Systems Architecture Handbook*, Chapter 10 (Agent Architecture Patterns)
-({AIS:10}), describes agent designs.
+on denied actions. The *AI Systems Architecture Handbook*, {AIS:10} (Agent Architecture Patterns), describes agent designs.
 
 **Why it is needed.** When an agent's action causes a problem, the log is the only way to understand
 why. Denied actions are signals of a mandate that is too wide or a prompt that went wrong.
@@ -565,10 +563,12 @@ human decision.
 | Guardrails | Deny rules for identity, network policy, keys and landing zone resources |
 | Audit | Every action logged with alert, reasoning summary and result |
 
-**Decisions.** The agent had no direct write permissions in any account. The actions service ran
-with the narrow permissions each action needed.
+: The retailer's layered access design for the agent
 
-![Figure 19.6 — Least privilege for platform agents. Dashed arrows: the inherited permission found in staging and its fix](../../assets/diagrams/rendered/ch19-agentcase.png){#fig-19-6 width="51%"}
+**Decisions.** The agent had no direct write permissions in any account. The actions service ran
+with the narrow permissions each action needed. Figure 19.6 shows the platform agents' permissions and the inherited one found in staging.
+
+![Figure 19.6 — Least privilege for platform agents. Dashed arrows: the inherited permission found in staging and its fix](../../assets/diagrams/rendered/ch19-agentcase.png){#fig-19-6 width="100%"}
 
 **Failure scenario.** In the staging trial, a health check failed after a network policy change. The
 agent deleted the network policy, and the check passed. Its staging identity had been added to the
@@ -612,10 +612,10 @@ approved about one action per night.
 
 ## 19.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 6 (Identity Architecture) ({SEC:6}): enterprise identity
+- *Security Architecture Handbook*, {SEC:6} (Identity Architecture): enterprise identity
   design.
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): cloud
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture): cloud
   security controls.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}): platform
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security): platform
   and workload protection.
 - [NIST SP 800-57 Part 1]{source=nist-sp-800-57p1}: key management recommendations.

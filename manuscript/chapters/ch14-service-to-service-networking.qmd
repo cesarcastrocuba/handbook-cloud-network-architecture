@@ -30,9 +30,9 @@ works across clusters and regions without hard-coded addresses.
 ## 14.1 East-West Traffic {#sec-east-west-traffic}
 
 Traffic between services inside a data centre or cloud is called east-west. This section describes
-its characteristics.
+its characteristics. Figure 14.1 contrasts users entering once with services calling each other many times.
 
-![Figure 14.1 — East-west and north-south traffic: users enter once, services call each other many times](../../assets/diagrams/rendered/ch14-eastwest.png){#fig-14-1 width="34%"}
+![Figure 14.1 — East-west and north-south traffic: users enter once, services call each other many times](../../assets/diagrams/rendered/ch14-eastwest.png){#fig-14-1 width="100%"}
 
 ### 14.1.1 East-West Traffic
 
@@ -127,9 +127,9 @@ Decide how traffic between services is encrypted.
 ## 14.2 Service Mesh {#sec-service-mesh}
 
 A service mesh moves networking functions out of services and into the platform. This section
-describes what it provides and costs.
+describes what it provides and costs. Figure 14.2 shows the data plane in every path and the control plane distributing identity and policy.
 
-![Figure 14.2 — Service mesh: data plane in every path, control plane distributing identity and policy](../../assets/diagrams/rendered/ch14-mesh.png){#fig-14-2 width="39%"}
+![Figure 14.2 — Service mesh: data plane in every path, control plane distributing identity and policy](../../assets/diagrams/rendered/ch14-mesh.png){#fig-14-2 width="100%"}
 
 ### 14.2.1 Service Mesh
 
@@ -224,9 +224,9 @@ Decide whether a solution adopts a service mesh.
 ## 14.3 eBPF-Based Networking {#sec-ebpf-networking}
 
 eBPF lets networking functions run inside the operating system kernel. This section describes how it
-changes cluster networking.
+changes cluster networking. Figure 14.3 shows kernel functions replacing proxies and long rule chains.
 
-![Figure 14.3 — eBPF networking: functions in the kernel instead of proxies and long rule chains](../../assets/diagrams/rendered/ch14-ebpf.png){#fig-14-3 width="46%"}
+![Figure 14.3 — eBPF networking: functions in the kernel instead of proxies and long rule chains](../../assets/diagrams/rendered/ch14-ebpf.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 eBPF
 
@@ -296,12 +296,12 @@ programs and maps. Skills in the platform team. Vendor or community support.
 node images, set by the infrastructure standards, reduce surprises (the *Infrastructure Engineering
 Handbook*).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Service meshes | [Consul]{product=consul}, [Istio]{product=istio}, [Linkerd]{product=linkerd} | Sidecar or sidecarless modes, multi-cluster support and operating effort differ |
 | eBPF network plugins | [Calico]{product=calico}, [Cilium]{product=cilium} | Policy model, encryption, mesh features and observability differ |
+
+: Market examples of service meshes and eBPF network plugins (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -328,8 +328,9 @@ Decide what provides encryption and identity between services in a cluster.
 ## 14.4 Service Discovery {#sec-service-discovery}
 
 Services need to find each other. This section describes discovery inside and across clusters.
+Figure 14.4 shows order services finding each other through cluster DNS and reaching other platforms through events, not direct calls.
 
-![Figure 14.4 — Service discovery: names inside the cluster, shared names across clusters and regions](../../assets/diagrams/rendered/ch14-discovery.png){#fig-14-4 width="20%"}
+![Figure 14.4 — Service discovery at the retailer: cluster DNS inside the cluster, events across platforms, no direct calls between clusters](../../assets/diagrams/rendered/ch14-discovery.png){#fig-14-4 width="100%"}
 
 ### 14.4.1 Service Discovery
 
@@ -417,9 +418,9 @@ Decide how two clusters' services call each other.
 ## 14.5 Network Policies {#sec-network-policies}
 
 Network policies decide which workloads may talk to which. This section describes how solutions use
-them.
+them. Figure 14.5 starts from default deny and allows only the calls the design needs.
 
-![Figure 14.5 — Network policies: default deny, then allow the calls the design needs](../../assets/diagrams/rendered/ch14-netpol.png){#fig-14-5 width="72%"}
+![Figure 14.5 — Network policies: default deny, then allow the calls the design needs](../../assets/diagrams/rendered/ch14-netpol.png){#fig-14-5 width="100%"}
 
 ### 14.5.1 Network Policies
 
@@ -525,10 +526,12 @@ data by the end of year 3. Peak season started in month 22, and no release freez
 | 4 | Mutual TLS strict per namespace, after flow checks | 8 weeks |
 | 5 | Layer 7 routing only for services needing canary releases | Ongoing |
 
-**Decisions.** Teams kept releasing during every stage. Strict mode needed a flow check showing no
-plain-text callers.
+: Stages of the retailer's service mesh rollout
 
-![Figure 14.6 — Mesh rollout in stages. Dashed arrows: the strict-mode outage and the added check](../../assets/diagrams/rendered/ch14-meshrollout.png){#fig-14-6 width="25%"}
+**Decisions.** Teams kept releasing during every stage. Strict mode needed a flow check showing no
+plain-text callers. Figure 14.6 shows the staged rollout, the strict-mode outage and the added check.
+
+![Figure 14.6 — Mesh rollout in stages. Dashed arrows: the strict-mode outage and the added check](../../assets/diagrams/rendered/ch14-meshrollout.png){#fig-14-6 width="100%"}
 
 **Failure scenario.** Strict mode on the inventory namespace broke a monthly stock reconciliation
 export to replenishment. The export job ran in the data platform's cluster, outside the mesh, and
@@ -571,10 +574,10 @@ strict mode by month 24, without a release freeze. Two exceptions remained and c
 
 ## 14.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}):
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture):
   segmentation and east-west controls.
-- *Security Architecture Handbook*, Chapter 10 (Zero Trust Architecture in Depth) ({SEC:10}):
+- *Security Architecture Handbook*, {SEC:10} (Zero Trust Architecture in Depth):
   identity-based trust.
-- *Software Architecture Handbook*, Chapter 15 (Distributed Workflows and Resilience) ({SW:15}):
+- *Software Architecture Handbook*, {SW:15} (Distributed Workflows and Resilience):
   resilient calls between services.
 - [NIST SP 800-204A]{source=nist-sp-800-204a}: secure microservices with a service mesh.

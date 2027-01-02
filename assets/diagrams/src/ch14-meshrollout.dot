@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; f [label="Flows observed"]; p [label="Default deny\npolicies"]; m [class="focal", label="Mutual TLS\npermissive, then\nstrict"]; x [label="Strict on inventory:\nmonthly export from\nanother cluster fails"]; c [label="Fix: callers from\nflows checked\nbefore strict"]; f -> p; p -> m; m -> x [style=dashed]; x -> c [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ f [class="titled", label="Observe flows\nthen a 35-day window"];
+ p [class="titled", label="Default deny policies"];
+ m [class="focal titled", label="Mutual TLS\npermissive, then strict;\n38 services by month 24"];
+ x [class="titled", label="Strict on inventory\nmonthly export from another\ncluster fails for 40 minutes"];
+ c [class="titled", label="Fix\nwindow of 35 days; outside callers\nget identities or an exception"];
+ f -> p; p -> m; m -> x [style=dashed]; x -> c [style=dashed];
+ {rank=same; m; x}
 }

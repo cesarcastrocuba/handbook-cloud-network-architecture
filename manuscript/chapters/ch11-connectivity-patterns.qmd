@@ -31,9 +31,9 @@ a failure behaviour and a DNS design, tested in each region the solution uses.
 ## 11.1 Peering and Transit {#sec-peering-and-transit}
 
 Networks inside clouds connect by peering or through transit hubs. This section describes the
-options and when each fits.
+options and when each fits. Figure 11.1 shows the regional hub routing between spokes through three route tables, with no route between production and non-production.
 
-![Figure 11.1 — Peering and transit: direct pairs versus a hub that routes between many networks](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="39%"}
+![Figure 11.1 — Transit through a regional hub: three route tables, and no route between production and non-production](../../assets/diagrams/rendered/ch11-transit.png){#fig-11-1 width="100%"}
 
 ### 11.1.1 Network Peering
 
@@ -128,9 +128,9 @@ Decide how two high-traffic networks in the same region should connect.
 ## 11.2 Private Endpoints and Private Service Access {#sec-private-endpoints}
 
 Managed services have public endpoints by default. This section describes how to reach them
-privately.
+privately. Figure 11.2 shows the private endpoint, private DNS and disabled public access of a managed service.
 
-![Figure 11.2 — Private access to a managed service: endpoint in the solution's subnet, private DNS, public access disabled](../../assets/diagrams/rendered/ch11-private.png){#fig-11-2 width="51%"}
+![Figure 11.2 — Private access to a managed service: endpoint in the solution's subnet, private DNS, public access disabled](../../assets/diagrams/rendered/ch11-private.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Private Endpoints
 
@@ -226,9 +226,9 @@ Decide where to place private endpoints for a widely used managed service.
 ## 11.3 Site-to-Site and User VPNs {#sec-vpns}
 
 VPNs carry private traffic over public networks. This section describes their roles in solution
-designs.
+designs. Figure 11.3 shows how the 14 partner links split between gateway APIs and exchange links, and the temporary tunnel they replaced.
 
-![Figure 11.3 — VPN roles: site-to-site tunnels for networks, user VPNs for people, each with limits](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="49%"}
+![Figure 11.3 — Partner connectivity: APIs through gateways, exchange links, and a temporary site-to-site IPsec tunnel](../../assets/diagrams/rendered/ch11-vpn.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Site-to-Site VPNs
 
@@ -323,9 +323,9 @@ Decide how a partner should reach a solution.
 ## 11.4 Zero Trust Network Access {#sec-zero-trust-network-access}
 
 Zero trust network access gives people access to applications rather than networks. This section
-describes how solutions use it.
+describes how solutions use it. Figure 11.4 shows identity, device and policy deciding access per application.
 
-![Figure 11.4 — Zero trust network access: identity, device and policy decide access per application](../../assets/diagrams/rendered/ch11-ztna.png){#fig-11-4 width="69%"}
+![Figure 11.4 — Zero trust network access: identity, device and policy decide access per application](../../assets/diagrams/rendered/ch11-ztna.png){#fig-11-4 width="100%"}
 
 ### 11.4.1 Principles of Zero Trust Access
 
@@ -365,8 +365,7 @@ The design states which applications are published and to whom.
 
 **What it includes.** Privileged access management with just-in-time elevation. Session recording.
 Access through the zero trust service or a bastion service, not a general VPN. Break-glass paths for
-emergencies. The *Security Architecture Handbook*, Chapter 7 (Authorization and Access Governance)
-({SEC:7}), covers privileged access.
+emergencies. The *Security Architecture Handbook*, {SEC:7} (Authorization and Access Governance), covers privileged access.
 
 **Why it is needed.** Administrators on a general VPN have broad network reach and broad privileges
 at once. Separating the network path from privilege elevation limits both.
@@ -398,11 +397,11 @@ date. Measurement of remaining VPN use.
 **Why it is needed.** Some applications do not fit zero trust access easily, such as those using odd
 protocols. Keep a small, time-boxed VPN for them rather than delaying everyone.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Zero trust access services | [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Prisma SASE]{product=prisma-sase}, [Zscaler Zero Trust Exchange]{product=zscaler-zero-trust-exchange} | Points of presence, device checks, protocol support and bundling with other security services differ |
+
+: Market examples of zero trust access services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -430,9 +429,9 @@ Decide how remote administrators reach production systems.
 ## 11.5 Dedicated Links in Solution Designs {#sec-dedicated-links}
 
 Dedicated links carry heavy or critical traffic between sites and clouds. This section describes how
-solutions depend on them.
+solutions depend on them. Figure 11.5 shows two locations and two paths with known capacity and failover.
 
-![Figure 11.5 — Dedicated links in a solution: two locations, two paths, known capacity and failover](../../assets/diagrams/rendered/ch11-links.png){#fig-11-5 width="53%"}
+![Figure 11.5 — Dedicated links in a solution: two locations, two paths, known capacity and failover](../../assets/diagrams/rendered/ch11-links.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 When Solutions Need Dedicated Links
 
@@ -487,8 +486,8 @@ encrypted by default.
 Application-level TLS in all cases. Key management for link encryption.
 
 **Why it is needed.** Private does not mean encrypted. The retailer's strategy required encryption
-on all WAN links, including private circuits (the *Security Architecture Handbook*, Chapter 11
-(Network Security Architecture) ({SEC:11})).
+on all WAN links, including private circuits (the *Security Architecture Handbook*, {SEC:11}
+(Network Security Architecture)).
 
 ### 11.5.5 Solution Dependencies on Links
 
@@ -543,10 +542,12 @@ regions.
 | Applications to gateway | Shared private endpoint in each hub | Private zone for the gateway name |
 | Agents to gateway | Same shared endpoint, separate policy | Same zone |
 
-**Decisions.** Both model sources used private paths. The gateway's fallback route pointed to the
-private endpoint in the second region.
+: The retailer's private paths to model providers
 
-![Figure 11.6 — Private paths to model endpoints. Dashed arrows: the DNS gap found in the fallback test and its fix](../../assets/diagrams/rendered/ch11-models.png){#fig-11-6 width="50%"}
+**Decisions.** Both model sources used private paths. The gateway's fallback route pointed to the
+private endpoint in the second region. Figure 11.6 shows the private paths to model endpoints and the DNS gap found in the fallback test.
+
+![Figure 11.6 — Private paths to model endpoints. Dashed arrows: the DNS gap found in the fallback test and its fix](../../assets/diagrams/rendered/ch11-models.png){#fig-11-6 width="100%"}
 
 **Failure scenario.** In the first fallback test, the gateway in the second region could not reach
 its models. The private DNS zone for the model service was linked only to the first region's
@@ -591,10 +592,10 @@ under a minute.
 
 ## 11.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   connectivity in solution designs.
-- *Security Architecture Handbook*, Chapter 10 (Zero Trust Architecture in Depth) ({SEC:10}): zero
+- *Security Architecture Handbook*, {SEC:10} (Zero Trust Architecture in Depth): zero
   trust principles and architecture.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): network
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): network
   segmentation and controls.
 - [NIST SP 800-207]{source=nist-sp-800-207}: zero trust architecture.

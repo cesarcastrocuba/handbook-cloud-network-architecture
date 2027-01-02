@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; b [label="Account guardrails:\nwhat nobody may do"]; r [class="focal", label="Roles per task:\ndeploy, operate,\nread"]; j [label="Just-in-time\nelevation for\nadmin tasks"]; l [label="Logs and reviews"]; b -> r; r -> j; j -> l;
+digraph G {
+ rankdir=LR; newrank=true;
+ b [class="titled", label="Organization guardrails\nno disabling logs, no other\nregions, no landing zone changes"];
+ p [class="focal titled", label="Pipeline\nall production changes"];
+ o [class="titled", label="Operator\nelevates for incidents only"];
+ r [label="Read-only"];
+ g [class="titled", label="Break-glass\nalerts on every use"];
+ w [class="titled", label="Workload roles\none per service"];
+ b -> p; b -> o; b -> r; b -> g; b -> w;
+ {rank=same; p; o; r; g; w}
 }

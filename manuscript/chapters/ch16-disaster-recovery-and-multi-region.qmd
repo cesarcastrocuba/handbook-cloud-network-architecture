@@ -32,9 +32,9 @@ to full rebuild.
 ## 16.1 Recovery Objectives in Design {#sec-recovery-objectives}
 
 Recovery objectives set how fast a service must return and how much data it may lose. This section
-describes how they shape designs.
+describes how they shape designs. Figure 16.1 leads from business tolerance to design and test.
 
-![Figure 16.1 — Recovery objectives: from business tolerance to design and test](../../assets/diagrams/rendered/ch16-objectives.png){#fig-16-1 width="33%"}
+![Figure 16.1 — Recovery objectives: from business tolerance to design and test](../../assets/diagrams/rendered/ch16-objectives.png){#fig-16-1 width="100%"}
 
 ### 16.1.1 Recovery Time and Recovery Point
 
@@ -133,9 +133,9 @@ Decide the recovery objective for a tier 1 solution in a regional failure.
 ## 16.2 Recovery Topologies {#sec-recovery-topologies}
 
 Recovery topologies describe how much of a solution runs in the recovery region before a disaster.
-This section compares them.
+This section compares them. Figure 16.2 orders the recovery topologies from cheapest to fastest.
 
-![Figure 16.2 — Recovery topologies from cheapest to fastest](../../assets/diagrams/rendered/ch16-topologies.png){#fig-16-2 width="25%"}
+![Figure 16.2 — Recovery topologies from cheapest to fastest](../../assets/diagrams/rendered/ch16-topologies.png){#fig-16-2 width="100%"}
 
 ### 16.2.1 Backup and Restore
 
@@ -203,12 +203,12 @@ order that brings components up in dependency order.
 **Why it is needed.** A whole solution in one topology either costs too much or recovers too slowly.
 Per-component choices give most of the speed for much less.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud recovery services | [AWS Elastic Disaster Recovery]{product=aws-elastic-disaster-recovery}, [Azure Site Recovery]{product=azure-site-recovery}, Google Cloud [Backup and DR Service]{product=google-backup-and-dr} | Supported workloads, replication method and recovery orchestration differ |
 | Kubernetes backup and recovery | [Velero]{product=velero}, [Veeam Kasten]{product=veeam-kasten} | Application awareness, storage support and immutability features differ |
+
+: Market examples of recovery and Kubernetes backup services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -236,9 +236,9 @@ Decide the topology for a tier 1 checkout service.
 ## 16.3 Immutable Backups and Rebuilding after Ransomware {#sec-immutable-backups}
 
 Attacks that reach production accounts can also reach their backups and replicas. This section
-describes how to recover from them.
+describes how to recover from them. Figure 16.3 shows immutable copies in a separate domain and a rebuild from code in a clean environment.
 
-![Figure 16.3 — Recovery from attack: immutable copies in a separate domain, rebuild from code in a clean environment](../../assets/diagrams/rendered/ch16-vault.png){#fig-16-3 width="24%"}
+![Figure 16.3 — Recovery from attack: immutable copies in a separate domain, rebuild from code in a clean environment](../../assets/diagrams/rendered/ch16-vault.png){#fig-16-3 width="100%"}
 
 ### 16.3.1 Why Replication Is Not Enough
 
@@ -308,8 +308,8 @@ systems are rebuilt.
 taking. Priority lists for which services return first. Decisions approved by the board.
 
 **Why it is needed.** Recovery from attack takes about a day even with good preparation. Bridges
-decide whether the business survives that day. The *Security Architecture Handbook*, Chapter 21
-(Cyber Resilience Architecture) ({SEC:21}), describes vaults and clean rooms.
+decide whether the business survives that day. The *Security Architecture Handbook*, {SEC:21}
+(Cyber Resilience Architecture), describes vaults and clean rooms.
 
 **Example.** The retailer's recovery vault ran in a separate cloud organization with immutable
 copies kept for 35 days. Production credentials had no rights in the vault.
@@ -333,9 +333,9 @@ Decide where immutable copies of a tier 1 solution are kept.
 ## 16.4 Data Replication across Regions {#sec-data-replication}
 
 Data is the hardest part of multi-region design. This section describes replication options and
-their consequences.
+their consequences. Figure 16.4 shows synchronous replication within the region and asynchronous between regions.
 
-![Figure 16.4 — Replication across regions: synchronous within the region, asynchronous between regions](../../assets/diagrams/rendered/ch16-replication.png){#fig-16-4 width="81%"}
+![Figure 16.4 — Replication across regions: synchronous within the region, asynchronous between regions](../../assets/diagrams/rendered/ch16-replication.png){#fig-16-4 width="100%"}
 
 ### 16.4.1 Synchronous and Asynchronous Replication
 
@@ -427,9 +427,9 @@ Decide how a tier 1 database replicates to its recovery region.
 
 ## 16.5 Testing Recovery {#sec-testing-recovery}
 
-Recovery plans are hypotheses until tested. This section describes how to test them.
+Recovery plans are hypotheses until tested. This section describes how to test them. Figure 16.5 orders the recovery tests from restore checks to full rebuild.
 
-![Figure 16.5 — Recovery tests from restore checks to full rebuild](../../assets/diagrams/rendered/ch16-tests.png){#fig-16-5 width="24%"}
+![Figure 16.5 — Recovery tests from restore checks to full rebuild](../../assets/diagrams/rendered/ch16-tests.png){#fig-16-5 width="100%"}
 
 ### 16.5.1 Restore Tests
 
@@ -522,8 +522,7 @@ Decide how often a tier 1 solution tests regional failover.
 **Context and constraints.** In year 3 the security team ran a rebuild exercise for the order
 platform. The scenario assumed that an attacker held administrator rights in the production
 organization. Replicas and production backups could not be trusted. The objective was a working
-order platform within 24 hours, built only from the vault (the *Security Architecture Handbook*,
-Chapter 21 (Cyber Resilience Architecture) ({SEC:21})).
+order platform within 24 hours, built only from the vault (the *Security Architecture Handbook*, {SEC:21} (Cyber Resilience Architecture)).
 
 **Approach.** The architect listed what the rebuild needed and where each item came from.
 
@@ -536,10 +535,12 @@ Chapter 21 (Cyber Resilience Architecture) ({SEC:21})).
 | Identity | Recovery identity tenant with break-glass accounts |
 | Pipelines | Pipeline definitions from the vault, runners in the clean accounts |
 
-**Decisions.** Nothing could be pulled from production during the rebuild. Bridges kept stores and
-warehouses running.
+: What the retailer's rebuild needed and where it came from
 
-![Figure 16.6 — Rebuild from the vault. Dashed arrows: the registry dependency found in the first exercise and its fix](../../assets/diagrams/rendered/ch16-rebuild.png){#fig-16-6 width="24%"}
+**Decisions.** Nothing could be pulled from production during the rebuild. Bridges kept stores and
+warehouses running. Figure 16.6 follows the rebuild from the vault and the registry dependency found in the first exercise.
+
+![Figure 16.6 — Rebuild from the vault. Dashed arrows: the registry dependency found in the first exercise and its fix](../../assets/diagrams/rendered/ch16-rebuild.png){#fig-16-6 width="100%"}
 
 **Failure scenario.** The first exercise, in month 27, took 34 hours. The infrastructure code was in
 the vault, but the cluster manifests pointed to the production container registry. The team rebuilt
@@ -583,11 +584,11 @@ the rebuild time and two tolerances: the stores' two hours offline and online or
 
 ## 16.8 Further Reading
 
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}): data
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery): data
   recovery in depth.
-- *Security Architecture Handbook*, Chapter 21 (Cyber Resilience Architecture) ({SEC:21}): vaults,
+- *Security Architecture Handbook*, {SEC:21} (Cyber Resilience Architecture): vaults,
   clean rooms and recovery from attack.
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   recovery in solution designs.
 - [ISO 22301]{source=iso-22301}: business continuity management systems.
 - [NIST SP 800-34 Rev. 1]{source=nist-sp-800-34r1}: contingency planning for information systems.

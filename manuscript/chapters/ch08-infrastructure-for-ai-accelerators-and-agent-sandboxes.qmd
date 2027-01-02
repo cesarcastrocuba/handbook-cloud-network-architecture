@@ -32,9 +32,9 @@ models and shared platforms where they suffice.
 ## 8.1 Accelerators and Instance Families {#sec-accelerators}
 
 Accelerators run the matrix arithmetic of AI far faster than general processors. This section
-describes their kinds and how to obtain them in the cloud.
+describes their kinds and how to obtain them in the cloud. Figure 8.1 shows the kinds of accelerator, instance families and ways to obtain capacity.
 
-![Figure 8.1 — Accelerators in the cloud: kinds, instance families and ways to obtain capacity](../../assets/diagrams/rendered/ch08-accel.png){#fig-8-1 width="68%"}
+![Figure 8.1 — Accelerators in the cloud: kinds, instance families and ways to obtain capacity](../../assets/diagrams/rendered/ch08-accel.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 Kinds of Accelerators
 
@@ -105,12 +105,12 @@ and residency.
 **Why it is needed.** Many workloads need no dedicated accelerators at all, because a managed model
 service runs the model. Start by asking whether the enterprise must run the model itself.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | GPUs and AI accelerators from chip vendors | [AMD Instinct]{product=amd-instinct}, [NVIDIA data centre GPUs]{product=nvidia-data-center-gpus} | Memory, interconnect and software ecosystem differ |
 | Provider-designed AI chips | [AWS Trainium]{product=aws-trainium}, [Google Cloud TPU]{product=google-cloud-tpu} | Available only in one provider's cloud; software support differs |
+
+: Market examples of AI accelerators (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -138,9 +138,9 @@ Decide how to secure accelerator capacity for a seasonal peak.
 ## 8.2 Serving Models: Placement and Scaling {#sec-serving-models}
 
 Serving runs a model so that applications can call it. This section describes whether to buy or
-build serving, where to place it and how it scales.
+build serving, where to place it and how it scales. Figure 8.2 compares managed model services with self-served models behind a gateway.
 
-![Figure 8.2 — Serving models: managed model services or self-served models behind a gateway](../../assets/diagrams/rendered/ch08-serving.png){#fig-8-2 width="51%"}
+![Figure 8.2 — Serving models: managed model services or self-served models behind a gateway](../../assets/diagrams/rendered/ch08-serving.png){#fig-8-2 width="100%"}
 
 ### 8.2.1 Managed Model Services
 
@@ -181,8 +181,7 @@ models, enforcing access, routing, limits and logging.
 
 **What it includes.** Authentication of callers and per-use-case limits. Routing to managed or
 self-served models. Fallback routes when a model or region is unavailable. Usage and cost records.
-Placement in the AI platform account with private connectivity. The *Enterprise AI Governance
-Handbook*, Chapter 16 (Shared AI Platform Strategy) ({AIG:16}), covers the gateway as a platform.
+Placement in the AI platform account with private connectivity. The *Enterprise AI Governance Handbook*, {AIG:16} (Shared AI Platform Strategy), covers the gateway as a platform.
 
 **Why it is needed.** The gateway is a single path for every AI call, so it must be highly
 available. Run it in two regions and include it in the resilience view.
@@ -214,12 +213,12 @@ throughput for steady base load plus on-demand for peaks. Quotas that cap scalin
 **Why it is needed.** Model servers scale more slowly than web services, because loading a model
 takes minutes. Keep warm capacity for interactive uses.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Open-source model servers | [KServe]{product=kserve}, [SGLang]{product=sglang}, [vLLM]{product=vllm} | Batching, supported hardware and Kubernetes integration differ |
 | Managed model catalogues | [Amazon Bedrock]{product=amazon-bedrock}, [Gemini Enterprise Agent Platform]{product=gemini-enterprise-agent-platform}, [Microsoft Foundry Models]{product=microsoft-foundry-models} | Models offered, regions, data terms and throughput options differ |
+
+: Market examples of model servers and managed model catalogues (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -247,9 +246,9 @@ Decide whether to self-serve a model.
 ## 8.3 Agent Runtimes in the Cloud {#sec-agent-runtimes}
 
 Agents plan, call tools and sometimes write code. Their runtime is where they execute and keep
-session state. This section describes the options.
+session state. This section describes the options. Figure 8.3 shows the sessions, tools, identity and state of an agent runtime.
 
-![Figure 8.3 — An agent runtime: sessions, tools, identity and state, in a managed service or on the platform](../../assets/diagrams/rendered/ch08-runtime.png){#fig-8-3 width="68%"}
+![Figure 8.3 — An agent runtime: sessions, tools, identity and state, in a managed service or on the platform](../../assets/diagrams/rendered/ch08-runtime.png){#fig-8-3 width="100%"}
 
 ### 8.3.1 What an Agent Runtime Does
 
@@ -260,8 +259,8 @@ model calls and tool calls, and keeps its state.
 
 **What it includes.** Session management and isolation between sessions. State and memory storage.
 Tool calling through gateways. Identity for the agent and for each session. Limits on time, tokens
-and actions. Logs and traces of every step. The *AI Systems Architecture Handbook*, Chapter 10
-(Agent Architecture Patterns) ({AIS:10}), covers agent design.
+and actions. Logs and traces of every step. The *AI Systems Architecture Handbook*, {AIS:10}
+(Agent Architecture Patterns), covers agent design.
 
 **Why it is needed.** Agents differ from services because their next action comes from a model, not
 from code the team wrote. The runtime must assume that any action may be wrong or manipulated.
@@ -315,8 +314,7 @@ Egress control is the infrastructure's main defence against prompt injection.
 **Purpose.** They make agents useful over time while creating new data to protect.
 
 **What it includes.** Short-term state for one session. Long-term memory across sessions. Storage in
-managed stores with encryption. Retention rules. Separation of memory per user or tenant. The *AI
-Systems Architecture Handbook*, Chapter 12 (Memory and State Architecture) ({AIS:12}), covers
+managed stores with encryption. Retention rules. Separation of memory per user or tenant. The *AI Systems Architecture Handbook*, {AIS:12} (Memory and State Architecture), covers
 design.
 
 **Why it is needed.** Agent memory is data like any other and falls under residency and retention
@@ -345,9 +343,9 @@ Decide where the enterprise's agents run.
 ## 8.4 Sandboxes for Agents: Containers, MicroVMs and Managed Services {#sec-agent-sandboxes}
 
 Agents that run code need sandboxes. This section describes the levels of isolation and how to
-choose among them.
+choose among them. Figure 8.4 orders the sandbox levels for generated code from weakest to strongest.
 
-![Figure 8.4 — Sandbox levels for agent-generated code, from weakest to strongest isolation](../../assets/diagrams/rendered/ch08-sandbox.png){#fig-8-4 width="52%"}
+![Figure 8.4 — Sandbox levels for agent-generated code, from weakest to strongest isolation](../../assets/diagrams/rendered/ch08-sandbox.png){#fig-8-4 width="100%"}
 
 ### 8.4.1 Why Agents Need Sandboxes
 
@@ -419,12 +417,12 @@ the service.
 **Why it is needed.** Managed sandboxes are quick to adopt. Data sent to them leaves the
 enterprise's accounts unless the service runs inside them, which matters for residency.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Managed agent runtimes of cloud providers | [Amazon Bedrock AgentCore Runtime]{product=amazon-bedrock-agentcore}, [Azure Container Apps dynamic sessions]{product=azure-container-apps-dynamic-sessions}, [Microsoft Foundry Agent Service]{product=microsoft-foundry-agent-service} | Session isolation, limits and integration with each provider's tools differ |
 | Sandbox platforms | [Daytona]{product=daytona}, [Docker Sandboxes]{product=docker-sandboxes}, [E2B]{product=e2b}, [Modal Sandboxes]{product=modal-sandboxes} | Hosting model, isolation technology and where data is processed differ |
+
+: Market examples of agent runtimes and sandbox platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -451,9 +449,9 @@ Decide the isolation level for an agent that runs generated code.
 ## 8.5 Cost and Capacity of AI Infrastructure {#sec-ai-cost-and-capacity}
 
 AI infrastructure is expensive and its demand is hard to forecast. This section describes how to
-manage its cost and capacity.
+manage its cost and capacity. Figure 8.5 shows model size, routing and capacity plans driving the cost of each use case.
 
-![Figure 8.5 — Cost and capacity of AI: per use case, with model size, routing and capacity plans](../../assets/diagrams/rendered/ch08-aicost.png){#fig-8-5 width="46%"}
+![Figure 8.5 — Cost and capacity of AI: per use case, with model size, routing and capacity plans](../../assets/diagrams/rendered/ch08-aicost.png){#fig-8-5 width="100%"}
 
 ### 8.5.1 Cost per Use Case
 
@@ -478,8 +476,7 @@ quality target.
 
 **What it includes.** Evaluations that compare models on the task. Routing simple tasks to small
 models and hard ones to large models. Caching repeated answers. Shorter prompts and context. Reviews
-when new models appear. The *AI Systems Architecture Handbook*, Chapter 18 (Cost Architecture)
-({AIS:18}), covers cost design.
+when new models appear. The *AI Systems Architecture Handbook*, {AIS:18} (Cost Architecture), covers cost design.
 
 **Why it is needed.** Using the largest model for every task is the most common source of waste.
 Small models handle classification and summarization well.
@@ -565,11 +562,13 @@ security architect. They compared a managed agent runtime with the enterprise's 
 | Identity | Workload identity for the agent; per-session token for the manager's store | Least privilege per session |
 | Approvals | Orders above the threshold and all tickets confirmed by the manager | Human control of actions with effects |
 
+: The retailer's agent runtime design
+
 **Decisions.** The agent ran on the platform rather than a managed runtime, because its tools were
 internal APIs behind private endpoints. Each session received a token exchanged for the manager's
-store only.
+store only. Figure 8.6 shows the agent's runtime and the shared token found in the pilot.
 
-![Figure 8.6 — The store operations agent's runtime. Dashed arrows: the shared token found in the pilot and its fix](../../assets/diagrams/rendered/ch08-agent.png){#fig-8-6 width="67%"}
+![Figure 8.6 — The store operations agent's runtime. Dashed arrows: the shared token found in the pilot and its fix](../../assets/diagrams/rendered/ch08-agent.png){#fig-8-6 width="100%"}
 
 **Failure scenario.** In the second pilot week, the ticket tool still used a shared service token
 with access to every store. A manager pasted a supplier message that named other store numbers, and
@@ -614,11 +613,11 @@ platform's pattern for agents that act on store systems.
 
 ## 8.8 Further Reading
 
-- *AI Systems Architecture Handbook*, Chapter 4 (Model Selection and Sourcing) ({AIS:4}): choosing
+- *AI Systems Architecture Handbook*, {AIS:4} (Model Selection and Sourcing): choosing
   and sourcing models.
-- *AI Systems Architecture Handbook*, Chapter 17 (Performance, Latency and Capacity) ({AIS:17}):
+- *AI Systems Architecture Handbook*, {AIS:17} (Performance, Latency and Capacity):
   capacity of AI systems.
-- *AI Software Engineering Handbook*, Chapter 19 (The Developer Platform for Agents) ({AIE:19}):
+- *AI Software Engineering Handbook*, {AIE:19} (The Developer Platform for Agents):
   sandboxes for coding agents.
-- *Enterprise AI Governance Handbook*, Chapter 16 (Shared AI Platform Strategy) ({AIG:16}): the
+- *Enterprise AI Governance Handbook*, {AIG:16} (Shared AI Platform Strategy): the
   shared AI platform and its gateway.

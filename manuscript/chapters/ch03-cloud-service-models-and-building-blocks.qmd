@@ -30,9 +30,9 @@ one that meets the solution's requirements and constraints.
 ## 3.1 IaaS, PaaS, Serverless and SaaS {#sec-service-models}
 
 Cloud services are grouped by how much of the stack the provider runs. This section describes the
-models and what each leaves to the customer.
+models and what each leaves to the customer. Figure 3.1 draws the line above which the customer runs the stack in each service model.
 
-![Figure 3.1 — Service models by how much of the stack the provider runs; the customer runs everything above the line](../../assets/diagrams/rendered/ch03-models.png){#fig-3-1 width="26%"}
+![Figure 3.1 — Service models by how much of the stack the provider runs; the customer runs everything above the line](../../assets/diagrams/rendered/ch03-models.png){#fig-3-1 width="100%"}
 
 ### 3.1.1 Infrastructure as a Service
 
@@ -133,9 +133,9 @@ Decide the default service model for new components.
 ## 3.2 Regions, Zones and Edge Locations {#sec-regions-zones-edge}
 
 Cloud services run in places with defined failure boundaries. This section describes regions, zones
-and edge locations and how designs use them.
+and edge locations and how designs use them. Figure 3.2 shows a region with three zones and the edge locations in front of it.
 
-![Figure 3.2 — Regions contain zones; edge locations sit near users. Failure domains from small to large](../../assets/diagrams/rendered/ch03-regions.png){#fig-3-2 width="54%"}
+![Figure 3.2 — Regions contain zones with separate power and network; edge locations sit near users](../../assets/diagrams/rendered/ch03-regions.png){#fig-3-2 width="100%"}
 
 ### 3.2.1 Regions
 
@@ -228,9 +228,9 @@ Decide how many zones a production service should use.
 ## 3.3 Managed Services and Shared Responsibility {#sec-shared-responsibility}
 
 Every cloud service splits work between provider and customer. This section describes the split and
-how to make it explicit in a design.
+how to make it explicit in a design. Figure 3.3 shows the responsibility split moving upward as services become more managed.
 
-![Figure 3.3 — Shared responsibility: the split moves upward as services become more managed](../../assets/diagrams/rendered/ch03-shared.png){#fig-3-3 width="24%"}
+![Figure 3.3 — Shared responsibility: the split moves upward as services become more managed](../../assets/diagrams/rendered/ch03-shared.png){#fig-3-3 width="100%"}
 
 ### 3.3.1 The Shared Responsibility Model
 
@@ -327,9 +327,9 @@ Decide who owns customer-side tasks for shared managed services.
 ## 3.4 Service Limits and Quotas {#sec-limits-and-quotas}
 
 Every cloud service has limits, some adjustable and some fixed. This section describes how to find
-them, design around them and manage them.
+them, design around them and manage them. Figure 3.4 shows limits found, designed within and watched before they bite.
 
-![Figure 3.4 — Limits and quotas: find them, design within them and watch them before they bite](../../assets/diagrams/rendered/ch03-quotas.png){#fig-3-4 width="48%"}
+![Figure 3.4 — Limits and quotas: find them, design within them and watch them before they bite](../../assets/diagrams/rendered/ch03-quotas.png){#fig-3-4 width="100%"}
 
 ### 3.4.1 Service Limits
 
@@ -422,9 +422,9 @@ Decide how to handle a fixed limit that the expected load will exceed.
 ## 3.5 Choosing the Level of Abstraction {#sec-choosing-abstraction}
 
 The choice of service level shapes operations, cost and portability for years. This section
-describes a method for choosing it.
+describes a method for choosing it. Figure 3.5 picks the highest level of abstraction that meets the requirements.
 
-![Figure 3.5 — Choosing the level of abstraction: highest level that meets requirements and constraints](../../assets/diagrams/rendered/ch03-choose.png){#fig-3-5 width="45%"}
+![Figure 3.5 — Choosing the level of abstraction: highest level that meets requirements and constraints](../../assets/diagrams/rendered/ch03-choose.png){#fig-3-5 width="100%"}
 
 ### 3.5.1 Highest Level That Fits
 
@@ -534,11 +534,13 @@ three-week spike.
 | Self-run cluster on Kubernetes | High | 85 plus about 0.7 of an engineer | Upgrades and scaling stay with the team |
 | Current self-run cluster on virtual machines | High | 95 plus about 0.7 of an engineer | Two failures in year 1 |
 
+: Options for the retailer's product search
+
 **Decisions.** The team chose the managed search service in two zones of each EU region. Product
 data stayed in the retailer's accounts. A design record noted the shard limit and set a partition
-plan by country if the index grew past 70 % of it.
+plan by country if the index grew past 70 % of it. Figure 3.6 follows search to a managed service and the quota found at the first seasonal reindex.
 
-![Figure 3.6 — Moving search to a managed service. Dashed arrows: the quota found during the first seasonal reindex and its fix](../../assets/diagrams/rendered/ch03-search.png){#fig-3-6 width="25%"}
+![Figure 3.6 — Moving search to a managed service. Dashed arrows: the quota found during the first seasonal reindex and its fix](../../assets/diagrams/rendered/ch03-search.png){#fig-3-6 width="100%"}
 
 **Failure scenario.** In early December the team rebuilt the index for the new season. The rebuild
 needed a second copy of the index for a few hours. It hit the account's quota on search instances,
@@ -582,9 +584,9 @@ seasons.
 
 ## 3.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   service models in solution design.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): enterprise
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): enterprise
   choices on providers and platforms.
 - [NIST SP 800-145]{source=nist-sp-800-145}: the service and deployment models.
 - [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1}: cloud computing vocabulary.

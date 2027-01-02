@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Invoices: parallel\nrun, then switch"]; f [class="focal", label="File transfer:\nmanaged service,\ncarrier by carrier"]; r [label="Machines read-only,\nstopped, removed"]; x [label="One carrier's\nfirewall allows only\nthe old address"]; g [label="Fix: new addresses\nsent with notice;\npartner checklist"]; i -> r; f -> r; f -> x [style=dashed]; x -> g [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ i [class="titled", label="Invoices\nboth paths compared\nfor a month"];
+ f [class="focal titled", label="Carrier file transfer\nmanaged service,\ncarrier by carrier"];
+ r [class="titled", label="Last virtual machines removed\nmonth 34; about EUR 2,300\na month saved"];
+ x [class="titled", label="One carrier's firewall\nallowed only the old address;\nmanifests failed for a day"];
+ g [class="titled", label="Fix\nnew addresses, certificates,\nprotocols sent and confirmed"];
+ i -> r; f -> r; f -> x [style=dashed]; x -> g [style=dashed];
+ {rank=same; i; f}
 }

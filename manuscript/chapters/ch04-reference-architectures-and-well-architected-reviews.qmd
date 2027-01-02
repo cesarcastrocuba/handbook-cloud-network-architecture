@@ -31,9 +31,9 @@ continuously.
 ## 4.1 Reference Architectures {#sec-reference-architectures}
 
 A reference architecture describes a proven design for a class of solutions. This section describes
-their kinds, contents and use.
+their kinds, contents and use. Figure 4.1 orders the kinds of reference architecture, from provider guidance to the enterprise's own.
 
-![Figure 4.1 — Kinds of reference architecture, from provider guidance to the enterprise's own designs](../../assets/diagrams/rendered/ch04-refs.png){#fig-4-1 width="54%"}
+![Figure 4.1 — Kinds of reference architecture, from provider guidance to the enterprise's own designs](../../assets/diagrams/rendered/ch04-refs.png){#fig-4-1 width="100%"}
 
 ### 4.1.1 Kinds of Reference Architecture
 
@@ -130,9 +130,9 @@ Decide how many enterprise reference designs to maintain.
 ## 4.2 The Well-Architected Frameworks {#sec-well-architected-frameworks}
 
 The large cloud providers publish frameworks of questions and practices for good cloud designs. This
-section describes what they share and how to use them.
+section describes what they share and how to use them. Figure 4.2 shows the pillars the well-architected frameworks share.
 
-![Figure 4.2 — Pillars common to the well-architected frameworks, each with questions and practices](../../assets/diagrams/rendered/ch04-pillars.png){#fig-4-2 width="46%"}
+![Figure 4.2 — Pillars common to the well-architected frameworks, each with questions and practices](../../assets/diagrams/rendered/ch04-pillars.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 What the Frameworks Are
 
@@ -229,9 +229,9 @@ Decide which framework to use for solution reviews.
 ## 4.3 Running a Well-Architected Review {#sec-running-a-review}
 
 A review is worth the findings it produces and the fixes that follow. This section describes how to
-run one efficiently.
+run one efficiently. Figure 4.3 follows a review from scope to ranked findings with owners.
 
-![Figure 4.3 — A well-architected review from scope to ranked, owned findings](../../assets/diagrams/rendered/ch04-review.png){#fig-4-3 width="23%"}
+![Figure 4.3 — A well-architected review from scope to ranked, owned findings](../../assets/diagrams/rendered/ch04-review.png){#fig-4-3 width="100%"}
 
 ### 4.3.1 When to Review
 
@@ -323,9 +323,9 @@ Decide who facilitates well-architected reviews.
 ## 4.4 Architecture Fitness Functions for Infrastructure {#sec-fitness-functions}
 
 Reviews check a design at a moment. Fitness functions check it all the time. This section describes
-how to write and run them for infrastructure.
+how to write and run them for infrastructure. Figure 4.4 turns design rules into automated checks with owners and thresholds.
 
-![Figure 4.4 — Fitness functions: design rules become automated checks with owners and thresholds](../../assets/diagrams/rendered/ch04-fitness.png){#fig-4-4 width="41%"}
+![Figure 4.4 — Fitness functions: design rules become automated checks with owners and thresholds](../../assets/diagrams/rendered/ch04-fitness.png){#fig-4-4 width="100%"}
 
 ### 4.4.1 What a Fitness Function Is
 
@@ -337,7 +337,7 @@ automated check that measures how well a system meets a chosen architectural cha
 **What it includes.** The rule it checks, such as three zones for production clusters. The
 measurement, from code, accounts or monitoring. A threshold. An owner. A mode: block a change, warn,
 or report. The idea comes from
-[*Building Evolutionary Architectures*]{source=ford-2022-building-evolutionary-architectures}.
+*[Building Evolutionary Architectures]{source=ford-2022-building-evolutionary-architectures}*.
 
 **Why it is needed.** Infrastructure suits fitness functions well, because its configuration can be
 read by machines. Most design rules on placement, exposure and redundancy can be checked
@@ -416,9 +416,9 @@ Decide when a fitness function should block changes.
 ## 4.5 From Findings to Improvements {#sec-findings-to-improvements}
 
 Findings matter only when they lead to changes. This section describes how to turn review and
-fitness findings into improvements.
+fitness findings into improvements. Figure 4.5 shows findings ranked, planned, fixed, verified and shared.
 
-![Figure 4.5 — From findings to improvements: rank, plan, fix, verify and share](../../assets/diagrams/rendered/ch04-improve.png){#fig-4-5 width="25%"}
+![Figure 4.5 — From findings to improvements: rank, plan, fix, verify and share](../../assets/diagrams/rendered/ch04-improve.png){#fig-4-5 width="100%"}
 
 ### 4.5.1 A Findings Backlog
 
@@ -511,7 +511,7 @@ Decide how to handle high-risk findings that compete with feature work.
 
 **Context and constraints.** In month 19 the retailer reviewed its checkout platform, part of the
 order platform built in year 1 (Chapter 1). Checkout handled about 38,000 orders a day and 190,000
-on Black Friday (the *Data Architecture Handbook*, Chapter 3 (Choosing Data Stores) ({DA:3})). It
+on Black Friday (the *Data Architecture Handbook*, {DA:3} (Choosing Data Stores)). It
 supported online ordering, with a 4-hour impact tolerance.
 
 **Approach.** A peer architect from the data platform facilitated. The review used the primary
@@ -528,12 +528,14 @@ of incidents since go-live and cost data.
 | Operations | 4 | 1 | Failover runbook steps not automated |
 | Sustainability | 2 | 0 | Batch reports run at peak grid intensity hours |
 
+: Findings of the retailer's architecture review by pillar
+
 **Decisions.** The four high findings were scheduled before the next peak season. Three became
 fitness functions: zone spread of every endpoint, role scope per table and automated failover steps.
 The cost finding led to a standby cluster with a third of the primary's nodes, scaled up on
-failover.
+failover. Figure 4.6 gives the checkout review's counts and the finding left open.
 
-![Figure 4.6 — Reviewing checkout: 24 findings, 4 high, 3 new fitness functions. Dashed arrows: the finding left open and its consequence](../../assets/diagrams/rendered/ch04-checkout.png){#fig-4-6 width="48%"}
+![Figure 4.6 — Reviewing checkout: 24 findings, 4 high, 3 new fitness functions. Dashed arrows: the finding left open and its consequence](../../assets/diagrams/rendered/ch04-checkout.png){#fig-4-6 width="100%"}
 
 **Failure scenario.** The growth in database queries per checkout was rated medium and left for the
 next year. In December the checkout database step took 380 ms at peak, against its 150 ms budget,
@@ -577,7 +579,7 @@ standby cluster cut checkout's recovery capacity cost by about half. The review 
 
 ## 4.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 6 (Architecture Evaluation) ({SA:6}): methods for
+- *Solutions Architecture Handbook*, {SA:6} (Architecture Evaluation): methods for
   evaluating designs.
 - [AWS Well-Architected Framework]{source=aws-well-architected-framework}: pillars, questions and
   lenses.
@@ -585,5 +587,5 @@ standby cluster cut checkout's recovery capacity cost by about half. The review 
   guidance.
 - [Google Cloud Well-Architected Framework]{source=google-cloud-well-architected}: pillars and
   perspectives.
-- [*Building Evolutionary Architectures*]{source=ford-2022-building-evolutionary-architectures}:
+- *[Building Evolutionary Architectures]{source=ford-2022-building-evolutionary-architectures}*:
   fitness functions.

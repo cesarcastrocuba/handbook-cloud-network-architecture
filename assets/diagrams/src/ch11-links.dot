@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; c1 [label="Colocation hub 1"]; c2 [label="Colocation hub 2"]; p1 [class="focal", label="Provider location A"]; p2 [label="Provider location B"]; r [label="Regional hubs"]; c1 -> p1; c1 -> p2; c2 -> p1; c2 -> p2; p1 -> r; p2 -> r;
+digraph G {
+ rankdir=TB; newrank=true;
+ c1 [class="titled", label="Colocation hub 1\ntwo 10 Gbit/s interconnects,\nencrypted"];
+ c2 [class="titled", label="Colocation hub 2\ntwo 10 Gbit/s interconnects,\nencrypted"];
+ p1 [class="titled", label="Provider location A"];
+ p2 [class="titled", label="Provider location B"];
+ r [class="focal titled", label="Regional hubs\nwarehouse systems reach\nthe order platform"];
+ c1 -> p1; c1 -> p2; c2 -> p1; c2 -> p2; p1 -> r; p2 -> r;
+ {rank=same; c1; c2} {rank=same; p1; p2}
 }

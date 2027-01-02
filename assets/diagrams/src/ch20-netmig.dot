@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Lower DNS\nlifetimes days\nbefore"]; c [class="focal", label="Find callers from\nflow logs"]; s [label="Switch names\nat cutover"]; o [label="Old system\nread-only, then off"]; t -> c; c -> s; s -> o;
-}

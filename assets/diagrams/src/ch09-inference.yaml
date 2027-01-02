@@ -1,0 +1,8 @@
+type: steps
+title: Edge inference
+alt: Cameras feed a small model on the store kit's accelerator, raw images are deleted quickly, only counts go to the central platform, and models are updated monthly through the fleet rings; queue detection ran this way in 220 stores.
+items:
+  - {label: Cameras, text: "raw video stays in the store"}
+  - {label: Small model, text: "store kit accelerator; 220 stores", highlight: true}
+  - {label: Counts only, text: "sent to the central platform"}
+  - {label: Monthly model update, text: "through the fleet rings"}

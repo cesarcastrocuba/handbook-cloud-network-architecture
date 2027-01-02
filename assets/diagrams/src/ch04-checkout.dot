@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; e [label="Evidence: views,\nrecords, incidents"]; w [class="focal", label="Review: 6 pillars,\n24 findings"]; h [label="4 high findings\nwith owners"]; t [label="3 new fitness\nfunctions"]; m [label="Medium finding:\ndatabase queries"]; p [label="December latency\nover budget"]; e -> w; w -> h; h -> t; w -> m [style=dashed]; m -> p [style=dashed];
 }

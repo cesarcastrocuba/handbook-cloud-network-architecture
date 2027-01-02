@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Applications\nand agents"]; g [class="focal", label="Model gateway"]; m [label="Managed model\nservice: provider\nruns the model"]; s [label="Self-served model:\nmodel server on\nthe AI cluster"]; e [label="Edge model\non store nodes"]; a -> g; g -> m; g -> s; e -> a [style=dashed];
+digraph G {
+ rankdir=TB;
+ a [label="Applications and agents"];
+ g [class="focal titled", label="Model gateway\nauthentication, limits, routing,\nfallback, usage records"];
+ m [class="titled", label="Managed model service\nprovisioned throughput for about 70 %;\non-demand for peaks"];
+ s [class="titled", label="Self-served model\nmodel server on\naccelerator node pools"];
+ a -> g; g -> m; g -> s;
 }

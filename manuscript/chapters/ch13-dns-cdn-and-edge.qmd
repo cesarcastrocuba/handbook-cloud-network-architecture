@@ -30,9 +30,9 @@ before they reach the region, and the origin accepts traffic only from the edge.
 ## 13.1 DNS Architecture for Solutions {#sec-dns-architecture}
 
 DNS turns names into addresses for users, applications and services. This section describes how
-solutions design and depend on it.
+solutions design and depend on it. Figure 13.1 separates public zones for customers from private zones and resolvers.
 
-![Figure 13.1 — DNS for a solution: public zones for customers, private zones and resolvers for internal names](../../assets/diagrams/rendered/ch13-dns.png){#fig-13-1 width="47%"}
+![Figure 13.1 — DNS for a solution: public zones for customers, private zones and resolvers for internal names](../../assets/diagrams/rendered/ch13-dns.png){#fig-13-1 width="100%"}
 
 ### 13.1.1 Public DNS for Solutions
 
@@ -129,9 +129,9 @@ Decide where internal name resolution for a hybrid estate is anchored.
 ## 13.2 Anycast and Global Delivery {#sec-anycast-global-delivery}
 
 Global services reach users from many locations at once. This section describes anycast and how it
-shapes delivery.
+shapes delivery. Figure 13.2 shows one address announced from many locations, each user reaching the nearest.
 
-![Figure 13.2 — Anycast: one address announced from many locations, each user routed to the nearest healthy one](../../assets/diagrams/rendered/ch13-anycast.png){#fig-13-2 width="46%"}
+![Figure 13.2 — Anycast: one address announced from many locations, each user routed to the nearest healthy one](../../assets/diagrams/rendered/ch13-anycast.png){#fig-13-2 width="100%"}
 
 ### 13.2.1 Anycast
 
@@ -225,9 +225,9 @@ Decide how a multi-country web shop is addressed.
 ## 13.3 Content Delivery Networks {#sec-content-delivery-networks}
 
 Content delivery networks cache and serve content from the edge. This section describes how
-solutions use them.
+solutions use them. Figure 13.3 follows a request through the edge cache and shield cache to the origin.
 
-![Figure 13.3 — CDN request path: edge cache, shield cache, then origin](../../assets/diagrams/rendered/ch13-cdn.png){#fig-13-3 width="20%"}
+![Figure 13.3 — CDN request path: edge cache, shield cache, then origin](../../assets/diagrams/rendered/ch13-cdn.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Content Delivery Networks
 
@@ -320,9 +320,9 @@ Decide how long catalogue pages are cached at the edge.
 ## 13.4 WAF and DDoS Protection at the Edge {#sec-waf-and-ddos}
 
 Internet-facing solutions are attacked continuously. This section describes the protection placed at
-the edge.
+the edge. Figure 13.4 stacks the edge protections in front of an origin locked to the edge.
 
-![Figure 13.4 — Edge protection layers: DDoS absorption, web firewall rules, bot controls, origin locked to the edge](../../assets/diagrams/rendered/ch13-protect.png){#fig-13-4 width="23%"}
+![Figure 13.4 — Edge protection layers: DDoS absorption, web firewall rules, bot controls, origin locked to the edge](../../assets/diagrams/rendered/ch13-protect.png){#fig-13-4 width="100%"}
 
 ### 13.4.1 Web Application Firewalls
 
@@ -390,8 +390,8 @@ monitoring and response.
 
 **What it includes.** Rule changes in code with review. Detection mode before blocking for new
 rules. Alerts for blocked traffic spikes. Joint playbooks with the security operations team. Reviews
-after attacks. Controls are described in the *Security Architecture Handbook*, Chapter 11 (Network
-Security Architecture) ({SEC:11}).
+after attacks. Controls are described in the *Security Architecture Handbook*, {SEC:11} (Network
+Security Architecture).
 
 **Why it is needed.** A rule that blocks real customers costs revenue quietly. Monitor blocked
 requests by path and country, not only attacks stopped.
@@ -418,9 +418,9 @@ Decide where the web application firewall runs.
 
 ## 13.5 Compute at the Edge {#sec-compute-at-the-edge}
 
-Edge platforms can run code in their locations. This section describes what fits there.
+Edge platforms can run code in their locations. This section describes what fits there. Figure 13.5 keeps light logic at the edge and state and business rules in the region.
 
-![Figure 13.5 — Compute at the edge: light logic near users, state and business rules in the region](../../assets/diagrams/rendered/ch13-edgecode.png){#fig-13-5 width="48%"}
+![Figure 13.5 — Compute at the edge: light logic near users, state and business rules in the region](../../assets/diagrams/rendered/ch13-edgecode.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 Edge Functions
 
@@ -489,13 +489,13 @@ where the platform allows. Logs and metrics. An inventory of functions and owner
 **Why it is needed.** Edge functions deploy worldwide in seconds. A bug reaches every user at once,
 so staged rollout and fast rollback matter more than elsewhere.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | CDN and edge security | [Akamai]{product=akamai-cdn}, [Amazon CloudFront]{product=amazon-cloudfront}, [Azure Front Door]{product=azure-front-door}, [Cloud CDN]{product=google-cloud-cdn}, [Cloudflare]{product=cloudflare-application-services}, [Fastly]{product=fastly} | Locations, rule languages, bot management and bundled firewall and DDoS features differ |
 | Managed DNS | [Amazon Route 53]{product=amazon-route-53}, [Azure DNS]{product=azure-dns}, [Cloud DNS]{product=google-cloud-dns} | Steering policies, private zones and resolver features differ |
 | Edge compute | [Cloudflare Workers]{product=cloudflare-workers}, [CloudFront Functions]{product=cloudfront-functions}, [Fastly Compute]{product=fastly-compute} | Runtime, limits, state options and pricing differ |
+
+: Market examples of CDN, DNS and edge services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -537,10 +537,12 @@ country (Chapter 2).
 | Lifetime | One year, with versioned file names on change |
 | Failover | CDN switches to the replica origin if the primary fails |
 
-**Decisions.** Images used versioned names, so no purges were needed. The second region's replica
-became a second origin.
+: The retailer's image delivery design
 
-![Figure 13.6 — Product image delivery. Dashed arrows: the cache key problem found at a promotion and its fix](../../assets/diagrams/rendered/ch13-images.png){#fig-13-6 width="49%"}
+**Decisions.** Images used versioned names, so no purges were needed. The second region's replica
+became a second origin. Figure 13.6 shows product image delivery and the cache key problem found at a promotion.
+
+![Figure 13.6 — Product image delivery. Dashed arrows: the cache key problem found at a promotion and its fix](../../assets/diagrams/rendered/ch13-images.png){#fig-13-6 width="100%"}
 
 **Failure scenario.** At the first spring promotion, origin requests rose sharply and image storage
 throttled. Marketing emails added tracking tags to image links, and the CDN rule included every
@@ -582,9 +584,9 @@ function that warned when a rule added parameters (Chapter 4).
 
 ## 13.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): edge
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): edge
   protection, web firewalls and DDoS.
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   delivery in solution designs.
 - [RFC 9111]{source=rfc-9111}: HTTP caching.
 - [RFC 4786]{source=rfc-4786}: operation of anycast services.

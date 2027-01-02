@@ -1,0 +1,9 @@
+type: bands
+title: Service models by how much of the stack the provider runs
+alt: With IaaS the customer runs operating systems, patching and recovery; with managed services the provider patches, backs up and fails over within limits; serverless scales per event within limits; SaaS leaves configuration, identity and data exports to the customer; the order platform used managed Kubernetes, a managed database, serverless functions and a SaaS payment provider.
+across: "Customer work shrinks at each step"
+items:
+  - {label: SaaS, text: "payment provider; customer configures"}
+  - {label: Serverless, text: "notifications; limits on time and memory"}
+  - {label: Managed services, text: "Kubernetes, relational database", highlight: true}
+  - {label: IaaS, text: "search on 12 virtual machines until month 20"}

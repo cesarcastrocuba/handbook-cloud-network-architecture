@@ -1,0 +1,9 @@
+type: bands
+title: Ways to get Kubernetes
+alt: Managed services where the provider runs the control plane, distributions for the same platform in data centres, clouds and edge, lightweight distributions for small sites, and self-built clusters only with strong reasons; the retailer used its provider's managed service in both EU regions and a lightweight distribution on store nodes.
+across: "Common tools across all: Git, policy, observability"
+items:
+  - {label: Managed service, text: "both EU regions", highlight: true}
+  - {label: Distribution, text: "same platform on premises and in clouds"}
+  - {label: Lightweight distribution, text: "store nodes"}
+  - {label: Self-built, text: "only with strong reasons and skills"}

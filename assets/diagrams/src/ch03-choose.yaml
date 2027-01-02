@@ -1,0 +1,8 @@
+type: pyramid
+title: Choosing the level of abstraction
+alt: Start from SaaS, then serverless, then managed services, then containers, then virtual machines, and stop at the first level that meets requirements and constraints; of 46 components in wave 3, 31 used managed or serverless services, 12 managed Kubernetes and 3 stayed on virtual machines for licence reasons.
+items:
+  - {label: SaaS, text: "start here"}
+  - {label: Serverless and managed services, text: "31 of 46 components", highlight: true}
+  - {label: Containers, text: "12 on managed Kubernetes"}
+  - {label: Virtual machines, text: "3, licence reasons recorded"}

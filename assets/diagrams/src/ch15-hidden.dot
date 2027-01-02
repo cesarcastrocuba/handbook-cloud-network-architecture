@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [class="focal", label="Multi-zone service"]; d [label="DNS resolvers"]; i [label="Identity service"]; n [label="Egress or NAT\nin one zone"]; k [label="Key management"]; c [label="Shared cache"]; s -> d; s -> i; s -> n; s -> k; s -> c;
+digraph G {
+ rankdir=LR;
+ s [class="focal titled", label="Order platform\nthree zones"];
+ l [class="titled", label="14 dependencies\nin the design review"];
+ t [class="titled", label="22 dependencies\nfound by flows and configuration;\nNAT gateways, registry"];
+ s -> l [label="listed"]; s -> t [label="traced"];
 }

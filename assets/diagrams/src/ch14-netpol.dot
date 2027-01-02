@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; dd [class="focal", label="Default deny\nper namespace"]; a [label="Allow: gateway\nto front services"]; b [label="Allow: services\nto their stores"]; c [label="Allow: DNS and\ntelemetry"]; dd -> a; dd -> b; dd -> c;
+digraph G {
+ rankdir=TB;
+ dd [class="focal titled", label="Default deny\nin every namespace"];
+ c [class="titled", label="Allow DNS and telemetry"];
+ a [class="titled", label="Allow per service\ncallers and dependencies"];
+ e [class="titled", label="Egress allow list\nexternal APIs, model providers"];
+ dd -> c; dd -> a; dd -> e;
 }

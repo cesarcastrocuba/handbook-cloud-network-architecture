@@ -1,0 +1,8 @@
+type: steps
+title: Names and addresses in a migration
+alt: DNS lifetimes are lowered to five minutes a week ahead, flow logs list callers over 35 days, names are switched at cutover, and the old system is set to read-only, stopped and removed with its records, rules and routes.
+items:
+  - {label: Lower DNS lifetimes, text: "five minutes, a week ahead"}
+  - {label: Find callers, text: "flow logs over 35 days", highlight: true}
+  - {label: Switch names, text: "at cutover"}
+  - {label: Retire the old system, text: "read-only, stopped, removed"}

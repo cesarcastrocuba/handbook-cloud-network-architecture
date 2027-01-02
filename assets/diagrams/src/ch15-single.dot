@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Checkout services\nin three zones"]; n [class="focal", label="NAT gateway\nin zone A only"]; p [label="Payment provider"]; x [label="Zone A power\nproblem: payments\nfail 38 min"]; f [label="Fix: NAT per zone;\nquarterly zone\nisolation test"]; s -> n; n -> p; n -> x [style=dashed]; x -> f [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ s [class="titled", label="Checkout services\nin zones A, B and C"];
+ n [class="focal titled", label="NAT gateway\nin zone A only"];
+ p [label="Payment provider"];
+ x [class="titled", label="Zone A incident\npayment calls fail; routes\nchanged by hand after 38 minutes"];
+ f [class="titled", label="Fix by month 19\nNAT per zone, cache in three zones;\nquarterly zone isolation game day"];
+ s -> n; n -> p; n -> x [style=dashed]; x -> f [style=dashed];
+ {rank=same; p; x}
 }

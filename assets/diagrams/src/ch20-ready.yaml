@@ -1,0 +1,8 @@
+type: funnel
+title: Readiness gates before a cutover window
+alt: A cutover passes design and dependency checks, landing zone readiness, operations readiness and a go or no-go meeting that defaults to no-go when criteria fail; wave 3 and 4 cutovers used 14 criteria, two were postponed by a week and none was rolled back after the point of no return.
+items:
+  - {label: Design and dependencies, text: "checked against flows"}
+  - {label: Landing zone ready, text: "accounts, DNS, quotas"}
+  - {label: Operations ready, text: "monitoring, runbooks, restore done once"}
+  - {label: Go or no-go, text: "14 criteria; default no-go", highlight: true}

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [class="focal", label="Managed service:\nprovider runs\ncontrol plane"]; d [label="Distribution:\nvendor-supported\nstack, any place"]; l [label="Lightweight\ndistribution:\nedge and small sites"]; u [label="Upstream,\nself-built"]; m -> d [style=dashed]; d -> l [style=dashed]; l -> u [style=dashed];
-}

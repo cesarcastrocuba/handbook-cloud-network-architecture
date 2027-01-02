@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; b [label="Business volumes:\norders, visits"]; l [class="focal", label="Load model: calls,\nwrites, bytes per\nbusiness event"]; p [label="Peak and growth\nfactors"]; c [label="Capacity per\ncomponent with\nheadroom"]; b -> l; l -> p; p -> c;
-}

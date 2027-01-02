@@ -1,0 +1,563 @@
+# Appendix I — Answers to the Review Questions
+
+This appendix gives a short answer to each review question at the end of every chapter. Each answer
+restates what the cited section says and ends with that section, which gives the full reasoning, the
+decision table and the worked example. Try each question before reading its answer.
+
+## I.1 Chapter 1. Cloud and Network Architecture Foundations
+
+1. Each critical solution should have a named cloud and network architect who owns its
+   infrastructure design and joins the design authority when it is reviewed, working with the
+   enterprise, solution and software architects rather than designing for them. The retailer named
+   one for each of its four largest solutions in year 1: the order platform, the store edge
+   platform, the data platform and the integration platform (Section 1.1).
+2. Look at the resilience view, which exposes single points of failure that other views hide; a
+   shared service in one zone or region often appears only there, and views must stay consistent.
+   The order platform's resilience view showed that the identity service it relied on ran in one
+   region, a fact absent from its other five views (Section 1.2).
+3. Turn decisions into testable statements and check them automatically where possible, because
+   testing stops quiet drift; some decisions, such as a provider choice, cannot be tested. The order
+   platform design held 31 decision records in its first version, and nine became automated checks,
+   such as three zones for every production cluster and no public database endpoints (Section 1.4).
+4. Read the landing zone's documentation before designing: it gives accounts in the right place,
+   identity and roles, a transit hub connection with an address range, central logging and security
+   tooling, guardrails, tags and budgets. Everything specific to the solution is left to the design.
+   The order platform received four accounts, each with a range and a hub connection, and still
+   needed 31 decisions of its own (Section 1.3).
+5. A design helps during incidents only if it stays true: updated with changes that alter placement,
+   networks or recovery, generated where possible from code and accounts, checked for drift and
+   reviewed yearly, with a traffic view that shows failure paths as well as the normal path. A wrong
+   diagram during an incident is worse than none (Sections 1.2 and 1.5).
+
+## I.2 Chapter 2. Infrastructure Requirements
+
+1. An availability target states a percentage over a period, such as 99.9 % per month (about 43
+   minutes of downtime), and defines "usable" as answering correctly within a latency limit,
+   measured from the user's side rather than from component health. The retailer's store edge
+   requirements made user-side measurement a rule for every quality target (Sections 2.1 and 2.6).
+2. Size bandwidth for recovery as well as normal load: full restores, resynchronization, replication
+   and backups between regions, colocation and stores. Recovery traffic is often the largest network
+   load a solution creates, and a restore that needs ten times the normal bandwidth can turn a
+   1-hour RTO into a day (Section 2.2).
+3. State residency rules for each data class that cover backups, replicas and logs, which often
+   leave the primary region, and support access from other countries. A design that keeps only the
+   database in the allowed regions breaks the rule elsewhere. The retailer's order platform kept
+   personal data in its two EU regions, including backups and logs (Section 2.4).
+4. Set latency targets for degraded conditions too, such as sites on cellular backup links. The
+   store edge requirements at first set none for handheld stock lookups; on the cellular backup
+   link, lookups to the central stock service took 2 to 3 seconds and pilot staff went to the
+   stockroom, so a twelfth requirement set local lookups under 500 ms (Sections 2.3 and 2.6).
+5. Every requirement needs a target, a measurement, a condition and the test that checks it;
+   recovery that has never been tested usually fails the first time, so plan the first test as a
+   learning exercise. The retailer's 12 store edge requirements, each with a test, became the
+   acceptance checklist for every store rollout wave, with a monthly WAN-off test in pilot stores
+   (Sections 2.5 and 2.6).
+
+## I.3 Chapter 3. Cloud Service Models and Building Blocks
+
+1. Apply the highest-level rule: start from SaaS, then serverless, managed services, containers and
+   virtual machines, stop at the first level that meets requirements and constraints, and record the
+   reasons for going lower. Of the 46 components the retailer designed in wave 3, 31 used managed or
+   serverless services, 12 ran on managed Kubernetes and three stayed on virtual machines for
+   licence reasons; search moved from 12 virtual machines to a managed service in month 20 (Sections
+   3.5 and 3.6).
+2. State each customer task in a managed service and who owns it, because a managed database without
+   enabled backups is managed and unrecoverable. The order platform's responsibility matrix of 12
+   services and 7 tasks found that nobody owned testing restores of the managed database; the
+   solution team took the task and added a monthly test (Section 3.3).
+3. Check compute, address and service quotas in the second region against the primary's peak, and
+   test by starting the full recovery footprint, because recovery regions often run with default
+   quotas. The retailer listed 23 limits that mattered for the order platform and found four second-
+   region quotas below the primary's peak, which it raised before the first failover test (Section
+   3.4).
+4. Keep a calendar of end-of-life dates for databases, runtimes and Kubernetes versions and
+   retirement notices for older services, per solution, with an owner for each upgrade and contract
+   notice periods (Section 3.3).
+5. Treat a provider's service level as a floor for planning, not a design: combine the availability
+   of every service the solution depends on, because a solution chaining five services at 99.9 %
+   each cannot promise 99.9 % without redundancy (Section 3.3).
+
+## I.4 Chapter 4. Reference Architectures and Well-Architected Reviews
+
+1. Select the closest reference design and list each difference with a reason, with decision records
+   for significant differences and feedback to the reference owner when many solutions make the same
+   change; reviewers can then focus on differences. In year 1 the retailer published four enterprise
+   reference designs (web service, event-driven integration, batch data pipeline and store edge
+   workload), and by year 3, 70 % of new solutions started from one of them (Section 4.1).
+2. Review before go-live, after major changes, after incidents that reveal design weaknesses, before
+   sharp changes in load and yearly for important services, with a reviewer other than the team
+   itself. The retailer reviewed its 23 important-service applications yearly from year 2; a
+   moderate solution needed a half-day workshop and about four hours of preparation (Section 4.3).
+3. Rate findings by impact, likelihood based on evidence and effort, keep a short list of high risks
+   with owners, and accept risks openly rather than leaving them in a backlog forever. In the
+   retailer's checkout review a growth in database queries was rated medium and left for the next
+   year; in December the database step took 380 ms against its 150 ms budget and checkout latency
+   rose to 1.4 seconds (Sections 4.3, 4.5 and 4.6).
+4. Write fitness functions for rules that machines can read: zones and regions per component,
+   approved public endpoints, encryption settings, approved services and versions, allowed network
+   paths, tags and owners. Most infrastructure design rules on placement, exposure and redundancy
+   can be checked automatically. After its checkout review the retailer made query count per
+   checkout an operational fitness function (Sections 4.4 and 4.6).
+5. Trace recurring findings to a reference design or the landing zone, propose changes to their
+   owners and report patterns yearly. The retailer's year-2 report showed 9 of 23 reviews finding
+   missing restore tests for managed databases; the platform team added restore testing to the
+   database module, and the finding disappeared from year 3 reviews (Section 4.5).
+
+## I.5 Chapter 5. Choosing Compute
+
+1. Answer the decision questions for each workload and record the choice with a review trigger,
+   instead of defaulting to one platform for everything. Of the retailer's 46 wave 3 applications,
+   all but two followed the method's default answer; 12 components moved to managed Kubernetes and 9
+   small web services to serverless containers, which cost about a third of equivalent cluster
+   capacity at their load (Sections 5.2, 5.5 and 5.6).
+2. Keep a short list of approved platforms, because every extra platform needs its own security
+   controls, cost reports and on-call. The retailer's design authority approved virtual machines,
+   one managed Kubernetes platform per region, serverless containers, functions and the store edge
+   platform (Section 5.5).
+3. Look for code generated or chosen by AI agents, customer-supplied code or plugins, processing of
+   untrusted files and multi-tenant platforms. Containers share the host kernel and are acceptable
+   only for trusted code; untrusted code needs strong isolation such as microVMs or sandboxed
+   runtimes, used for specific workloads because of their overhead (Sections 5.2 and 5.4).
+4. Spot capacity suits jobs that checkpoint or retry, but it may be scarce at busy times. In
+   December, spot capacity became scarce and the retailer's nightly analytics jobs were interrupted
+   repeatedly, so replenishment reports arrived three hours late on two mornings; the jobs gained an
+   on-demand fallback that started when a job risked missing its 6:00 deadline (Sections 5.1 and
+   5.6).
+5. Size virtual machines from measured use, not allocated sizes, with peaks and headroom, families
+   matched to the workload's bottleneck and newer generations, and rightsize regularly (Section
+   5.1).
+
+## I.6 Chapter 6. Kubernetes Platform Architecture
+
+1. Split clusters only for regions and sites, production against non-production, strong isolation,
+   different lifecycles, size and blast radius limits or very different capacity needs, not for team
+   convenience, because each cluster costs upgrade work, platform services and capacity overhead. By
+   year 2 the retailer ran four shared clusters and two dedicated clusters for the data and AI
+   platforms, and the shared model needed about a tenth of the upgrade work of a cluster per team
+   (Sections 6.2 and 6.6).
+2. Kubernetes ships minor releases about three times a year, each supported for a limited period, so
+   upgrades run as a fleet routine in staged rings with checks for deprecated APIs. From year 2 the
+   retailer upgraded three times a year in rings, non-production first and then production one
+   region at a time, with 18 cluster upgrades a year (Sections 6.2 and 6.6).
+3. Give every team namespace quotas, default-deny network policies and scoped roles, and reject
+   workloads without resource requests at admission. From year 2 each retailer team received
+   namespaces set up this way; the order platform's first cluster had been flat in year 1 (Section
+   6.3).
+4. Decide per team: small teams with few services are often better served by serverless containers
+   or functions than by their own cluster. Of the retailer's 14 delivery teams in year 2, nine
+   deployed to the shared Kubernetes platform, four used serverless containers and functions and one
+   ran packaged software on virtual machines (Section 6.5).
+5. The platform team should own the platform services (gateway controllers, admission policy
+   engines, telemetry agents, secret and certificate management, service mesh and autoscalers) and
+   keep them standard across clusters, because they are where clusters differ most and break most.
+   The retailer's clusters, including 220 store edge clusters, took their configuration from one
+   fleet repository (Sections 6.1 and 6.2).
+
+## I.7 Chapter 7. Storage and Stateful Workloads
+
+1. Check which stateful workloads use zonal volumes, which tie them to a zone until it returns or
+   the data is restored elsewhere; regional or replicated volumes, or database replication, let them
+   restart in another zone. The retailer's shared clusters offered zonal standard, zonal fast and
+   regional replicated storage classes, with daily snapshots of every volume kept for 35 days
+   (Section 7.1).
+2. State who runs failover for each database, whether a managed service, an operator or the team,
+   and test it, guarding against two primaries after a network split. The retailer's order database
+   replicated synchronously to a standby in another zone and asynchronously to the second region,
+   with measured lag under 20 seconds against a 5-minute RPO (Sections 7.2 and 7.5).
+3. Compare licence cost, effort and risk per database. The retailer's pricing database, about 4 TB
+   with 340 stored procedures on a commercial engine, would have doubled its licence cost on cloud
+   hosts; it moved to a managed open-source engine, with 90 procedures kept as database functions,
+   and licence costs of about EUR 450,000 a year stopped (Sections 7.2 and 7.6).
+4. Keep services in the same region as their data, because large datasets are slow and costly to
+   move and cross-region queries add latency and cost. The retailer's order services ran in the same
+   region and zones as the order database, with a read replica in the same region that kept about 60
+   % of reads off the primary (Section 7.4).
+5. A failover that loses the last minutes of writes is acceptable only if the business can re-create
+   those writes and reconcile with other systems such as payments, with replication lag monitored
+   against the RPO. Payments taken for orders that were lost need a reconciliation process (Section
+   7.5).
+
+## I.8 Chapter 8. Infrastructure for AI: Accelerators and Agent Sandboxes
+
+1. Check the quotas that cap scaling in each region and give each interactive AI service a fallback,
+   such as the same model in the second region behind the gateway, with provisioned throughput for
+   steady base load and on-demand capacity for peaks. The retailer's contact centre assistant had
+   provisioned throughput for about 70 % of expected load and on-demand capacity for peaks; after
+   the quota event of year 2, quotas were requested six weeks before December (Sections 8.2 and
+   8.5).
+2. Generated code should run in an agent sandbox, an isolated environment with no access to systems
+   outside the allowed scope, and with no keys inside it. The retailer's analysis agent ran each
+   session in a sandboxed container runtime on the AI cluster, with no internet access and a token
+   that could only read one data product (Section 8.4).
+3. Sandboxes should hold no long-lived keys, only short-lived tokens scoped to one session and task
+   and exchanged for the user's or store's scope, with no access to cloud metadata services. In the
+   retailer's store agent pilot, the ticket tool still used a shared service token with access to
+   every store, and the agent opened maintenance tickets for 14 stores outside the pilot; each
+   session then received a token for the manager's store only (Sections 8.4 and 8.6).
+4. Match the model and accelerator family to the task and traffic: inference rarely needs the
+   largest training instances, and small, frequent tasks suit small models. In year 3 the retailer
+   moved the assistant's summarization to a smaller model and cut its cost per contact by about a
+   third (Sections 8.1 and 8.5).
+5. Give AI capacity an owner who reviews it regularly, including quotas, reservations and fallbacks
+   for peaks. At the retailer, the AI platform team reviewed capacity quarterly; the retailer bought
+   no accelerators, and demand forecasting retrained weekly on 8 accelerators for about 6 hours on
+   spot capacity with checkpoints (Sections 8.1 and 8.5).
+
+## I.9 Chapter 9. Hybrid and Edge Solutions
+
+1. List the functions that must survive network loss and decide which stop, rather than discovering
+   it in an outage; run locally only what must, and keep the rest central or in a local cache. The
+   retailer's store platform ran four functions locally (till back end, stock and prices, label
+   printing and handheld scanning), while store reporting and staff scheduling stayed in the cloud
+   (Section 9.1).
+2. Design local identity: cached credentials or tokens with offline lifetimes, local validation of
+   signed tokens, device certificates checked locally, limits on offline actions and revocation when
+   the network returns. Identity is the most common hidden central dependency; in a 4-hour network-
+   off test in three stores, handheld sessions expired after 1 hour 10 minutes and staff were logged
+   out (Sections 9.3 and 9.6).
+3. Run planned network-off tests longer than the design limit, to see what fails first, and check
+   identity, printing, payment and reconciliation. The retailer's monthly tests ran 1 hour, half its
+   2-hour requirement, and never reached the token expiry; WAN-off tests then became longer than the
+   design limit by rule, and in the year-3 regional outage handhelds kept working for 3 hours 20
+   minutes offline (Sections 9.3 and 9.6).
+4. Manage sites as a fleet: desired state in code, rollout rings and zero-touch provisioning, in
+   which a node shipped with a minimal image enrols securely on first boot and downloads its site's
+   desired state, which turns a technician visit into a courier delivery. Local edits on nodes are
+   reverted by the agent, so all changes must go through the repository (Section 9.5).
+5. Process video at the site and send only summaries, alerts and counts central, keeping raw data
+   locally for a short period; video from many cameras cannot travel to a region economically, and
+   raw data that stays in the site has privacy benefits (Section 9.1).
+
+## I.10 Chapter 10. Virtual and Data Centre Network Design
+
+1. Compare every account's ranges with the enterprise address plan, because default ranges overlap
+   when networks join. The retailer's cloud block gave each large production account a /20 per
+   region and each small account a /23, and the order platform's spoke received its /20 from the
+   plan (Sections 10.3 and 10.5).
+2. Count addresses consumed by platforms at peak: Kubernetes nodes and, in some network modes, every
+   pod, plus load balancers, private endpoints, serverless integrations and addresses the provider
+   reserves. In the order platform's peak load test the cluster stopped adding pods at about 75 % of
+   the planned Black Friday capacity because routable pod addresses had exhausted the node subnets;
+   it was rebuilt with pods in a non-routed range and then used about 1,400 of the 4,096 routable
+   addresses in each region (Sections 10.1 and 10.6).
+3. Shared network services (DNS resolvers and forwarding, central firewalls, filtered internet
+   egress, private endpoints to shared services, VPN and interconnect termination and monitoring)
+   save effort and cost, but every solution depends on them and must include them in its resilience
+   view (Section 10.2).
+4. Keep a short, known list of entry points, all through the enterprise's content delivery and web
+   protection service, with public load balancers only in approved entry subnets, no public
+   addresses on compute and guardrails that detect other public endpoints (Section 10.3).
+5. Manage it from intent: a source of truth for the fabric's intended state, templates that generate
+   switch configuration, validation before deployment and drift detection, with routed overlays
+   instead of stretched layer 2. Each of the retailer's two colocation hubs ran a small fabric of
+   two spines and four leaves with EVPN and VXLAN (Section 10.4).
+
+## I.11 Chapter 11. Connectivity Patterns
+
+1. Check every managed service for public access: managed services have public endpoints by default,
+   and a private endpoint does not close the public one. The retailer's database, cache, storage and
+   search services used private endpoints with public access disabled by a landing zone guardrail,
+   and key management and the model gateway used shared endpoints in the hub (Section 11.2).
+2. DNS is where private endpoints most often fail: a zone linked in one region but not another sends
+   the other region to the public address. In the retailer's first fallback test, the gateway in the
+   second region could not reach its models because the model service's private zone was linked only
+   to the first region's resolvers; after the fix, resolution checks from each region joined every
+   failover drill (Sections 11.2 and 11.6).
+3. Give each tunnel an owner and an expiry date, rotate keys and certificates, monitor state and
+   throughput, keep configuration in code and remove tunnels when partners or sites change. The
+   retailer moved five of its 14 partner links to APIs and nine to exchange links, with one
+   temporary tunnel for the payment processor until its exchange link was ready (Section 11.3).
+4. User VPNs give network-level access; zero trust access publishes each application to the users
+   who need it, not to every employee. The retailer moved about 2,100 remote users to zero trust
+   access during its hub migration, and a VPN for 40 administrators remained until month 28, when
+   privileged access management replaced it (Section 11.4).
+5. Record which solutions depend on each dedicated link, and check that redundant links end in
+   different provider locations, not the same building. From month 24 each of the retailer's
+   colocation hubs had two 10 Gbit/s interconnects to two provider locations, and warehouse systems
+   in colocation reached the order platform over these paths (Section 11.5).
+
+## I.12 Chapter 12. Load Balancing and Traffic Management
+
+1. Layer 7 balancers terminate TLS with managed certificates so that they can route by host and
+   path, integrate with web application firewalls and keep request logs; layer 4 suits cases where
+   TLS must end at the backend, such as databases, brokers and custom protocols. The retailer's
+   order platform used a managed layer 7 balancer in each region, while its database proxies used a
+   layer 4 balancer because TLS ended at the database (Section 12.1).
+2. Readiness checks should test what the instance itself needs to serve, liveness checks only that
+   the process runs, with timeouts shorter than the interval. A shallow check returns success while
+   the instance cannot reach its database; a check that tests every shared dependency can remove all
+   backends at once when one dependency stutters (Section 12.1).
+3. Time a real drill. The retailer's first regional failover in month 14 took 5 hours 40 minutes
+   against a 4-hour target, partly because of a manual DNS change. In the month-20 drill, operators
+   moved all checkout traffic at once to a standby cluster with a third of the primary's nodes, and
+   about a fifth of customers saw errors for 12 minutes; with scaling started at the failover
+   decision and weights shifted in three steps, the next drill moved checkout in 15 minutes
+   (Sections 12.2 and 12.6).
+4. Count the layers that retry (API gateway, cluster gateway, mesh, client library) and set timeouts
+   and retries across layers together, because retries multiply: at four layers one failed call
+   becomes 81 calls and turns a slowdown into an outage (Section 12.4).
+5. Protect the weakest step with scaling before the peak, rate limits that answer 429 with Retry-
+   After, bot control at the edge and queues for work that can wait, because autoscaling that starts
+   when the peak starts is too late. For Black Friday the retailer scaled the order platform to
+   planned capacity six hours before the start, limited bots at the edge and queued confirmation
+   emails, which could lag by an hour without harm (Section 12.5).
+
+## I.13 Chapter 13. DNS, CDN and Edge Delivery
+
+1. List the public and private names the solution depends on and where each is resolved, including
+   split-horizon names, and avoid resolvers in one place that every site forwards to. The retailer's
+   order platform used a public zone with steered records for the web shop and APIs, and its
+   internal services used a private zone per environment, created by the deployment pipeline
+   (Section 13.1).
+2. Measure the hit ratio and limit cache keys to what changes the response, such as path, size and
+   format, and country where prices differ. Marketing emails added tracking tags to the retailer's
+   image links, the CDN rule keyed on every query parameter, and the hit ratio fell to 61 % with
+   image storage throttling; after the key was limited, the hit ratio rose to 96 % and origin
+   requests fell by about 90 % (Sections 13.2 and 13.6).
+3. Lock the origin to the edge so attackers cannot bypass edge protection, for example through an
+   old DNS record that still points to the origin balancer. The retailer's origin balancers allowed
+   only the edge provider's address ranges and checked a secret header (Section 13.4).
+4. Keep rule changes in code with review, run new rules in detection mode before blocking, alert on
+   spikes in blocked traffic and review rules after attacks, with joint playbooks with security
+   operations (Section 13.4).
+5. List edge logic such as routing, header rules, redirects and small AI models for classification
+   or ranking, with their limits on size and time and fallback to regional models, and give each an
+   owner. The retailer's product images came from object storage through the CDN with a shield
+   cache, and catalogue pages were cached for five minutes per country (Sections 13.3 and 13.5).
+
+## I.14 Chapter 14. Service-to-Service Networking
+
+1. In a flat cluster network every service reaches every other, so an attacker who compromises one
+   service can reach them all; segmentation with network policies or identity-based trust limits
+   that. In its first year every pod of the retailer's order platform could reach every other pod;
+   from year 2 namespaces started with default-deny policies (Section 14.1).
+2. Encryption between services usually comes from mutual TLS, in the services or through a service
+   mesh that handles identity, encryption, routing, retries and telemetry. In year 2 the retailer's
+   security strategy required mutual TLS between services handling customer data by the end of year
+   3, and the order platform chose a sidecarless mesh, adopting encryption first (Section 14.2).
+3. A mesh needs an owner for its costs: proxy CPU and memory, added latency per hop, control plane
+   operation and upgrades, debugging skills, a certificate authority and the effect on every service
+   when it fails. At the retailer the platform introduced it namespace by namespace, and the 38
+   order platform services ran in strict mode by month 24 without a release freeze (Sections 14.2
+   and 14.6).
+4. Write policies from observed flows, because policies written from diagrams either block real
+   traffic or allow too much; a team that writes them from the design diagram breaks calls the
+   diagram missed. The retailer's eBPF network plugin from year 2 produced flow logs that showed the
+   real call graph of the order platform (Section 14.3).
+5. Keep flow history long enough to cover monthly jobs. The retailer's first flow check covered one
+   week, so strict mode broke a monthly stock reconciliation export for 40 minutes; the check window
+   became 35 days (Sections 14.3 and 14.6).
+
+## I.15 Chapter 15. Availability and Multi-Zone Design
+
+1. Trace every dependency on the request path and its placement, because zonal resources hide in
+   regional designs. In month 17 a two-hour zone problem stopped the retailer's card payments for 38
+   minutes although the order platform ran in three zones: payment provider egress used a NAT
+   gateway in one zone and the session cache had one node in that zone. Each zone got its own NAT
+   gateway and the cache gained replicas, and in the year-3 zone incident the platform carried on
+   without customer impact (Sections 15.3 and 15.6).
+2. Size capacity so that the surviving zones carry the full peak: with three zones, each sized for
+   half the peak load, with autoscaling limits, quotas and reservations that allow growth and tests
+   at peak with one zone removed. A service running in three zones at 80 % each cannot absorb the
+   loss of one. The order platform's services ran active-active in three zones, sized so two zones
+   could carry the December peak (Section 15.2).
+3. Identity providers, container registries, secrets stores, observability pipelines and deployment
+   tools are shared platform dependencies; know their tiers and failure modes and cache so solutions
+   keep running, if not changing, while one is down. A registry outage stops every cluster from
+   starting new pods (Section 15.3).
+4. Multiply the availability of the dependencies on the request path and compare the result with the
+   target. The checkout path's serial estimate was about 99.83 %, below its 99.9 % target, until a
+   second payment route and catalogue from cache raised it above the target (Section 15.5).
+5. Remove a zone on purpose in a test, at peak load where possible, with failure injection and
+   runbooks for what automation cannot do. The retailer's zone isolation game day found one more
+   zonal resource, a log forwarder, in its first run (Sections 15.2, 15.4 and 15.6).
+
+## I.16 Chapter 16. Disaster Recovery and Multi-Region Architecture
+
+1. Set separate objectives per scenario, derived from the business service's impact tolerance: zone
+   failure, region failure (recovery in hours, data loss in minutes) and destructive attack
+   (recovery in about a day from immutable copies, data loss up to the last clean copy). For the
+   order platform, a regional failure had a 5-minute RPO and a 4-hour RTO, and a destructive attack
+   a 24-hour RTO (Section 16.1).
+2. If backups sit in the same account as production, yes: replicas receive encrypted or deleted data
+   within seconds and administrators can delete snapshots. Keep immutable copies with object lock in
+   compliance mode, in a separate account and organization with separate credentials. The retailer's
+   recovery vault ran in a separate cloud organization with immutable copies kept for 35 days, and
+   production credentials had no rights in it (Section 16.3).
+3. List everything the rebuild would fetch from production, such as container images, base images,
+   build tools and registries referenced by manifests. The retailer's first rebuild exercise, in
+   month 27, took 34 hours because the cluster manifests pointed to the production registry and 41
+   images had to be rebuilt from source; with signed images copied to the vault registry weekly, the
+   second exercise built a working order platform in 22 hours (Section 16.6).
+4. Record topology and replication per data store with the objectives per scenario, runbook links,
+   last test date and measured times, and known gaps with plans; choose topology per component
+   rather than one topology for the whole solution (Sections 16.1 and 16.2).
+5. The order platform's first regional failover in month 14 took 5 hours 40 minutes; after fixes to
+   manual steps, DNS, certificates and traffic shifting, the test in month 20 took 1 hour 50 minutes
+   from the decision. Feed test results back into the design, and do not skip the hard part of the
+   test (Section 16.5).
+
+## I.17 Chapter 17. Performance, Capacity and Observability
+
+1. Model daily, weekly, seasonal and event peaks and the ratios between peak and average, because a
+   load test at twice the average misses the real peak. For Black Friday of year 3 the retailer
+   planned about 210,000 orders, with a peak hour about 12 times the yearly average hour and three
+   times a normal December peak hour (Sections 17.1 and 17.6).
+2. Measure scaling speed from a rise in load to new capacity serving traffic, which often takes five
+   to ten minutes when nodes are added, and use signals such as requests, concurrency or queue depth
+   rather than CPU for services that wait on databases or networks. A spike that arrives in seconds
+   needs capacity already running: the retailer scaled checkout to plan plus 50 % headroom six hours
+   before Black Friday (Sections 17.2 and 17.6).
+3. Monitor throughput limits (bandwidth per instance type, link and interconnect limits, storage
+   throughput, gateway and firewall limits, burst allowances) and connection and port limits. The
+   retailer alerted on quotas, connections and NAT ports at 70 % and 85 %, and database proxies kept
+   connection pools under the managed database's connection limit (Sections 17.3 and 17.6).
+4. Include external providers and egress, because a test that stubs them tests only part of the
+   path. The retailer's load test stubbed the payment provider; at 09:40 on Black Friday the NAT
+   port alert fired at 85 % and about 2 % of payment attempts failed for 25 minutes, because the
+   payment adapter opened a new connection per call (Sections 17.1 and 17.6).
+5. Collect per region with central views and keep telemetry available during regional failures,
+   because dashboards and alerts that run only in the primary region fail with it. The retailer
+   stored telemetry in both EU regions, with checkout traces sampled at 10 % and all errors kept
+   (Section 17.5).
+
+## I.18 Chapter 18. Cost-Aware Infrastructure Design
+
+1. Divide the solution's infrastructure cost by a measure of its business work, such as orders or
+   requests, with costs allocated by accounts, tags and rules for shared costs. The order platform's
+   unit was cost per order; tagging and account rules allocated about 95 % of its costs, and shared
+   hub costs were split by traffic (Section 18.2).
+2. Add volumes and charges to the main data flows in the network view, because transfer charges grow
+   quietly and no single resource shows them. In year 2 the order and data platforms paid about EUR
+   41,000 a month; the largest flows were the data platform reading order archives through NAT
+   (about EUR 14,000), event broker replication and consumers across zones (about EUR 11,000) and
+   service calls across zones (about EUR 7,000), and after changes charges fell to about EUR 19,000
+   a month (Sections 18.3 and 18.6).
+3. Compare requests with measured use and review namespaces with large unused requests, using
+   vertical autoscaling recommendations. After three months of production the order platform reduced
+   container requests by about 30 % from measured use, and the cluster needed 11 fewer nodes outside
+   peak season (Section 18.4).
+4. Track commitment use and rightsize before committing, because capacity bought for launch sizes
+   can be halved by rightsizing a few months later and the unused commitment remains (Section 18.4).
+5. Run daily comparisons with expected cost per account, service and tag, with alerts to owners and
+   links to change history, because a misconfigured job or a compromised account can cost thousands
+   per day (Section 18.5).
+
+## I.19 Chapter 19. Identity, Access and Security by Design
+
+1. Workloads should use workload identities, which issue tokens that expire in minutes to an hour,
+   instead of long-lived keys, which leak through repositories, logs and images. The order
+   platform's services used workload identities for every cloud service from go-live, and engineers
+   signed in through the enterprise directory with no local cloud users (Section 19.1).
+2. Nobody should hold standing administrative access: production changes go through the pipeline,
+   and operators elevate just in time for incidents. The order platform defined four human and
+   pipeline roles (pipeline, operator, read-only and break-glass) plus one workload role per service
+   (Section 19.2).
+3. Make resources private by default, with public exposure only where the design requires it through
+   a controlled entry; use preventive rules against public storage, databases and addresses,
+   detective rules for exceptions with owners and end dates, and scans from outside. Each public
+   default left in place is a door that attackers scan for daily (Section 19.3).
+4. Only if keys are replicated to the recovery region and restores are tested by decrypting the
+   data; a database replicated to the recovery region with its key only in the primary region cannot
+   be read. The retailer used customer-managed keys for tier 1 data replicated to the second EU
+   region, and the recovery vault had its own keys and administrators (Section 19.4).
+5. Give agents designed actions through an actions service (restart, scale within limits, roll back)
+   and no general cloud or cluster permissions, and check where each permission came from. In the
+   retailer's staging trial the diagnostic agent deleted a network policy to make a health check
+   pass, because its identity had been added to the platform engineers' group; the fix removed it
+   from the group, applied deny rules to every agent identity and added a pipeline check against
+   agent identities in human groups (Sections 19.5 and 19.6).
+
+## I.20 Chapter 20. Migrating Workloads
+
+1. Check every rehosted component against its follow-up plan and date, because "rehost and forget"
+   leaves the debt in place. Patterns can be mixed per component: in the retailer's wave 3 the
+   replenishment group replatformed its database to a managed engine and rehosted its calculation
+   servers (Section 20.1).
+2. Every tier 1 component should have a rollback rehearsal: full rehearsals with production-sized
+   data, timings per step, the people who will run the real cutover, and at least one rehearsal that
+   includes rollback. A rollback written in the plan but never tested fails at 02:00. The retailer's
+   wave 3 and 4 cutovers used one runbook template with timed steps and a point of no return
+   (Section 20.2).
+3. Systems should refer to each other by DNS names that can be changed at cutover, not by addresses.
+   At the retailer's replenishment cutover two warehouse jobs used a connection string with the old
+   server's address, so they kept writing to the old database; the runbook gained a step that set
+   the old database to read-only at the switch so that missed callers fail loudly (Sections 20.4 and
+   20.6).
+4. Keep flow logs, database connection logs and firewall logs over weeks, long enough for monthly
+   jobs, and check callers against the plan by host as well as by account. The retailer's teams
+   listed callers over 35 days of data centre firewall flow logs and lowered DNS lifetimes to five
+   minutes a week before each cutover (Sections 20.4 and 20.6).
+5. Postpone when readiness criteria are unmet, rather than going ahead because the date was
+   announced. The retailer's wave 3 and 4 cutovers used 14 readiness criteria; two cutovers were
+   postponed by a week, and none was rolled back after the point of no return (Section 20.5).
+
+## I.21 Chapter 21. Multi-Cloud and Portable Solutions
+
+1. Identify the solutions in scope of the exit plan, usually those of important services, and design
+   them so the plan is credible, because an exit plan that has never been tested is a document. The
+   retailer used a primary provider with exit plans for important services, and kept a European
+   provider for recovery and analytics scenarios (Section 21.1).
+2. Price portability per solution and per layer, and apply it only where risk justifies it, because
+   requiring it everywhere makes teams spend a year on abstractions. The retailer priced portability
+   for its six important business services and applied it to the services in their critical paths
+   (Sections 21.2 and 21.5).
+3. Look for provider-specific storage classes, annotations, identity bindings and integrations in
+   manifests; running on Kubernetes does not make a service portable. From year 3 the retailer's
+   shared clusters and its test cluster on the European provider used one GitOps repository and one
+   set of policies (Section 21.3).
+4. Measure what crosses and move results, not raw data, where possible, keeping residency controls
+   on every copy. The retailer's forecast job on the European provider read six terabytes of
+   clickstream events directly from the primary provider; after the data platform built about 200 GB
+   a week of features in the primary cloud and added them to the export, the job ran in four and a
+   half hours instead of 14 (Sections 21.4 and 21.6).
+5. Run a chosen workload on the second provider on a schedule, with success criteria and measured
+   time and cost, because portability decays as teams adopt new features. In year 3 the retailer ran
+   its weekly demand forecasting on the European provider for a quarter, at a weekly cost about 10 %
+   higher (Sections 21.5 and 21.6).
+
+## I.22 Chapter 22. Documenting Infrastructure Architecture
+
+1. Keep one source for each view and generate it, because hand-drawn copies drift. During the
+   month-17 zone incident the retailer's operators used a network diagram showing a NAT gateway in
+   each zone, while the account had one; afterwards twelve standard views were generated from code
+   and accounts, the first drift report found seven differences including two manual routes, and the
+   hand-drawn diagrams were retired (Sections 22.1 and 22.6).
+2. Generate views from infrastructure code and account inventories, filtered per solution, region or
+   concern with limits on elements per view, because a generated diagram of every resource in 40
+   accounts has thousands of elements and is unreadable. From year 2 the order platform's placement
+   view was generated weekly from code and compared with the account inventory (Section 22.2).
+3. Record significant infrastructure decisions as decision records in the repository with the code,
+   supersede rather than delete them, and check them in reviews; a decision made in a chat thread is
+   lost when it matters. The order platform's design began with 31 records, and by year 3 it had 58,
+   nine of which superseded earlier ones (Sections 22.3 and 22.5).
+4. Test runbooks in scheduled drills and game days, record results, fix steps after each test and
+   give each runbook an owner (Section 22.4).
+5. Keep documents with the code and let pipelines check them: required sections, links, current
+   generated views, consistency of names with code and warnings on stale review dates, so that each
+   document shows when it was last confirmed (Section 22.5).
+
+## I.23 Chapter 23. Evolving Cloud Solutions
+
+1. Keep version inventories and upgrade calendars, and replace components that cannot be changed in
+   place gradually, routing traffic to new parts until the old one can be removed. The retailer's
+   last order platform virtual machines ran invoice generation and carrier file transfer; invoices
+   moved to a container service and file transfer to a managed service, and the last machines were
+   removed in month 34 (Sections 23.1 and 23.6).
+2. Find infrastructure left running after its purpose, which costs money, needs patching and offers
+   attackers a forgotten door, and find every dependent before removing it: flow logs over at least
+   a month, longer for quarterly jobs, access logs, partner contracts and allow lists. When the
+   retailer switched its carrier file transfer, one carrier's firewall still allowed only the old
+   address and its manifests failed for a day (Sections 23.2 and 23.6).
+3. Express emissions per unit of work, such as per order, beside cost per order, and give solutions
+   targets and measures rather than only a yearly enterprise figure. The order platform reported
+   carbon per order alongside cost per order from year 2, using provider reports and its own
+   allocation (Section 23.3).
+4. Assess new services for regions, security features, compliance, maturity, pricing and exit
+   options; trial them in a sandbox or non-critical workload with success and stop criteria and a
+   time limit; then standardize adopted services with modules, guardrails, reference designs and an
+   entry in the technology standards (Section 23.4).
+5. Review tier 1 solutions yearly and put findings in the team's backlog with owners and dates,
+   report status to architecture governance, escalate overdue high findings and check closure at the
+   next review; tie debt to review findings (Sections 23.1 and 23.5).
+

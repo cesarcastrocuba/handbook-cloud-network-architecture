@@ -1,0 +1,8 @@
+type: cycle
+title: Modernizing in place
+alt: Assess the solution against its quality targets, pick the next step with the largest gain and smallest risk, change behind flags and traffic splits, and measure; between years 1 and 3 the order platform moved search to a managed service and retired its last virtual machines, and from year 2 upgraded its cluster three times a year.
+items:
+  - {label: Assess, text: "targets, versions, debt"}
+  - {label: Pick the next step, text: "search to a managed service", highlight: true}
+  - {label: Change safely, text: "flags, traffic splits"}
+  - {label: Measure, text: "cluster upgraded three times a year"}

@@ -30,8 +30,9 @@ followed.
 ## 23.1 Modernizing in Place {#sec-modernizing-in-place}
 
 Most solutions improve while they run. This section describes how to modernize without stopping.
+Figure 23.1 shows a running solution modernized in small steps.
 
-![Figure 23.1 — Modernizing in place: small steps on a running solution](../../assets/diagrams/rendered/ch23-modern.png){#fig-23-1 width="31%"}
+![Figure 23.1 — Modernizing in place: small steps on a running solution](../../assets/diagrams/rendered/ch23-modern.png){#fig-23-1 width="100%"}
 
 ### 23.1.1 Modernizing in Place
 
@@ -125,8 +126,9 @@ Decide how a solution keeps its cluster versions current.
 ## 23.2 Retiring Infrastructure {#sec-retiring-infrastructure}
 
 Retirement removes cost, risk and work. This section describes how to retire infrastructure safely.
+Figure 23.2 sets out the stages of retirement, from finding users to removal.
 
-![Figure 23.2 — Retirement in stages: find users, tell them, make read-only, stop, remove](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-2 width="25%"}
+![Figure 23.2 — Retirement in stages: find users, tell them, make read-only, stop, remove](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-2 width="100%"}
 
 ### 23.2.1 Decommissioning
 
@@ -219,7 +221,7 @@ Decide how long a retired system's backups are kept after removal.
 ## 23.3 Sustainability in the Design {#sec-sustainability-in-design}
 
 Infrastructure uses energy and materials. This section describes how solution designs reduce their
-footprint.
+footprint. Figure 23.3 shows the sustainability levers in a solution design.
 
 ![Figure 23.3 — Sustainability levers in a solution design](../../assets/diagrams/rendered/ch23-sustain.png){#fig-23-3 width="100%"}
 
@@ -291,12 +293,12 @@ performance per watt. Right-sized AI models for each task. Batching and caching 
 **Why it is needed.** In year 3, AI added about 6 % to the retailer's technology footprint. Part of
 it came from using the largest model for simple classification. Model size guidance followed.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Provider carbon reports | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Microsoft Emissions Impact Dashboard]{product=microsoft-emissions-impact-dashboard}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint} | Scope coverage, granularity and methods differ |
+| Provider carbon reports | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Azure carbon optimization]{product=azure-carbon-optimization}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint} | Scope coverage, granularity and methods differ |
 | Open measurement tools | [Cloud Carbon Footprint]{product=cloud-carbon-footprint}, [Kepler]{product=kepler} | Estimation method, level (account or pod) and maintenance differ |
+
+: Market examples of carbon reporting and measurement tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -322,9 +324,9 @@ Decide how a flexible batch workload chooses where to run.
 ## 23.4 Adopting New Services Safely {#sec-adopting-new-services}
 
 Providers release new services constantly. This section describes how solutions adopt them without
-unmanaged risk.
+unmanaged risk. Figure 23.4 follows a new service from assessment and trial to standard or stop.
 
-![Figure 23.4 — Adopting a new service: assess, trial with exit criteria, standardize or stop](../../assets/diagrams/rendered/ch23-adopt.png){#fig-23-4 width="51%"}
+![Figure 23.4 — Adopting a new service: assess, trial with exit criteria, standardize or stop](../../assets/diagrams/rendered/ch23-adopt.png){#fig-23-4 width="100%"}
 
 ### 23.4.1 Assessing New Services
 
@@ -415,9 +417,9 @@ Decide when a new provider service may be used in production.
 ## 23.5 Architecture Reviews over Time {#sec-reviews-over-time}
 
 Solutions need periodic reviews after their first design review. This section describes how to run
-them.
+them. Figure 23.5 shows the periodic and triggered reviews and how many of their findings were closed.
 
-![Figure 23.5 — Reviews over a solution's life: design, periodic, triggered](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="49%"}
+![Figure 23.5 — Periodic and triggered reviews over a solution's life, and the findings they tracked](../../assets/diagrams/rendered/ch23-reviews.png){#fig-23-5 width="100%"}
 
 ### 23.5.1 Periodic Reviews
 
@@ -520,9 +522,11 @@ patching, and the file transfer server had been an exception to the private-by-d
 | File transfer for carriers | Managed file transfer service | Partners told six weeks before; switch per carrier |
 | Virtual machines | None | Read-only for two weeks, stopped for two, then removed |
 
-**Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one.
+: Stages of retiring the web shop's last virtual machines
 
-![Figure 23.6 — Retiring the last virtual machines. Dashed arrows: the address allow-list problem and its fix](../../assets/diagrams/rendered/ch23-lastvms.png){#fig-23-6 width="55%"}
+**Decisions.** Invoices from both paths were compared for a month. Carriers moved one by one. Figure 23.6 follows the last virtual machines to retirement and the address allow-list problem.
+
+![Figure 23.6 — Retiring the last virtual machines. Dashed arrows: the address allow-list problem and its fix](../../assets/diagrams/rendered/ch23-lastvms.png){#fig-23-6 width="100%"}
 
 **Failure scenario.** After the switch, one carrier's nightly manifests failed for a day. Its
 firewall allowed connections only to the old server's address, and the notice had not mentioned the
@@ -573,9 +577,9 @@ tested and corrected in year 2, and proved under load and failure in year 3.
 
 ## 23.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 18 (Architecture Evolution and Economics) ({SA:18}):
+- *Solutions Architecture Handbook*, {SA:18} (Architecture Evolution and Economics):
   evolving solutions over time.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): the
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): the
   enterprise view of the cloud estate.
 - [ISO/IEC 21031:2024]{source=iso-iec-21031}: software carbon intensity.
 - [GHG Protocol]{source=ghg-protocol-corporate-standard}: greenhouse gas accounting.

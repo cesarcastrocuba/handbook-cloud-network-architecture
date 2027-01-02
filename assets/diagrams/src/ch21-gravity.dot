@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [class="focal", label="Large data set\nin provider A"]; w [label="Work in\nprovider A"]; r [label="Results or\nfeatures"]; b [label="Work in\nprovider B"]; d -> w; w -> r; r -> b;
+digraph G {
+ rankdir=TB;
+ d [class="focal titled", label="Order archive\nopen table format in\nprimary object storage"];
+ w [class="titled", label="Work near the data\naggregations, features"];
+ r [class="titled", label="Results or exports\nincremental, compressed"];
+ b [class="titled", label="European provider\ndaily export for the exit plan"];
+ d -> w; w -> r; r -> b;
 }

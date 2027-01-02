@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [class="focal", label="User experience:\nlatency, errors,\navailability"]; s [label="Service: requests,\nerrors, duration"]; r [label="Resources:\nutilization,\nsaturation, errors"]; d [label="Dependencies and\nlimits"]; u -> s; s -> r; r -> d;
-}

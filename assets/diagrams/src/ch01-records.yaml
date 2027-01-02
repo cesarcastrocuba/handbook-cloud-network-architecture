@@ -1,0 +1,8 @@
+type: steps
+title: From a decision need to a record that later reviews can test
+alt: Decisions that are hard to reverse or depart from a standard get at least two options with trade-offs, a record with context, decision and consequences, a status that is superseded rather than edited, and where possible a check in pipelines; 9 of the order platform's 31 records became automated checks.
+items:
+  - {label: Decision need, text: "hard to reverse or departs from a standard"}
+  - {label: Options, text: "at least two, with trade-offs"}
+  - {label: Decision record, text: "context, decision, consequences; 31 records", highlight: true}
+  - {label: Testable statement, text: "9 became automated checks"}

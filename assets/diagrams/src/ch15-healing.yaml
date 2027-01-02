@@ -1,0 +1,8 @@
+type: cycle
+title: Self-healing loop
+alt: Health and readiness checks detect a failed instance, it is removed from traffic, replaced in a zone with capacity, and returned when ready; the order platform tested this with a zone isolation game day each quarter in staging and twice a year in production.
+items:
+  - {label: Detect, text: "liveness and readiness"}
+  - {label: Remove from traffic, text: "readiness fails", highlight: true}
+  - {label: Replace, text: "spread across zones"}
+  - {label: Return, text: "when ready"}

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Clients"]; l4 [label="Layer 4 balancer:\naddresses, ports,\nconnections"]; l7 [class="focal", label="Layer 7 balancer:\nhosts, paths,\nheaders, TLS"]; a [label="Service A\ninstances"]; b [label="Service B\ninstances"]; c -> l4; c -> l7; l4 -> a; l7 -> a; l7 -> b;
+digraph G {
+ rankdir=TB; newrank=true;
+ l7 [class="focal titled", label="Layer 7 balancer\nTLS, hosts, paths;\norder platform, each region"];
+ l4 [class="titled", label="Layer 4 balancer\nconnections, TLS passed through;\ndatabase proxies"];
+ z [class="titled", label="Backends in three zones\nhealth checks, draining"];
+ p [class="titled", label="Database proxies\nTLS ends at the database"];
+ l7 -> z; l4 -> p;
+ {rank=same; l7; l4}
 }

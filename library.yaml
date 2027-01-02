@@ -30,6 +30,7 @@ references:
     - nist-sp-800-207
     - kubernetes-gateway-api
     - rfc-9110
+    - rfc-6585
     - rfc-4786
     - rfc-9111
     - ebpf-io
@@ -47,7 +48,7 @@ references:
     - storment-2023-cloud-finops
     - nist-sp-800-57p1
     delivery-and-transition:
-    - iso-iec-19941
+    - iso-iec-19941-1
     - iso-iec-ieee-42010
     - ghg-protocol-corporate-standard
     - iso-iec-21031

@@ -1,0 +1,8 @@
+type: steps
+title: Autoscaling layers
+alt: Pods scale on requests per second or queue depth, nodes are added when pods cannot be placed, and quotas and provider capacity set the ceiling; node autoscaling added capacity in about seven minutes from the decision, so known peaks are scaled ahead by schedule.
+items:
+  - {label: Pods, text: "requests per second; queue depth"}
+  - {label: Nodes, text: "about seven minutes", highlight: true}
+  - {label: Quotas and capacity, text: "ceiling per region"}
+  - {label: Schedules, text: "raised minimums for peaks"}

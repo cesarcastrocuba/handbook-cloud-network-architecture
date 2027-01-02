@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Database need"]; m [class="focal", label="Managed service:\nprovider runs\nengine and failover"]; o [label="Operator on\nKubernetes"]; v [label="Self-run on\nvirtual machines"]; d -> m; d -> o; d -> v;
+digraph G {
+ rankdir=LR;
+ d [class="titled", label="Database need\nengine, licence,\nportability"];
+ m [class="focal titled", label="Managed service\norder database; pricing\non an open-source engine"];
+ o [class="titled", label="Operator on Kubernetes\nportability, enterprise\nplatform"];
+ v [class="titled", label="Self-run on dedicated hosts\nmerchandising database,\ncore-based licence"];
+ d -> m; d -> o; d -> v;
 }

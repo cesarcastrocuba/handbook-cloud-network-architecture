@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Requirements:\nquality targets"]; c [label="Constraints:\nlicences, skills,\nportability"]; h [class="focal", label="Highest level that\nmeets both"]; l [label="Lower level only\nwith a reason"]; r -> h; c -> h; h -> l [style=dashed];
-}

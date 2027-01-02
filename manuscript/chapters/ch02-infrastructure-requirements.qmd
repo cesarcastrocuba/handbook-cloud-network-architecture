@@ -29,9 +29,9 @@ evidence and let operations know when the design is failing.
 ## 2.1 Quality Attributes of Infrastructure {#sec-quality-attributes}
 
 Quality attributes describe how well a solution works rather than what it does. This section
-describes those that infrastructure carries most.
+describes those that infrastructure carries most. Figure 2.1 lists the quality attributes, each with a measurable target.
 
-![Figure 2.1 — Quality attributes that infrastructure carries, each stated as a measurable target](../../assets/diagrams/rendered/ch02-attributes.png){#fig-2-1 width="51%"}
+![Figure 2.1 — Quality attributes that infrastructure carries, each stated as a measurable target](../../assets/diagrams/rendered/ch02-attributes.png){#fig-2-1 width="100%"}
 
 ### 2.1.1 Quality Attributes and Their Sources
 
@@ -90,8 +90,7 @@ who may reach it.
 
 **What it includes.** Data classification of the solution's stores. Which endpoints may be public.
 Encryption in transit and at rest, and who holds the keys. Identity requirements for people and
-workloads. Logging and retention needs. Requirements from the security architecture (the *Security
-Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12})).
+workloads. Logging and retention needs. Requirements from the security architecture (the *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture)).
 
 **Why it is needed.** Security requirements stated as "secure" lead to arguments at review. Stated
 as "no public endpoints except the web entry point" they become design rules and tests.
@@ -133,9 +132,9 @@ Decide how to set the availability target of a new service.
 ## 2.2 Capacity and Growth {#sec-capacity-and-growth}
 
 Capacity requirements state how much load a solution must handle now and later. This section
-describes how to express load, peaks and growth.
+describes how to express load, peaks and growth. Figure 2.2 turns business volumes into capacity targets, with peaks and growth.
 
-![Figure 2.2 — From business volumes to capacity targets, with peaks and growth](../../assets/diagrams/rendered/ch02-capacity.png){#fig-2-2 width="74%"}
+![Figure 2.2 — From business volumes to capacity targets, with peaks and growth](../../assets/diagrams/rendered/ch02-capacity.png){#fig-2-2 width="100%"}
 
 ### 2.2.1 Load from Business Volumes
 
@@ -228,9 +227,9 @@ Decide how much headroom to keep in a solution's capacity.
 ## 2.3 Latency Budgets {#sec-latency-budgets}
 
 Latency is how long a request takes. A budget divides the time a user can wait among the parts of
-the path. This section describes how to set and use latency budgets.
+the path. This section describes how to set and use latency budgets. Figure 2.3 divides the end-to-end latency target among the parts of the request path.
 
-![Figure 2.3 — A latency budget divides the end-to-end target among the parts of the request path](../../assets/diagrams/rendered/ch02-budget.png){#fig-2-3 width="56%"}
+![Figure 2.3 — A latency budget divides the end-to-end target among the parts of the request path](../../assets/diagrams/rendered/ch02-budget.png){#fig-2-3 width="100%"}
 
 ### 2.3.1 End-to-End Latency Targets
 
@@ -325,9 +324,9 @@ Decide at which percentile to state latency targets.
 ## 2.4 Compliance and Residency Requirements {#sec-compliance-and-residency}
 
 Laws, contracts and policies limit where data may live and how infrastructure must be run. This
-section describes how to turn them into design requirements.
+section describes how to turn them into design requirements. Figure 2.4 leads from laws, contracts and policies to design requirements and evidence.
 
-![Figure 2.4 — From laws, contracts and policies to design requirements and evidence](../../assets/diagrams/rendered/ch02-residency.png){#fig-2-4 width="65%"}
+![Figure 2.4 — From laws, contracts and policies to design requirements and evidence](../../assets/diagrams/rendered/ch02-residency.png){#fig-2-4 width="100%"}
 
 ### 2.4.1 Data Residency Requirements
 
@@ -423,9 +422,9 @@ Decide how to meet a strict data residency requirement.
 ## 2.5 Turning Requirements into Tests {#sec-requirements-into-tests}
 
 A requirement that cannot be tested cannot be trusted. This section describes how infrastructure
-requirements become tests run before and after go-live.
+requirements become tests run before and after go-live. Figure 2.5 links each requirement to a test run before go-live and then repeatedly.
 
-![Figure 2.5 — Each requirement leads to a test, run before go-live and then repeatedly](../../assets/diagrams/rendered/ch02-tests.png){#fig-2-5 width="45%"}
+![Figure 2.5 — Each requirement leads to a test, run before go-live and then repeatedly](../../assets/diagrams/rendered/ch02-tests.png){#fig-2-5 width="100%"}
 
 ### 2.5.1 Testable Requirements
 
@@ -536,11 +535,13 @@ platform team. Each requirement named its source and its test.
 | Node replacement | Next business day, store keeps selling meanwhile | Platform team | Node failure drill |
 | Store data at rest | Encrypted; keys not stored on the node | Security architecture | Configuration check |
 
+: The retailer's store requirements with their sources and tests
+
 **Decisions.** Till, stock and price services ran locally and synchronized with the cloud.
 Requirements covered degraded paths: the 5G backup link and a failed node. Two of the eleven
-requirements needed design changes after the first tests.
+requirements needed design changes after the first tests. Figure 2.6 pairs the store edge requirements with their tests and shows the missing one.
 
-![Figure 2.6 — Store edge requirements and their tests. Dashed arrows: the missing requirement and its fix](../../assets/diagrams/rendered/ch02-edge.png){#fig-2-6 width="24%"}
+![Figure 2.6 — Store edge requirements and their tests. Dashed arrows: the missing requirement and its fix](../../assets/diagrams/rendered/ch02-edge.png){#fig-2-6 width="100%"}
 
 **Failure scenario.** The requirements set no latency target for handheld stock lookups. The first
 build sent lookups to the central stock service. On the cellular backup link they took 2 to 3
@@ -582,10 +583,10 @@ rollout wave. The monthly WAN-off test in pilot stores became part of operations
 
 ## 2.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 1 (Architecture Requirements) ({SA:1}): quality
+- *Solutions Architecture Handbook*, {SA:1} (Architecture Requirements): quality
   attributes and requirements for whole solutions.
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}):
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery):
   recovery objectives for data stores.
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): security
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture): security
   requirements for cloud designs.
 - [ISO/IEC 25010:2023]{source=iso-iec-25010}: the product quality model and its characteristics.

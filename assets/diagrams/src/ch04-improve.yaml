@@ -1,0 +1,8 @@
+type: cycle
+title: From findings to improvements
+alt: Findings go into the team's tracker with risk, owner and due date, get a fixed share of each planning period, are verified by someone other than the fixer, and lessons go back to reference and landing zone owners; 9 of 23 reviews in year 2 found missing database restore tests, and the fix in the database module removed the finding in year 3.
+items:
+  - {label: Track findings, text: "risk, owner, due date"}
+  - {label: Fix in planned time, text: "a fixed share, such as 15 %"}
+  - {label: Verify, text: "evidence checked by another person"}
+  - {label: Share upstream, text: "9 of 23 reviews: restore tests added to the module", highlight: true}

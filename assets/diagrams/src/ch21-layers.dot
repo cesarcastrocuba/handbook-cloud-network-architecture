@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Application\ninterfaces"]; k [class="focal", label="Kubernetes and\ncontainers"]; d [label="Open data\nformats and engines"]; i [label="Infrastructure\ncode modules"]; p [label="Provider\nservices"]; a -> k; k -> d; d -> i; i -> p;
+digraph G {
+ rankdir=TB; newrank=true;
+ o [class="focal titled", label="Portable by decision\norder database engine, containers,\norder archive format"];
+ s [class="titled", label="Provider services accepted\nqueues, functions, CDN"];
+ m [class="titled", label="Infrastructure code modules\none per provider, similar inputs"];
+ o -> m; s -> m;
+ {rank=same; o; s}
 }

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; n [label="Network lost"]; f [class="focal", label="Local functions\ncontinue within\nlimits"]; q [label="Events queued\nlocally"]; l [label="Limits: time,\nvalue, data age"]; r [label="Reconnect:\nsync and reconcile"]; n -> f; f -> q; l -> f; q -> r;
-}

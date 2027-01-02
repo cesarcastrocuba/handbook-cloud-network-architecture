@@ -1,0 +1,8 @@
+type: bands
+title: What a spoke receives and what the solution decides
+alt: The landing zone gives each spoke an address range, a hub attachment, private DNS, default routes to central egress, guardrails and flow logs; the solution decides its subnets, security rules, private endpoints and load balancers within the range; the order platform's production spoke received a /20 in each region.
+across: "Requests for public entry or extra links"
+items:
+  - {label: Solution decides, text: "subnets, security rules, private endpoints", highlight: true}
+  - {label: Spoke receives, text: "a /20 per region, hub attachment, DNS, flow logs"}
+  - {label: Landing zone, text: "address plan, hub, guardrails"}

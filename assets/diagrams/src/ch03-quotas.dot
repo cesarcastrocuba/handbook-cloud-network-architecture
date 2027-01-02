@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; f [label="Find limits per\nservice and region"]; d [class="focal", label="Design within\nfixed limits"]; r [label="Request increases\nfor adjustable\nquotas ahead"]; m [label="Monitor usage\nagainst limits"]; f -> d; f -> r; d -> m; r -> m;
-}

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Metrics: CPU,\nrequests, queue"]; p [class="focal", label="Pod autoscaler"]; n [label="Node autoscaler"]; q [label="Quotas and\nprovider capacity"]; m -> p; p -> n; n -> q;
-}

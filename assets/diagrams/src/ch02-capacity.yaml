@@ -1,0 +1,7 @@
+type: steps
+title: From business volumes to capacity targets
+alt: Business volumes feed a load model of service calls and writes per event; peaks, growth over the design life and headroom to lose one zone at peak set the capacity target; an order meant about 9 service calls and 4 database writes, and the December peak hour was about four times the yearly average.
+items:
+  - {label: Load model from orders, text: "9 calls, 4 writes per order"}
+  - {label: Peaks and growth, text: "December: about 4x average"}
+  - {label: Capacity target, text: "lose one zone at peak", highlight: true}

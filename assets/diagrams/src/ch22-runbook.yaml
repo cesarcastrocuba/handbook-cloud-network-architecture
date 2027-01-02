@@ -1,0 +1,8 @@
+type: cycle
+title: Runbooks linked to design, tested and updated
+alt: Each significant failure mode in the design has a runbook with steps, commands and decision points; runbooks are drilled on a schedule and in game days, and updated after each use; the order platform had 17 runbooks in year 3, each owned by a team and tested at least once a year.
+items:
+  - {label: Design, text: "failure modes, recovery"}
+  - {label: Runbook, text: "17, each with an owner", highlight: true}
+  - {label: Drill, text: "at least once a year"}
+  - {label: Update, text: "after each use"}

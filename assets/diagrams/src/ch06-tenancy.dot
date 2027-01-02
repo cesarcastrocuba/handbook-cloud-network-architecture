@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [class="focal", label="Team namespace"]; q [label="Resource quotas\nand limits"]; p [label="Admission\npolicies"]; n [label="Network\npolicies"]; r [label="Roles scoped\nto namespace"]; q -> t; p -> t; n -> t; r -> t;
+digraph G {
+ rankdir=LR;
+ q [class="titled", label="Quotas and defaults\nrequests and limits\nper container"];
+ p [class="titled", label="Admission policies\nno requests or unapproved\nregistry: rejected"];
+ n [class="titled", label="Network policies\ndefault deny"];
+ r [class="titled", label="Roles\nscoped to the namespace"];
+ t [class="focal titled", label="Team namespace\nfrom year 2"];
+ q -> t; p -> t; n -> t; r -> t;
 }

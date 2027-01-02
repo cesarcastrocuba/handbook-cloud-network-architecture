@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Database replica\npromoted"]; s [class="focal", label="Scale standby\ncluster first"]; w [label="Weights 10, 50,\n100 % with checks"]; x [label="Drill 1: 100 % at\nonce, 12 min errors"]; f [label="Fix: pre-scale\nand step weights"]; d -> s; s -> w; x -> f [style=dashed]; f -> s [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ d [class="titled", label="Failover decision"];
+ p [class="titled", label="Database replica promoted"];
+ s [class="focal titled", label="Scale standby cluster\nto full size"];
+ w [class="titled", label="Weights shifted in three steps\none runbook command; checkout\nin 15 minutes, no extra errors"];
+ x [class="titled", label="Drill in month 20\n100 % at once, a third of the nodes;\nerrors for 12 minutes"];
+ d -> p; d -> s; p -> w; s -> w; x -> s [style=dashed, label="added step"]; {rank=same; d; x}
+ {rank=same; p; s}
 }

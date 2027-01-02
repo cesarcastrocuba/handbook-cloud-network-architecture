@@ -1,0 +1,8 @@
+type: steps
+title: State during failover
+alt: Replication is synchronous to another zone and asynchronous to the second region; at failover the old primary is fenced so there is exactly one writer, data loss stays within the RPO and stores are reconciled; measured lag to the second region stayed under 20 seconds against a 5-minute RPO.
+items:
+  - {label: Replicate, text: "sync to a zone, async to a region"}
+  - {label: One writer, text: "fence the old primary", highlight: true}
+  - {label: Known loss, text: "lag under 20 s, RPO 5 min"}
+  - {label: Reconcile, text: "payments, events; idempotent replays"}

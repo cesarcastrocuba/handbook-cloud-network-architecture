@@ -1,0 +1,8 @@
+type: bands
+title: What the landing zone provides and what the design adds
+alt: The landing zone provides accounts, identity, a transit hub connection with an address range, central logging and guardrails; the solution design adds compute, data stores, subnets, traffic and private endpoints on top; the order platform received four accounts and still needed 31 decisions of its own.
+across: "Exceptions: written, approved, with an expiry date"
+items:
+  - {label: Solution design, text: "compute, data, subnets, traffic; 31 decisions", highlight: true}
+  - {label: Guardrails, text: "regions, services, encryption, no public endpoints"}
+  - {label: Landing zone, text: "four accounts, identity, transit hub, logging"}

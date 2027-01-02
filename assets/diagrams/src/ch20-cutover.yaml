@@ -1,0 +1,9 @@
+type: steps
+title: Cutover runbook with a point of no return
+alt: Freeze writes to the old system, run the final synchronization and checks, switch names and traffic, verify with real transactions, and decide at the point of no return; before it, rollback switches names back; after it, the team fixes forward; every tier 1 component had a rollback rehearsal.
+items:
+  - {label: Freeze writes, text: "old system"}
+  - {label: Final sync and checks, text: "counts, checksums"}
+  - {label: Switch, text: "names and traffic"}
+  - {label: Verify, text: "real transactions; rollback possible"}
+  - {label: Point of no return, text: "decision meeting", highlight: true}

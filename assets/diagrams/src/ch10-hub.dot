@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; h [class="focal", label="Regional hub:\ntransit, firewalls,\nDNS, egress"]; s1 [label="Spoke: order\nplatform prod"]; s2 [label="Spoke: data\nplatform"]; s3 [label="Spoke: shared\ntooling"]; o [label="Interconnects to\ncolocation hubs"]; s1 -> h; s2 -> h; s3 -> h; h -> o;
+digraph G {
+ rankdir=TB; newrank=true;
+ s1 [class="titled", label="Production spokes\nproduction route table"];
+ s2 [class="titled", label="Non-production spokes\nseparate route table"];
+ h [class="focal titled", label="Regional transit hub\n42 accounts attached in year 1;\nfirewalls, DNS, egress"];
+ o [class="titled", label="Colocation\ninterconnects, inspected"];
+ i [class="titled", label="Internet\ncentral egress, inspected"];
+ s1 -> h; s2 -> h; h -> o; h -> i;
+ {rank=same; s1; s2} {rank=same; o; i}
 }

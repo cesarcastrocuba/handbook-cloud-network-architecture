@@ -30,9 +30,9 @@ Rate limits protect each layer from the one in front of it.
 ## 12.1 Layer 4 and Layer 7 Load Balancing {#sec-layer-4-and-layer-7}
 
 Load balancers work at different layers of the network stack. This section describes what each layer
-can see and decide.
+can see and decide. Figure 12.1 contrasts balancing connections at layer 4 with balancing requests at layer 7.
 
-![Figure 12.1 — Layer 4 and layer 7 load balancing: connections versus requests](../../assets/diagrams/rendered/ch12-layers.png){#fig-12-1 width="50%"}
+![Figure 12.1 — Layer 4 and layer 7 load balancing: connections versus requests](../../assets/diagrams/rendered/ch12-layers.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 Load Balancers
 
@@ -133,9 +133,9 @@ Decide where TLS ends for a web service.
 ## 12.2 Global Load Balancing and Failover {#sec-global-load-balancing}
 
 Solutions in several regions need a way to choose a region for each user. This section describes the
-options and their failure behaviour.
+options and their failure behaviour. Figure 12.2 shows one entry point choosing a region by health, location and weight.
 
-![Figure 12.2 — Global load balancing: one entry point that chooses a region by health, location and weight](../../assets/diagrams/rendered/ch12-global.png){#fig-12-2 width="50%"}
+![Figure 12.2 — Global load balancing: one entry point that chooses a region by health, location and weight](../../assets/diagrams/rendered/ch12-global.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Global Load Balancing
 
@@ -230,9 +230,9 @@ Decide how users reach a solution running in two regions.
 ## 12.3 Ingress and the Gateway API {#sec-ingress-and-gateway-api}
 
 Kubernetes clusters need a standard way to receive traffic from outside. This section describes
-ingress controllers and the Gateway API.
+ingress controllers and the Gateway API. Figure 12.3 gives the gateway to the platform team and the routes to application teams.
 
-![Figure 12.3 — Gateway API roles: platform team owns the gateway, application teams own their routes](../../assets/diagrams/rendered/ch12-gateway.png){#fig-12-3 width="39%"}
+![Figure 12.3 — Gateway API roles: platform team owns the gateway, application teams own their routes](../../assets/diagrams/rendered/ch12-gateway.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 Ingress Controllers
 
@@ -328,9 +328,9 @@ Decide how a cluster receives external HTTP traffic.
 ## 12.4 API Gateways in the Traffic Path {#sec-api-gateways}
 
 API gateways manage APIs for consumers. This section describes where they sit relative to load
-balancers and cluster gateways.
+balancers and cluster gateways. Figure 12.4 places consumer-facing API management in front of service routing.
 
-![Figure 12.4 — API gateway placement: consumer-facing management in front of service routing](../../assets/diagrams/rendered/ch12-apigw.png){#fig-12-4 width="23%"}
+![Figure 12.4 — API gateway placement: consumer-facing management in front of service routing](../../assets/diagrams/rendered/ch12-apigw.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 API Gateways
 
@@ -399,13 +399,11 @@ waits and whether it tries again.
 
 **What it includes.** Timeouts that decrease from the outside in. Retries only at one layer and only
 for safe operations. Budgets for total retries. Idempotency keys for operations that write. The
-*Software Architecture Handbook*, Chapter 15 (Distributed Workflows and Resilience) ({SW:15}),
+*Software Architecture Handbook*, {SW:15} (Distributed Workflows and Resilience),
 covers these patterns.
 
 **Why it is needed.** Retries at four layers multiply. One failed call becomes 81 calls, which turns
 a slowdown into an outage.
-
-**Market examples (as of December 2026).**
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
@@ -414,6 +412,8 @@ a slowdown into an outage.
 | DNS steering | [Amazon Route 53]{product=amazon-route-53} routing policies, [Cloud DNS]{product=google-cloud-dns} routing policies | Policy types, health checks and record limits differ |
 | Gateway API implementations | [Envoy Gateway]{product=envoy-gateway}, [Istio]{product=istio}, [NGINX Gateway Fabric]{product=nginx-gateway-fabric}, [Traefik Proxy]{product=traefik} | Supported route types, policies and operating model differ |
 | API gateways | [Amazon API Gateway]{product=amazon-api-gateway}, [Apigee]{product=apigee}, [Azure API Management]{product=azure-api-management}, [Kong Gateway]{product=kong-gateway} | Hosting model, portal, policy language and pricing differ |
+
+: Market examples of load balancing and API entry services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -440,9 +440,9 @@ Decide which component handles authentication of external API consumers.
 ## 12.5 Traffic Shaping and Rate Limits {#sec-traffic-shaping}
 
 Traffic does not arrive evenly. This section describes how to shape it and protect services from too
-much of it.
+much of it. Figure 12.5 places limits at the edge, per consumer and per service.
 
-![Figure 12.5 — Traffic shaping layers: limits at the edge, per consumer and per service](../../assets/diagrams/rendered/ch12-shaping.png){#fig-12-5 width="27%"}
+![Figure 12.5 — Traffic shaping layers: limits at the edge, per consumer and per service](../../assets/diagrams/rendered/ch12-shaping.png){#fig-12-5 width="100%"}
 
 ### 12.5.1 Rate Limiting
 
@@ -452,8 +452,8 @@ consumer or source can make in a period.
 **Purpose.** It protects services from overload and abuse and shares capacity fairly.
 
 **What it includes.** Limits per consumer, per address, per API or globally. Algorithms such as
-token buckets or sliding windows. Responses with status 429 (Too Many Requests) and a Retry-After header
-([RFC 9110]{source=rfc-9110}) that tell clients when to retry. Limits enforced at the
+token buckets or sliding windows. Responses with status 429 (Too Many Requests, [RFC 6585]{source=rfc-6585}) and a Retry-After
+header ([RFC 9110]{source=rfc-9110}) that tell clients when to retry. Limits enforced at the
 edge, the API gateway or the service. Shared counters across instances.
 
 **Why it is needed.** Without limits, one client can use all capacity. With limits, a misbehaving
@@ -509,8 +509,8 @@ credentials, hoard stock or overload services.
 
 **What it includes.** Bot management at the edge. Limits on login and checkout attempts. Challenges
 for suspicious clients. Separate limits for known good bots and partners. Monitoring of traffic
-patterns. Controls are described in the *Security Architecture Handbook*, Chapter 11 (Network
-Security Architecture) ({SEC:11}).
+patterns. Controls are described in the *Security Architecture Handbook*, {SEC:11} (Network
+Security Architecture).
 
 **Why it is needed.** During promotions, bots can be a large share of traffic. Capacity bought for
 customers ends up serving scripts.
@@ -548,20 +548,23 @@ database, so traffic could move only after the replica in the second region was 
 | :--- | :--- | :--- |
 | Static pages and images | Automatic at the CDN | Immediate |
 | Catalogue reads | Automatic at the global balancer on regional health | Immediate |
-| Checkout and account writes | Operator command after database promotion | 10 %, 50 %, 100 %, with checks between steps |
+| Checkout and account writes | Operator command after database promotion | 10 %, 50 %, 100 %, with checks between steps (added after the first drill) |
 | Partner and mobile APIs | Operator command, same as checkout | Same steps |
 | Store systems | Follow the order platform's address | Through the global address |
 
+: The retailer's traffic failover between regions, as run after the first drill
+
 **Decisions.** A global anycast balancer replaced the DNS change. One runbook command moved checkout
-weights. The design expected the standby cluster to scale up before the first step, but the
-runbook had no step for it. The CDN ended client TLS and applied
-web protection. The regional balancer re-encrypted to the gateway. The gateway owned routing and
-timeouts. Only the client library retried.
+weights; the first version moved them all at once. The design expected the standby cluster to scale up before the first step, but the
+runbook had no step for it. The CDN ended client TLS, applied
+web protection and opened new TLS connections to the origin. The global and regional balancers
+worked at layer 4 and passed that TLS through to the gateway, so the gateway was the only layer 7
+component in the region (Section 12.3.4). The gateway owned routing and timeouts. Only the client library retried. Figure 12.6 follows checkout moving between regions and the first drill without scaling.
 
-![Figure 12.6 — Shifting checkout between regions. Dashed arrows: the first drill without scaling and the fix](../../assets/diagrams/rendered/ch12-shift.png){#fig-12-6 width="51%"}
+![Figure 12.6 — Shifting checkout between regions. Dashed arrows: the first drill without scaling and the fix](../../assets/diagrams/rendered/ch12-shift.png){#fig-12-6 width="100%"}
 
-**Failure scenario.** In the first drill, in month 20, operators moved 100 % of checkout traffic at
-once. The standby cluster had a third of the primary's nodes. Autoscaling added nodes over 12
+**Failure scenario.** In the first drill, in month 20, the runbook command moved 100 % of checkout
+traffic at once. The standby cluster had a third of the primary's nodes. Autoscaling added nodes over 12
 minutes, and checkout returned errors to about a fifth of customers during that time.
 
 **Outcome.** The runbook gained a step that scaled the standby cluster to full size before traffic
@@ -603,11 +606,11 @@ database promotion and the decision took most of the time (Chapter 16).
 
 ## 12.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   traffic management in solution designs.
-- *Software Architecture Handbook*, Chapter 15 (Distributed Workflows and Resilience) ({SW:15}):
+- *Software Architecture Handbook*, {SW:15} (Distributed Workflows and Resilience):
   timeouts, retries and idempotency.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): edge
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): edge
   protection and bot controls.
 - [Kubernetes Gateway API]{source=kubernetes-gateway-api}: the specification and its
   implementations.

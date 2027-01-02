@@ -31,8 +31,9 @@ inference uses small models updated through the same fleet pipeline.
 ## 9.1 Edge Patterns {#sec-edge-patterns}
 
 Edge solutions follow a few recurring patterns. This section describes them and when each fits.
+Figure 9.1 separates what runs at the site from what stays central.
 
-![Figure 9.1 — Edge patterns: what runs at the site and what stays central](../../assets/diagrams/rendered/ch09-patterns.png){#fig-9-1 width="51%"}
+![Figure 9.1 — Edge patterns: what runs at the site and what stays central](../../assets/diagrams/rendered/ch09-patterns.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 Local First, Central Copy
 
@@ -128,9 +129,9 @@ Decide how a site function should behave during network loss.
 ## 9.2 Kubernetes and Containers at the Edge {#sec-kubernetes-at-the-edge}
 
 Containers bring the same packaging and deployment to edge sites as to the cloud. This section
-describes edge runtimes and their design.
+describes edge runtimes and their design. Figure 9.2 shows small clusters per site under one fleet configuration.
 
-![Figure 9.2 — Kubernetes at the edge: small clusters per site, one fleet configuration](../../assets/diagrams/rendered/ch09-edgek8s.png){#fig-9-2 width="25%"}
+![Figure 9.2 — Kubernetes at the edge: small clusters per site, one fleet configuration](../../assets/diagrams/rendered/ch09-edgek8s.png){#fig-9-2 width="100%"}
 
 ### 9.2.1 Edge Runtimes
 
@@ -180,8 +181,7 @@ tills, scanners, printers and cameras.
 
 **Purpose.** They connect the edge platform to the work done in the site.
 
-**What it includes.** Local network segments for devices (the *Security Architecture Handbook*,
-Chapter 18 (Operational Technology, Stores and IoT) ({SEC:18})). Protocols the devices use. Drivers
+**What it includes.** Local network segments for devices (the *Security Architecture Handbook*, {SEC:18} (Operational Technology, Stores and IoT)). Protocols the devices use. Drivers
 or gateways for older devices. Addressing by name rather than fixed addresses. Device identity and
 certificates.
 
@@ -224,9 +224,9 @@ Decide how many edge nodes a site needs.
 ## 9.3 Disconnected Operation {#sec-disconnected-operation}
 
 Edge solutions earn their place when the network fails. This section describes how to design and
-test operation without the network.
+test operation without the network. Figure 9.3 shows what works offline, its limits, the queues and the recovery after reconnection.
 
-![Figure 9.3 — Disconnected operation: functions, limits, queues and recovery after reconnection](../../assets/diagrams/rendered/ch09-offline.png){#fig-9-3 width="43%"}
+![Figure 9.3 — Disconnected operation: functions, limits, queues and recovery after reconnection](../../assets/diagrams/rendered/ch09-offline.png){#fig-9-3 width="100%"}
 
 ### 9.3.1 Offline Functions and Limits
 
@@ -321,9 +321,9 @@ Decide how long a site function should work offline.
 
 ## 9.4 Inference at the Edge {#sec-inference-at-the-edge}
 
-Some models must run at the site. This section describes when and how.
+Some models must run at the site. This section describes when and how. Figure 9.4 shows models running at the site, results sent central and updates through the fleet.
 
-![Figure 9.4 — Edge inference: small models at the site, results sent central, models updated through the fleet](../../assets/diagrams/rendered/ch09-inference.png){#fig-9-4 width="47%"}
+![Figure 9.4 — Edge inference: small models at the site, results sent central, models updated through the fleet](../../assets/diagrams/rendered/ch09-inference.png){#fig-9-4 width="100%"}
 
 ### 9.4.1 When to Infer at the Edge
 
@@ -391,11 +391,11 @@ results fall outside expected ranges. Resource use on edge hardware.
 **Why it is needed.** Lighting, camera angles and store layouts differ. A model that works in the
 pilot may fail in some stores; site-level monitoring finds them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Edge inference runtimes | [LiteRT]{product=litert}, [NVIDIA TensorRT]{product=nvidia-tensorrt}, [ONNX Runtime]{product=onnx-runtime}, [OpenVINO]{product=openvino} | Supported hardware, model formats and optimization tools differ |
+
+: Market examples of edge inference runtimes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -423,9 +423,9 @@ Decide where a vision model for sites should run.
 ## 9.5 Managing Edge Fleets {#sec-managing-edge-fleets}
 
 Hundreds of sites need the discipline of a fleet. This section describes how to deploy, update and
-monitor them.
+monitor them. Figure 9.5 shows desired state in code, rollout rings, monitoring and replacement.
 
-![Figure 9.5 — Managing an edge fleet: desired state in code, rings, monitoring and replacement](../../assets/diagrams/rendered/ch09-fleetops.png){#fig-9-5 width="43%"}
+![Figure 9.5 — Managing an edge fleet: desired state in code, rings, monitoring and replacement](../../assets/diagrams/rendered/ch09-fleetops.png){#fig-9-5 width="100%"}
 
 ### 9.5.1 Desired State for Sites
 
@@ -496,11 +496,11 @@ and state.
 **Why it is needed.** Edge hardware is spread across many sites and easily lost track of. Records
 and wiping rules prevent data leaks from discarded nodes.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | GitOps and fleet delivery for edge clusters | [Argo CD]{product=argo-cd}, [Flux]{product=flux}, [KubeEdge]{product=kubeedge}, Rancher [Fleet]{product=rancher-fleet} | Scale of fleets, offline behaviour and device support differ |
+
+: Market examples of GitOps and fleet delivery for edge clusters (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -542,11 +542,13 @@ weekday mornings. The test checked every function against its offline limit.
 | Handheld scanning | Local stock lookup | Working | Stopped: staff could not sign in |
 | Queue of sales events | Durable local queue | Working | Working; catch-up in 9 minutes after reconnection |
 
+: Results of the retailer's four-hour WAN-off test
+
 **Decisions.** The handheld failure led to local validation of signed tokens and an offline lifetime
 of 12 hours for handheld sessions. Catch-up after reconnection was spread over random delays to
-avoid many stores returning at once.
+avoid many stores returning at once. Figure 9.6 follows the store with the WAN down and the identity dependency found at 1 hour 10 minutes.
 
-![Figure 9.6 — Store platform with the WAN down. Dashed arrows: the identity dependency found at 1 hour 10 minutes and its fix](../../assets/diagrams/rendered/ch09-wan.png){#fig-9-6 width="44%"}
+![Figure 9.6 — Store platform with the WAN down. Dashed arrows: the identity dependency found at 1 hour 10 minutes and its fix](../../assets/diagrams/rendered/ch09-wan.png){#fig-9-6 width="100%"}
 
 **Failure scenario.** At 1 hour 10 minutes, handheld sessions expired. The handhelds tried to renew
 tokens with the central identity service, failed, and logged staff out. Stock checks and shelf
@@ -588,9 +590,9 @@ longer than the design limit by rule.
 
 ## 9.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   edge in solution infrastructure.
-- *Security Architecture Handbook*, Chapter 18 (Operational Technology, Stores and IoT) ({SEC:18}):
+- *Security Architecture Handbook*, {SEC:18} (Operational Technology, Stores and IoT):
   securing stores and devices.
-- *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}): synchronization and
+- *Data Architecture Handbook*, {DA:10} (Distributed Data Systems): synchronization and
   conflicts.

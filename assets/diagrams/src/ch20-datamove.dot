@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Source database"]; f [label="Initial full copy"]; c [class="focal", label="Change data\ncapture keeps\ntarget current"]; t [label="Target database"]; x [label="Short switch\nwhen lag is\nnear zero"]; s -> f; f -> t; s -> c; c -> t; t -> x;
-}

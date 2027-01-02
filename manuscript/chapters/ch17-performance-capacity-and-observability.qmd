@@ -30,9 +30,9 @@ pipeline with clear retention and cost.
 ## 17.1 Sizing and Load Models {#sec-sizing-and-load-models}
 
 Capacity planning starts with how much work a solution must do. This section describes load models
-and how to size from them.
+and how to size from them. Figure 17.1 turns business volumes into infrastructure capacity.
 
-![Figure 17.1 — From business volumes to infrastructure capacity](../../assets/diagrams/rendered/ch17-loadmodel.png){#fig-17-1 width="24%"}
+![Figure 17.1 — From business volumes to infrastructure capacity](../../assets/diagrams/rendered/ch17-loadmodel.png){#fig-17-1 width="100%"}
 
 ### 17.1.1 Load Models
 
@@ -101,7 +101,7 @@ an environment like production.
 network, egress and providers are often where limits hide.
 
 **Example.** The order platform's load model used about 9 service calls and 4 database writes per
-order (Chapter 2). Black Friday planning assumed 190,000 orders against a normal day of about
+order (Chapter 2). In year 2, Black Friday planning assumed 190,000 orders against a normal day of about
 38,000.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -122,8 +122,9 @@ Decide how capacity for a known yearly peak is planned.
 ## 17.2 Autoscaling {#sec-autoscaling}
 
 Autoscaling adds and removes capacity as load changes. This section describes its layers and limits.
+Figure 17.2 stacks pod, node and capacity scaling.
 
-![Figure 17.2 — Autoscaling layers: pods, nodes, and capacity behind them](../../assets/diagrams/rendered/ch17-scaling.png){#fig-17-2 width="22%"}
+![Figure 17.2 — Autoscaling layers: pods, nodes, and capacity behind them](../../assets/diagrams/rendered/ch17-scaling.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 Autoscaling
 
@@ -189,12 +190,12 @@ the autoscaler.
 **Why it is needed.** Autoscaling is only as good as the limits behind it. The retailer's search
 reindex hit an instance quota in December (Chapter 3).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Kubernetes scaling | [Cluster Autoscaler]{product=kubernetes-cluster-autoscaler}, [Karpenter]{product=karpenter}, [KEDA]{product=keda} | Signals supported, node selection and speed differ |
 | Load testing | [Apache JMeter]{product=apache-jmeter}, [Grafana k6]{product=grafana-k6}, [Locust]{product=locust} | Scripting language, protocols and distributed test support differ |
+
+: Market examples of scaling and load testing tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -221,7 +222,7 @@ Decide how a web service scales during a promotion.
 ## 17.3 Network Latency and Throughput {#sec-network-latency-throughput}
 
 Networks have limits that appear only under load. This section describes the ones that most often
-affect solutions.
+affect solutions. Figure 17.3 shows the network limits that appear under load.
 
 ![Figure 17.3 — Network limits that appear under load](../../assets/diagrams/rendered/ch17-netlimits.png){#fig-17-3 width="100%"}
 
@@ -315,8 +316,9 @@ Decide how a solution's high-volume calls to an external provider leave the netw
 ## 17.4 What to Measure in Infrastructure {#sec-what-to-measure}
 
 Infrastructure produces many signals. This section describes which ones matter for solution design.
+Figure 17.4 measures users' experience first, then saturation and errors per layer.
 
-![Figure 17.4 — What to measure: users' experience first, then saturation and errors per layer](../../assets/diagrams/rendered/ch17-measure.png){#fig-17-4 width="24%"}
+![Figure 17.4 — What to measure: users' experience first, then saturation and errors per layer](../../assets/diagrams/rendered/ch17-measure.png){#fig-17-4 width="100%"}
 
 ### 17.4.1 Signals from the User's View
 
@@ -406,9 +408,9 @@ Decide what alerts wake an on-call engineer.
 ## 17.5 Where Telemetry Goes {#sec-where-telemetry-goes}
 
 Telemetry must be collected, processed, stored and paid for. This section describes the pipeline
-that carries it.
+that carries it. Figure 17.5 shows telemetry collected once, processed and routed to stores by purpose.
 
-![Figure 17.5 — Telemetry pipeline: collect once, process, route to stores by purpose](../../assets/diagrams/rendered/ch17-pipeline.png){#fig-17-5 width="61%"}
+![Figure 17.5 — Telemetry pipeline: collect once, process, route to stores by purpose](../../assets/diagrams/rendered/ch17-pipeline.png){#fig-17-5 width="100%"}
 
 ### 17.5.1 Telemetry Pipelines
 
@@ -472,18 +474,17 @@ teams.
 **Purpose.** Telemetry contains sensitive data and is evidence in incidents.
 
 **What it includes.** Redaction of personal data and secrets. Access controls per data type.
-Integrity of audit logs. Forwarding to security monitoring. The *Detection and Incident Response
-Handbook*, Chapter 5 (Security Telemetry Architecture) ({DIR:5}), describes security telemetry.
+Integrity of audit logs. Forwarding to security monitoring. The *Detection and Incident Response Handbook*, {DIR:5} (Security Telemetry Architecture), describes security telemetry.
 
 **Why it is needed.** Logs often contain tokens, addresses and customer data. Redaction at the
 pipeline protects every store downstream.
-
-**Market examples (as of December 2026).**
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Telemetry collection | [OpenTelemetry Collector]{product=opentelemetry-collector}, [Prometheus]{product=prometheus} | Signals supported, processing features and scale differ |
 | Observability platforms | [Amazon CloudWatch]{product=amazon-cloudwatch}, [Azure Monitor]{product=azure-monitor}, [Datadog]{product=datadog}, [Dynatrace]{product=dynatrace}, [Google Cloud Observability]{product=google-cloud-observability}, [Grafana Cloud]{product=grafana-cloud} | Pricing model, analysis features and multi-cloud support differ |
+
+: Market examples of telemetry collection and observability platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -524,10 +525,12 @@ orders than the year before. Checkout had to stay below 800 ms at the 95th perce
 | Load test | Peak plus headroom, one zone removed; payment provider stubbed |
 | Alerts | Quotas, connections and NAT ports at 70 % and 85 % |
 
-**Decisions.** The load test passed at 1.5 times the planned peak. Capacity went up the evening
-before.
+: The retailer's Black Friday load plan
 
-![Figure 17.6 — Peak week capacity. Dashed arrows: the egress limit missed by the load test and its fix](../../assets/diagrams/rendered/ch17-peak.png){#fig-17-6 width="25%"}
+**Decisions.** The load test passed at 1.5 times the planned peak. Capacity went up the evening
+before. Figure 17.6 shows the peak week capacity and the egress limit the load test missed.
+
+![Figure 17.6 — Peak week capacity. Dashed arrows: the egress limit missed by the load test and its fix](../../assets/diagrams/rendered/ch17-peak.png){#fig-17-6 width="100%"}
 
 **Failure scenario.** At 09:40 on Black Friday, the NAT port alert fired at 85 %, and payment calls
 began timing out. About 2 % of payment attempts failed for 25 minutes. The payment adapter opened a
@@ -573,11 +576,11 @@ test.
 
 ## 17.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 14 (Observability, Reliability and SRE) ({SA:14}):
+- *Solutions Architecture Handbook*, {SA:14} (Observability, Reliability and SRE):
   observability and reliability in solution designs.
-- *Software Architecture Handbook*, Chapter 19 (Performance and Concurrency by Design) ({SW:19}):
+- *Software Architecture Handbook*, {SW:19} (Performance and Concurrency by Design):
   performance inside the code.
-- *Detection and Incident Response Handbook*, Chapter 5 (Security Telemetry Architecture) ({DIR:5}):
+- *Detection and Incident Response Handbook*, {DIR:5} (Security Telemetry Architecture):
   security telemetry.
 - [OpenTelemetry]{source=opentelemetry-specification} specification: instrumentation and collection
   standards.

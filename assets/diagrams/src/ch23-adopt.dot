@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Assess against\nstandards and risks"]; t [class="focal", label="Trial in a sandbox\nwith exit criteria"]; s [label="Standardize:\nmodule, guardrails,\nreference design"]; x [label="Stop and record\nwhy"]; a -> t; t -> s; t -> x;
+digraph G {
+ rankdir=LR;
+ a [class="titled", label="Assess\nregions, security, residency,\nmaturity, pricing, exit"];
+ t [class="focal titled", label="Trial\nmanaged agent runtime,\nsix weeks, exit criteria"];
+ s [class="titled", label="Standardize\na module and\ntwo guardrails"];
+ x [class="titled", label="Stop\nand record why"];
+ a -> t; t -> s; t -> x [style=dashed];
 }

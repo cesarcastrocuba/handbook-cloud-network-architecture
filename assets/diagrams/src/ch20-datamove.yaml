@@ -1,0 +1,8 @@
+type: steps
+title: Data migration by continuous replication
+alt: An initial full copy while the source stays in use, change data capture that keeps the target current with lag monitored, a short freeze and switch when lag is near zero, and reverse replication for a period after the switch; the pricing and promotions database moved this way with a night cutover.
+items:
+  - {label: Initial full copy, text: "source stays in use"}
+  - {label: Change data capture, text: "lag monitored", highlight: true}
+  - {label: Short switch, text: "lag near zero; night cutover"}
+  - {label: Reverse replication, text: "for a set period"}

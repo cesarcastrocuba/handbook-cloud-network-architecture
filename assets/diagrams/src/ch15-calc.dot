@@ -1,3 +1,6 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="CDN 99.99 %"]; l [label="Balancer 99.99 %"]; k [class="focal", label="Cluster 99.95 %"]; d [label="Database 99.95 %"]; p [label="Payment\nprovider 99.95 %"]; c -> l; l -> k; k -> d; k -> p;
+digraph G {
+ rankdir=TB;
+ c [label="CDN 99.99 %"]; l [label="Balancer 99.99 %"]; k [label="Cluster 99.95 %"]; d [label="Database 99.95 %"]; p [label="Payment\nprovider 99.95 %"];
+ r [class="focal titled", label="Checkout path in series\nthe five multiplied: about 99.83 %,\nbelow the 99.9 % target"];
+ c -> l; l -> k; k -> d; k -> p; d -> r [style=dashed]; p -> r [style=dashed];
 }

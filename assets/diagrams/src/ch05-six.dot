@@ -1,3 +1,12 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="Six workloads"]; m [class="focal", label="Decision method:\nfour questions"]; c [label="Choices: 4 platforms\n+ sandbox class"]; s [label="Analytics on spot\nmachines"]; d [label="December: spot\nscarce, jobs late"]; f [label="Fix: on-demand\nfallback, deadline"]; w -> m; m -> c; c -> s; s -> d [style=dashed]; d -> f [style=dashed];
+digraph G {
+ rankdir=LR; newrank=true;
+ a [class="titled", label="Serverless containers\nproduct catalogue API"];
+ b [class="focal titled", label="Managed Kubernetes\norder services; supplier plugin\nrunner in the sandboxed class"];
+ c [class="titled", label="Functions\nimage intake"];
+ d [class="titled", label="Dedicated hosts\nmerchandising database"];
+ e [class="titled", label="Spot virtual machines\nnightly analytics jobs"];
+ x [class="titled", label="December\nspot scarce; reports\nthree hours late"];
+ f [class="titled", label="Fix\non-demand fallback\nbefore the 6:00 deadline"];
+ {rank=same; a; b; c; d; e}
+ e -> x [style=dashed]; x -> f [style=dashed];
 }
